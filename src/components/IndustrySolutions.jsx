@@ -80,12 +80,12 @@ export default function IndustrySolutions({ onExploreSolutions, onViewProduct, o
 
             {/* Industry Capabilities Highlights */}
             {activeIndustry.highlights && activeIndustry.highlights.length > 0 && (
-              <div className="ind-highlights-box" style={{ margin: '14px 0', padding: '12px 14px', background: 'var(--bg-soft)', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border)' }}>
-                <span className="ind-box-label" style={{ marginBottom: '6px' }}>INDUSTRY CAPABILITIES & WORKFLOWS:</span>
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '6px' }}>
+              <div className="ind-highlights-box">
+                <span className="ind-box-label">INDUSTRY CAPABILITIES &amp; WORKFLOWS:</span>
+                <div className="ind-highlights-grid">
                   {activeIndustry.highlights.map((h, idx) => (
-                    <div key={idx} style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '12px', color: 'var(--text-secondary)' }}>
-                      <CheckCircle2 size={13} className="text-orange" style={{ flexShrink: 0 }} />
+                    <div key={idx} className="ind-highlight-item">
+                      <CheckCircle2 size={14} className="text-orange ind-highlight-icon" />
                       <span>{h}</span>
                     </div>
                   ))}

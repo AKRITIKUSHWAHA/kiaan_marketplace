@@ -1,5 +1,6 @@
 import React from 'react';
 import { ShieldCheck } from 'lucide-react';
+import kiaanLogo from '../assets/kiaan-logo.jpg';
 
 export default function Footer({ 
   onCategorySelect, 
@@ -28,10 +29,11 @@ export default function Footer({
           {/* Brand Info Column */}
           <div className="footer-brand-col">
             <div className="footer-logo">
-              <div className="brand-mark small">
-                <span>K</span>
-                <span className="mark-accent" />
-              </div>
+              <img
+                src={kiaanLogo}
+                alt="Kiaan Technology Logo"
+                className="brand-logo-img small"
+              />
               <div className="brand-text">
                 <span className="brand-primary-text">KIAAN</span>
                 <span className="brand-secondary-text">MARKETPLACE</span>
