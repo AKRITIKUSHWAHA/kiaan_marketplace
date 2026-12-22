@@ -1,35 +1,40 @@
-import React, { useState } from 'react';
-import { 
-  Play, 
-  ArrowRight, 
+import React, { useState } from "react";
+import {
+  Play,
+  ArrowRight,
   Image as ImageIcon,
   FileText,
   ShoppingCart,
-  Star
-} from 'lucide-react';
-import { CATEGORIES } from '../data/products';
-import { productService } from '../services/productService';
-import ProductScreenshot from './ProductScreenshot';
-import ScreenshotGalleryModal from './ScreenshotGalleryModal';
-import DocumentationModal from './DocumentationModal';
+  Star,
+} from "lucide-react";
+import { CATEGORIES } from "../data/products";
+import { productService } from "../services/productService";
+import ProductScreenshot from "./ProductScreenshot";
+import ScreenshotGalleryModal from "./ScreenshotGalleryModal";
+import DocumentationModal from "./DocumentationModal";
 
-export default function FeaturedSoftware({ 
+export default function FeaturedSoftware({
   products = null,
-  selectedCategory = 'all', 
+  selectedCategory = "all",
   onSelectCategory,
-  searchQuery = '', 
-  onViewDetails, 
+  searchQuery = "",
+  onViewDetails,
   onLaunchDemo,
-  onAddToCart
+  onAddToCart,
 }) {
-  const [activeFilterTab, setActiveFilterTab] = useState(selectedCategory || 'all');
-  const [sortBy, setSortBy] = useState('featured');
+  const [activeFilterTab, setActiveFilterTab] = useState(
+    selectedCategory || "all",
+  );
+  const [sortBy, setSortBy] = useState("featured");
 
   // Modals local state
   const [screenshotModalProduct, setScreenshotModalProduct] = useState(null);
   const [docModalProduct, setDocModalProduct] = useState(null);
 
-  const sourceProducts = products && products.length > 0 ? products : productService.getPublishedProducts();
+  const sourceProducts =
+    products && products.length > 0
+      ? products
+      : productService.getPublishedProducts();
 
   React.useEffect(() => {
     if (selectedCategory) {
@@ -48,14 +53,14 @@ export default function FeaturedSoftware({
     if (onLaunchDemo) {
       onLaunchDemo(product);
     } else if (product.demoUrl) {
-      window.open(product.demoUrl, '_blank', 'noopener,noreferrer');
+      window.open(product.demoUrl, "_blank", "noopener,noreferrer");
     }
   };
 
   // Filter products based on search query and category
-  const filteredProducts = sourceProducts.filter(product => {
+  const filteredProducts = sourceProducts.filter((product) => {
     // 1. Category Filter
-    if (activeFilterTab !== 'all' && product.categoryId !== activeFilterTab) {
+    if (activeFilterTab !== "all" && product.categoryId !== activeFilterTab) {
       return false;
     }
 
@@ -63,10 +68,16 @@ export default function FeaturedSoftware({
     if (searchQuery && searchQuery.trim()) {
       const q = searchQuery.toLowerCase().trim();
       const nameMatch = product.name?.toLowerCase().includes(q);
-      const descMatch = product.shortDesc?.toLowerCase().includes(q) || product.description?.toLowerCase().includes(q);
-      const tagMatch = product.tags?.some(tag => tag.toLowerCase().includes(q));
+      const descMatch =
+        product.shortDesc?.toLowerCase().includes(q) ||
+        product.description?.toLowerCase().includes(q);
+      const tagMatch = product.tags?.some((tag) =>
+        tag.toLowerCase().includes(q),
+      );
       const catMatch = product.category?.toLowerCase().includes(q);
-      const stackMatch = product.techStack?.some(tech => tech.toLowerCase().includes(q));
+      const stackMatch = product.techStack?.some((tech) =>
+        tech.toLowerCase().includes(q),
+      );
 
       if (!nameMatch && !descMatch && !tagMatch && !catMatch && !stackMatch) {
         return false;
@@ -79,43 +90,51 @@ export default function FeaturedSoftware({
   return (
     <section id="featured-software" className="featured-software-section">
       <div className="container">
-        
         {/* Modern Section Header */}
         <div className="catalog-header-wrap">
           <div className="catalog-title-group">
             <span className="section-eyebrow">READY-TO-DEPLOY SUITES</span>
-            <h2 className="catalog-headline">Production-Ready Software Suites</h2>
+            <h2 className="catalog-headline">
+              Production-Ready Software Suites
+            </h2>
             <p className="catalog-subdeck">
-              Enterprise-grade systems with 100% source code, self-hosted deployment, and zero recurring royalties.
+              Enterprise-grade systems with 100% source code, self-hosted
+              deployment, and zero recurring royalties.
             </p>
           </div>
         </div>
 
         {/* Category Tabs Bar */}
         <div className="pro-category-tabs-nav" role="tablist">
-          <button 
+          <button
             type="button"
             role="tab"
-            aria-selected={activeFilterTab === 'all'}
-            className={`pro-category-tab ${activeFilterTab === 'all' ? 'active' : ''}`}
-            onClick={() => handleTabClick('all')}
+            aria-selected={activeFilterTab === "all"}
+            className={`pro-category-tab ${activeFilterTab === "all" ? "active" : ""}`}
+            onClick={() => handleTabClick("all")}
           >
             <span className="tab-title">All Software</span>
             <span className="tab-count-badge">{sourceProducts.length}</span>
           </button>
-          {CATEGORIES.map(cat => {
-            const count = sourceProducts.filter(p => p.categoryId === cat.id).length;
+          {CATEGORIES.map((cat) => {
+            const count = sourceProducts.filter(
+              (p) => p.categoryId === cat.id,
+            ).length;
             return (
-              <button 
-                key={cat.id} 
+              <button
+                key={cat.id}
                 type="button"
                 role="tab"
                 aria-selected={activeFilterTab === cat.id}
-                className={`pro-category-tab ${activeFilterTab === cat.id ? 'active' : ''}`}
+                className={`pro-category-tab ${activeFilterTab === cat.id ? "active" : ""}`}
                 onClick={() => handleTabClick(cat.id)}
               >
                 <span className="tab-title">{cat.name}</span>
-                <span className={`tab-count-badge ${count === 0 ? 'badge-zero' : ''}`}>{count}</span>
+                <span
+                  className={`tab-count-badge ${count === 0 ? "badge-zero" : ""}`}
+                >
+                  {count}
+                </span>
               </button>
             );
           })}
@@ -124,8 +143,15 @@ export default function FeaturedSoftware({
         {/* Active Search Indicator */}
         {searchQuery && searchQuery.trim() && (
           <div className="search-status-bar">
-            <span>Showing results for: <strong>"{searchQuery}"</strong> ({filteredProducts.length} suites)</span>
-            <button type="button" className="btn-text-sm" onClick={() => onSelectCategory && onSelectCategory('all')}>
+            <span>
+              Showing results for: <strong>"{searchQuery}"</strong> (
+              {filteredProducts.length} suites)
+            </span>
+            <button
+              type="button"
+              className="btn-text-sm"
+              onClick={() => onSelectCategory && onSelectCategory("all")}
+            >
               Clear search
             </button>
           </div>
@@ -135,11 +161,14 @@ export default function FeaturedSoftware({
         {filteredProducts.length === 0 ? (
           <div className="catalog-empty-state">
             <h3>No software suites match your search</h3>
-            <p>Try resetting the category filter or searching for another keyword.</p>
-            <button 
-              type="button" 
+            <p>
+              Try resetting the category filter or searching for another
+              keyword.
+            </p>
+            <button
+              type="button"
               className="btn btn-secondary btn-sm"
-              onClick={() => handleTabClick('all')}
+              onClick={() => handleTabClick("all")}
             >
               View All Software
             </button>
@@ -147,15 +176,24 @@ export default function FeaturedSoftware({
         ) : (
           <div className="software-cards-grid">
             {filteredProducts.map((product) => {
-              const priceText = product.pricing?.priceDisplay || product.pricingTiers?.regular || '₹24,999';
-              const ratingScore = (4.8 + (((product.id?.charCodeAt(0) || 7) % 3) * 0.1)).toFixed(1);
-              const salesCount = 28 + (((product.id?.charCodeAt(1) || 9) * 4) % 150);
+              const priceText =
+                product.pricing?.priceDisplay ||
+                product.pricingTiers?.regular ||
+                "₹24,999";
+              const ratingScore = (
+                4.8 +
+                ((product.id?.charCodeAt(0) || 7) % 3) * 0.1
+              ).toFixed(1);
+              const salesCount =
+                28 + (((product.id?.charCodeAt(1) || 9) * 4) % 150);
 
               return (
-                <div key={product.id} className="market-product-card software-card-enhanced">
-                  
+                <div
+                  key={product.id}
+                  className="market-product-card software-card-enhanced"
+                >
                   {/* Card Image Area */}
-                  <div 
+                  <div
                     className="card-screenshot-wrap"
                     onClick={() => onViewDetails && onViewDetails(product)}
                   >
@@ -167,9 +205,8 @@ export default function FeaturedSoftware({
 
                   {/* Card Main Info */}
                   <div className="card-info-pane">
-                    
                     {/* 1. Name */}
-                    <h3 
+                    <h3
                       className="card-name"
                       onClick={() => onViewDetails && onViewDetails(product)}
                       title={product.name}
@@ -179,7 +216,10 @@ export default function FeaturedSoftware({
 
                     {/* Author & Category line */}
                     <div className="card-author-line">
-                      <span>by <strong>Kiaan Technology</strong> in {product.category || 'Software'}</span>
+                      <span>
+                        by <strong>Kiaan Technology</strong> in{" "}
+                        {product.category || "Software"}
+                      </span>
                     </div>
 
                     {/* Price */}
@@ -193,14 +233,18 @@ export default function FeaturedSoftware({
                     <div className="card-rating-sales-row">
                       <div className="card-rating-stars-wrap">
                         <span className="stars-symbol">★★★★★</span>
-                        <span className="rating-score-num">({ratingScore})</span>
+                        <span className="rating-score-num">
+                          ({ratingScore})
+                        </span>
                       </div>
-                      <span className="sales-count-badge">{salesCount} Sales</span>
+                      <span className="sales-count-badge">
+                        {salesCount} Sales
+                      </span>
                     </div>
 
                     {/* 3. Actions: Add to Cart, Live Demo, Document */}
                     <div className="card-marketplace-actions">
-                      <button 
+                      <button
                         type="button"
                         className="card-btn-add-cart"
                         onClick={(e) => {
@@ -214,7 +258,7 @@ export default function FeaturedSoftware({
                       </button>
 
                       <div className="card-secondary-actions-row">
-                        <button 
+                        <button
                           type="button"
                           className="card-btn-live-demo"
                           onClick={(e) => {
@@ -227,7 +271,7 @@ export default function FeaturedSoftware({
                           <span>Live Demo</span>
                         </button>
 
-                        <button 
+                        <button
                           type="button"
                           className="card-btn-doc-view"
                           onClick={(e) => {
@@ -244,7 +288,7 @@ export default function FeaturedSoftware({
 
                     {/* Card Bottom Quick Link */}
                     <div className="card-details-footer">
-                      <button 
+                      <button
                         type="button"
                         className="btn-link-details"
                         onClick={() => onViewDetails && onViewDetails(product)}
@@ -253,9 +297,7 @@ export default function FeaturedSoftware({
                         <ArrowRight size={12} />
                       </button>
                     </div>
-
                   </div>
-
                 </div>
               );
             })}
@@ -263,32 +305,63 @@ export default function FeaturedSoftware({
         )}
 
         {/* Bottom Catalog Action Bar */}
-        <div className="catalog-bottom-bar" style={{ marginTop: '28px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-          {(activeFilterTab !== 'all' || (searchQuery && searchQuery.trim())) ? (
-            <button 
-              type="button" 
+        <div
+          className="catalog-bottom-bar"
+          style={{
+            marginTop: "28px",
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+          }}
+        >
+          {activeFilterTab !== "all" || (searchQuery && searchQuery.trim()) ? (
+            <button
+              type="button"
               className="btn btn-secondary btn-md"
               onClick={() => {
-                setActiveFilterTab('all');
-                if (onSelectCategory) onSelectCategory('all');
+                setActiveFilterTab("all");
+                if (onSelectCategory) onSelectCategory("all");
               }}
             >
               <span>View All Software ({sourceProducts.length} Suites)</span>
               <ArrowRight size={14} />
             </button>
           ) : (
-            <div className="catalog-count-note" style={{ fontSize: '13px', color: 'var(--text-secondary)', display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '6px 16px', background: 'var(--bg-soft)', borderRadius: 'var(--radius-pill)', border: '1px solid var(--border)' }}>
-              <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#10B981', display: 'inline-block' }} />
-              <span>Showing all {sourceProducts.length} production-ready enterprise software suites</span>
+            <div
+              className="catalog-count-note"
+              style={{
+                fontSize: "13px",
+                color: "var(--text-secondary)",
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "8px",
+                padding: "6px 16px",
+                background: "var(--bg-soft)",
+                borderRadius: "var(--radius-pill)",
+                border: "1px solid var(--border)",
+              }}
+            >
+              <span
+                style={{
+                  width: "8px",
+                  height: "8px",
+                  borderRadius: "50%",
+                  backgroundColor: "#10B981",
+                  display: "inline-block",
+                }}
+              />
+              <span>
+                Showing all {sourceProducts.length} production-ready enterprise
+                software suites
+              </span>
             </div>
           )}
         </div>
-
       </div>
 
       {/* Screenshot Gallery Modal */}
       {screenshotModalProduct && (
-        <ScreenshotGalleryModal 
+        <ScreenshotGalleryModal
           product={screenshotModalProduct}
           onClose={() => setScreenshotModalProduct(null)}
           onViewDetails={onViewDetails}
@@ -297,13 +370,12 @@ export default function FeaturedSoftware({
 
       {/* Documentation Modal */}
       {docModalProduct && (
-        <DocumentationModal 
+        <DocumentationModal
           product={docModalProduct}
           onClose={() => setDocModalProduct(null)}
           onViewDetails={onViewDetails}
         />
       )}
-
     </section>
   );
 }
