@@ -15,6 +15,7 @@ import {
   Building2
 } from 'lucide-react';
 import { CATEGORIES } from '../data/products';
+import kiaanLogo from '../assets/kiaan-logo.jpg';
 
 export default function Header({ 
   onSearchClick: _onSearchClick, 
@@ -92,10 +93,11 @@ export default function Header({
             }}
             aria-label="Kiaan Marketplace Homepage"
           >
-            <div className="brand-mark">
-              <span>K</span>
-              <span className="mark-accent" />
-            </div>
+            <img
+              src={kiaanLogo}
+              alt="Kiaan Technology Logo"
+              className="brand-logo-img"
+            />
             <div className="brand-text">
               <span className="brand-primary-text">KIAAN</span>
               <span className="brand-secondary-text">MARKETPLACE</span>
@@ -237,9 +239,11 @@ export default function Header({
         <div className="mobile-drawer-backdrop" onClick={() => setMobileMenuOpen(false)}>
           <div className="mobile-drawer" onClick={(e) => e.stopPropagation()}>
             <div className="mobile-drawer-top">
-              <div className="brand-mark small">
-                <span>K</span>
-              </div>
+              <img
+                src={kiaanLogo}
+                alt="Kiaan Technology Logo"
+                className="brand-logo-img small"
+              />
               <span className="font-bold text-dark">KIAAN MARKETPLACE</span>
               <button 
                 type="button" 

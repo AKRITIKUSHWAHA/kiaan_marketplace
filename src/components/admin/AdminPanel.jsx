@@ -36,7 +36,9 @@ import {
   EyeOff,
   XCircle,
   Activity,
-  FileCheck
+  FileCheck,
+  Archive,
+  ArchiveRestore
 } from 'lucide-react';
 import { CATEGORIES as DEFAULT_CATEGORIES, INDUSTRIES as DEFAULT_INDUSTRIES } from '../../data/products';
 import { productService } from '../../services/productService';
@@ -470,12 +472,14 @@ export default function AdminPanel({
 
   // Filtered Licenses
   const filteredLicenses = licensesList.filter(lic => {
+    const q = licenseSearch.toLowerCase();
     const matchSearch = !licenseSearch.trim() ||
-      lic.id.toLowerCase().includes(licenseSearch.toLowerCase()) ||
-      lic.key.toLowerCase().includes(licenseSearch.toLowerCase()) ||
-      lic.productName.toLowerCase().includes(licenseSearch.toLowerCase()) ||
-      lic.customerName.toLowerCase().includes(licenseSearch.toLowerCase()) ||
-      lic.domain.toLowerCase().includes(licenseSearch.toLowerCase());
+      (lic.id || '').toLowerCase().includes(q) ||
+      (lic.key || '').toLowerCase().includes(q) ||
+      (lic.productName || lic.product || '').toLowerCase().includes(q) ||
+      (lic.customerName || lic.clientName || '').toLowerCase().includes(q) ||
+      (lic.company || '').toLowerCase().includes(q) ||
+      (lic.domain || '').toLowerCase().includes(q);
     const matchStatus = licenseStatusFilter === 'all' || lic.status === licenseStatusFilter;
     return matchSearch && matchStatus;
   });
@@ -897,160 +901,199 @@ export default function AdminPanel({
               </div>
 
               {/* Products Table */}
-              <div className="admin-table-card">
-                <table className="admin-data-table">
-                  <thead>
-                    <tr>
-                      <th>Software</th>
-                      <th>Category & Industry</th>
-                      <th>Pricing Model</th>
-                      <th>Live Demo</th>
-                      <th>Status</th>
-                      <th className="text-right">Actions</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {displayedProducts.length === 0 ? (
+              <div className="admin-table-card software-catalog-table-card">
+                <div className="software-table-scroll-wrap">
+                  <table className="admin-data-table software-catalog-table">
+                    <colgroup>
+                      <col className="col-software" />
+                      <col className="col-category" />
+                      <col className="col-pricing" />
+                      <col className="col-demo" />
+                      <col className="col-status" />
+                      <col className="col-actions" />
+                    </colgroup>
+                    <thead>
                       <tr>
-                        <td colSpan="6">
-                          <div className="admin-empty-state">
-                            <div className="admin-empty-icon"><Package size={24} /></div>
-                            <h4 className="admin-empty-title">No software matches your criteria</h4>
-                            <p className="admin-empty-desc">
-                              Try clearing filters or search keywords, or create a new software entry.
-                            </p>
-                            <button className="btn btn-primary btn-sm" onClick={handleAddNewProduct}>
-                              <Plus size={14} />
-                              <span>Add Software</span>
-                            </button>
-                          </div>
-                        </td>
+                        <th>Software</th>
+                        <th>Category &amp; Industry</th>
+                        <th>Pricing Model</th>
+                        <th>Live Demo</th>
+                        <th>Status</th>
+                        <th className="text-right">Actions</th>
                       </tr>
-                    ) : (
-                      displayedProducts.map(product => (
-                        <tr key={product.id}>
-                          <td>
-                            <div className="product-table-cell">
-                              <img 
-                                src={product.coverImage || product.screenshots?.[0]?.url || 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=80'} 
-                                alt={product.name} 
-                                className="table-thumb"
-                              />
-                              <div>
-                                <strong className="cell-title">{product.name}</strong>
-                                <span className="cell-slug">v{product.version || '1.0.0'} • /{product.slug}</span>
-                              </div>
-                            </div>
-                          </td>
-
-                          <td>
-                            <div>
-                              <span className="badge badge-subtle">{product.category}</span>
-                              {product.industry && (
-                                <div className="text-xs text-muted mt-1">{product.industry}</div>
-                              )}
-                            </div>
-                          </td>
-
-                          <td>
-                            <span className="text-sm font-medium">
-                              {product.pricing?.priceDisplay || 'Contact for Pricing'}
-                            </span>
-                          </td>
-
-                          <td>
-                            {product.demoUrl && product.demoUrl.startsWith('http') ? (
-                              <a 
-                                href={product.demoUrl} 
-                                target="_blank" 
-                                rel="noreferrer" 
-                                className="demo-link-cell"
-                                title="Open Live Test Sandbox"
-                              >
-                                <ExternalLink size={13} />
-                                <span>Active Demo</span>
-                              </a>
-                            ) : (
-                              <span className="demo-pending-cell">No Sandbox</span>
-                            )}
-                          </td>
-
-                          <td>
-                            <span className={`admin-status-badge admin-status-${product.status || 'published'}`}>
-                              {product.status === 'published' ? 'Published' : product.status === 'draft' ? 'Draft' : 'Archived'}
-                            </span>
-                          </td>
-
-                          <td className="text-right">
-                            <div className="table-actions-cluster">
-                              <button 
-                                className="btn btn-secondary btn-xs"
-                                onClick={() => handleEditProduct(product)}
-                                title="Edit Software Specifications"
-                              >
-                                <Edit3 size={13} />
-                                <span>Edit</span>
-                              </button>
-
-                              <button 
-                                className="btn btn-secondary btn-xs"
-                                onClick={() => handlePreview(product)}
-                                title="Preview on Public Storefront"
-                              >
-                                <Eye size={13} />
-                                <span>Preview</span>
-                              </button>
-
-                              {product.status === 'draft' ? (
-                                <button 
-                                  className="btn btn-primary btn-xs"
-                                  onClick={() => handleToggle(product.id)}
-                                  title="Publish software to live marketplace"
-                                >
-                                  Publish Software
-                                </button>
-                              ) : product.status === 'published' ? (
-                                <button 
-                                  className="btn btn-secondary btn-xs"
-                                  onClick={() => handleToggle(product.id)}
-                                  title="Unpublish software and move to drafts"
-                                >
-                                  Unpublish
-                                </button>
-                              ) : null}
-
-                              {product.status === 'archived' ? (
-                                <button 
-                                  className="btn btn-secondary btn-xs"
-                                  onClick={() => handleArchive(product.id, product.name)}
-                                  title="Restore archived software to drafts"
-                                >
-                                  Restore Software
-                                </button>
-                              ) : (
-                                <button 
-                                  className="btn btn-secondary btn-xs"
-                                  onClick={() => handleArchive(product.id, product.name)}
-                                  title="Move to archives without deleting"
-                                >
-                                  Archive Software
-                                </button>
-                              )}
-
-                              <button 
-                                className="icon-action-btn delete-btn"
-                                onClick={() => handleDelete(product.id, product.name)}
-                                title="Permanently delete from database"
-                              >
-                                <Trash2 size={13} />
+                    </thead>
+                    <tbody>
+                      {displayedProducts.length === 0 ? (
+                        <tr>
+                          <td colSpan="6">
+                            <div className="admin-empty-state">
+                              <div className="admin-empty-icon"><Package size={24} /></div>
+                              <h4 className="admin-empty-title">No software matches your criteria</h4>
+                              <p className="admin-empty-desc">
+                                Try clearing filters or search keywords, or create a new software entry.
+                              </p>
+                              <button className="btn btn-primary btn-sm" onClick={handleAddNewProduct}>
+                                <Plus size={14} />
+                                <span>Add Software</span>
                               </button>
                             </div>
                           </td>
                         </tr>
-                      ))
-                    )}
-                  </tbody>
-                </table>
+                      ) : (
+                        displayedProducts.map(product => {
+                          const status = product.status || 'published';
+                          const hasDemo = Boolean(product.demoUrl && product.demoUrl.startsWith('http'));
+                          const versionStr = product.version || '1.0.0';
+                          const metaText = `v${versionStr} • /${product.slug}`;
+
+                          return (
+                            <tr key={product.id}>
+                              <td>
+                                <div className="software-cell">
+                                  <img
+                                    src={product.coverImage || product.screenshots?.[0]?.url || 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=80'}
+                                    alt={product.name}
+                                    className="software-thumb"
+                                  />
+                                  <div className="software-cell-info">
+                                    <strong className="software-cell-name" title={product.name}>
+                                      {product.name}
+                                    </strong>
+                                    <span className="software-cell-meta" title={metaText}>
+                                      {metaText}
+                                    </span>
+                                  </div>
+                                </div>
+                              </td>
+
+                              <td>
+                                <div className="software-cat-cell">
+                                  <span className="software-cat-badge" title={product.category}>
+                                    {product.category}
+                                  </span>
+                                  {product.industry && (
+                                    <span className="software-industry-text" title={product.industry}>
+                                      {product.industry}
+                                    </span>
+                                  )}
+                                </div>
+                              </td>
+
+                              <td>
+                                <span className="software-price-text tabular-nums">
+                                  {product.pricing?.priceDisplay || 'Contact'}
+                                </span>
+                              </td>
+
+                              <td>
+                                {hasDemo ? (
+                                  <a
+                                    href={product.demoUrl}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    className="software-demo-link"
+                                    title="Open Live Test Sandbox"
+                                  >
+                                    <ExternalLink size={12} />
+                                    <span>Active Demo</span>
+                                  </a>
+                                ) : (
+                                  <span className="software-demo-inactive">Inactive</span>
+                                )}
+                              </td>
+
+                              <td>
+                                <span className={`admin-status-badge software-status-badge admin-status-${status}`}>
+                                  <span className="status-dot" />
+                                  {status === 'published' ? 'Published' : status === 'draft' ? 'Draft' : 'Archived'}
+                                </span>
+                              </td>
+
+                              <td className="text-right">
+                                <div className="software-actions-row">
+                                  <button
+                                    type="button"
+                                    className="sw-action-btn sw-action-edit"
+                                    onClick={() => handleEditProduct(product)}
+                                    title="Edit Software"
+                                    aria-label={`Edit ${product.name}`}
+                                  >
+                                    <Edit3 size={13} />
+                                    <span>Edit</span>
+                                  </button>
+
+                                  <button
+                                    type="button"
+                                    className="sw-action-icon"
+                                    onClick={() => handlePreview(product)}
+                                    title="Preview on Storefront"
+                                    aria-label={`Preview ${product.name}`}
+                                  >
+                                    <Eye size={14} />
+                                  </button>
+
+                                  {status === 'draft' ? (
+                                    <button
+                                      type="button"
+                                      className="sw-action-icon sw-action-publish"
+                                      onClick={() => handleToggle(product.id)}
+                                      title="Publish Software"
+                                      aria-label={`Publish ${product.name}`}
+                                    >
+                                      <Globe size={14} />
+                                    </button>
+                                  ) : status === 'published' ? (
+                                    <button
+                                      type="button"
+                                      className="sw-action-icon sw-action-unpublish"
+                                      onClick={() => handleToggle(product.id)}
+                                      title="Unpublish (Move to Draft)"
+                                      aria-label={`Unpublish ${product.name}`}
+                                    >
+                                      <EyeOff size={14} />
+                                    </button>
+                                  ) : null}
+
+                                  {status === 'archived' ? (
+                                    <button
+                                      type="button"
+                                      className="sw-action-icon sw-action-restore"
+                                      onClick={() => handleArchive(product.id, product.name)}
+                                      title="Restore to Drafts"
+                                      aria-label={`Restore ${product.name}`}
+                                    >
+                                      <ArchiveRestore size={14} />
+                                    </button>
+                                  ) : (
+                                    <button
+                                      type="button"
+                                      className="sw-action-icon sw-action-archive"
+                                      onClick={() => handleArchive(product.id, product.name)}
+                                      title="Archive Software"
+                                      aria-label={`Archive ${product.name}`}
+                                    >
+                                      <Archive size={14} />
+                                    </button>
+                                  )}
+
+                                  <button
+                                    type="button"
+                                    className="sw-action-icon sw-action-delete"
+                                    onClick={() => handleDelete(product.id, product.name)}
+                                    title="Delete Permanently"
+                                    aria-label={`Delete ${product.name}`}
+                                  >
+                                    <Trash2 size={14} />
+                                  </button>
+                                </div>
+                              </td>
+                            </tr>
+                          );
+                        })
+                      )}
+                    </tbody>
+                  </table>
+                </div>
               </div>
             </div>
           )}
@@ -2232,105 +2275,157 @@ export default function AdminPanel({
                 </select>
               </div>
 
-              <div className="admin-table-card">
-                <table className="admin-data-table">
-                  <thead>
-                    <tr>
-                      <th>License ID</th>
-                      <th>Software</th>
-                      <th>Customer & Organization</th>
-                      <th>Bound Domain</th>
-                      <th>License Key</th>
-                      <th>Status</th>
-                      <th className="text-right">Actions</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {filteredLicenses.length === 0 ? (
+              <div className="admin-table-card licenses-table-card">
+                <div className="licenses-table-scroll-wrap">
+                  <table className="admin-data-table licenses-data-table">
+                    <colgroup>
+                      <col className="col-lic-id" />
+                      <col className="col-lic-software" />
+                      <col className="col-lic-customer" />
+                      <col className="col-lic-domain" />
+                      <col className="col-lic-key" />
+                      <col className="col-lic-status" />
+                      <col className="col-lic-actions" />
+                    </colgroup>
+                    <thead>
                       <tr>
-                        <td colSpan="7">
-                          <div className="admin-empty-state">
-                            <div className="admin-empty-icon"><ShieldCheck size={24} /></div>
-                            <h4 className="admin-empty-title">No software licenses found</h4>
-                            <p className="admin-empty-desc">
-                              Software licenses will appear here once issued to enterprise customers.
-                            </p>
-                          </div>
-                        </td>
+                        <th>License ID</th>
+                        <th>Software</th>
+                        <th>Customer &amp; Organization</th>
+                        <th>Bound Domain</th>
+                        <th>License Key</th>
+                        <th>Status</th>
+                        <th className="text-right">Actions</th>
                       </tr>
-                    ) : (
-                      filteredLicenses.map(lic => {
-                        const isRevealed = revealedKeys.has(lic.id);
-                        return (
-                          <tr key={lic.id}>
-                            <td><span className="cell-mono font-bold">{lic.id}</span></td>
-                            <td><span className="badge badge-subtle">{lic.productName}</span></td>
-                            <td>
-                              <div>
-                                <strong className="cell-title">{lic.customerName}</strong>
-                                <span className="cell-slug">{lic.company}</span>
-                              </div>
-                            </td>
-                            <td><span className="cell-mono text-xs">{lic.domain}</span></td>
-                            <td>
-                              <div className="key-cell-wrap">
-                                <span className="cell-mono text-xs">
-                                  {isRevealed ? lic.key : '••••-••••-••••-••••'}
+                    </thead>
+                    <tbody>
+                      {filteredLicenses.length === 0 ? (
+                        <tr>
+                          <td colSpan="7">
+                            <div className="admin-empty-state">
+                              <div className="admin-empty-icon"><ShieldCheck size={24} /></div>
+                              <h4 className="admin-empty-title">No software licenses found</h4>
+                              <p className="admin-empty-desc">
+                                Software licenses will appear here once issued to enterprise customers.
+                              </p>
+                            </div>
+                          </td>
+                        </tr>
+                      ) : (
+                        filteredLicenses.map(lic => {
+                          const isRevealed = revealedKeys.has(lic.id);
+                          const softwareLabel = lic.productName || lic.product || '—';
+                          const customerLabel = lic.customerName || lic.clientName || '—';
+                          const orgLabel = lic.company || (lic.customerName && lic.clientName && lic.clientName !== lic.customerName ? lic.clientName : '');
+                          const statusKey = (lic.status || 'Active').toLowerCase();
+
+                          return (
+                            <tr key={lic.id}>
+                              <td>
+                                <span className="lic-id-text" title={lic.id}>{lic.id}</span>
+                              </td>
+
+                              <td>
+                                <span className="lic-software-badge" title={softwareLabel}>
+                                  {softwareLabel}
                                 </span>
-                                <button 
-                                  className="icon-action-btn"
-                                  onClick={() => handleToggleKeyReveal(lic.id)}
-                                  title={isRevealed ? 'Mask Key' : 'Reveal Key'}
-                                >
-                                  {isRevealed ? <EyeOff size={13} /> : <Eye size={13} />}
-                                </button>
-                                <button 
-                                  className="icon-action-btn"
-                                  onClick={() => handleCopyKey(lic.key)}
-                                  title="Copy Key to Clipboard"
-                                >
-                                  <Copy size={13} />
-                                </button>
-                              </div>
-                            </td>
-                            <td>
-                              <span className={`status-pill ${
-                                lic.status === 'Active' ? 'pill-closed' : lic.status === 'Revoked' ? 'status-archived' : 'pill-contacted'
-                              }`}>
-                                {lic.status}
-                              </span>
-                            </td>
-                            <td className="text-right">
-                              <div className="table-actions-cluster">
-                                <button 
-                                  className="btn btn-secondary btn-xs"
-                                  onClick={() => setSelectedLicense(lic)}
-                                >
-                                  View Details
-                                </button>
-                                <button 
-                                  className="btn btn-secondary btn-xs"
-                                  onClick={() => handleToggleLicenseStatus(lic.id)}
-                                >
-                                  {lic.status === 'Active' ? 'Deactivate' : 'Activate'}
-                                </button>
-                                {lic.status !== 'Revoked' && (
-                                  <button 
-                                    className="icon-action-btn delete-btn"
-                                    onClick={() => handleRevokeLicense(lic.id)}
-                                    title="Revoke License"
+                              </td>
+
+                              <td>
+                                <div className="lic-customer-cell">
+                                  <strong className="lic-customer-name" title={customerLabel}>
+                                    {customerLabel}
+                                  </strong>
+                                  {orgLabel && (
+                                    <span className="lic-customer-org" title={orgLabel}>
+                                      {orgLabel}
+                                    </span>
+                                  )}
+                                </div>
+                              </td>
+
+                              <td>
+                                <span className="lic-domain-text" title={lic.domain}>
+                                  {lic.domain || '—'}
+                                </span>
+                              </td>
+
+                              <td>
+                                <div className="lic-key-cell">
+                                  <span
+                                    className="lic-key-value"
+                                    title={isRevealed ? lic.key : 'License key hidden — click eye icon to reveal'}
                                   >
-                                    <XCircle size={13} />
+                                    {isRevealed ? lic.key : '••••-••••-••••-••••'}
+                                  </span>
+                                  <div className="lic-key-icons">
+                                    <button
+                                      type="button"
+                                      className="lic-key-icon-btn"
+                                      onClick={() => handleToggleKeyReveal(lic.id)}
+                                      title={isRevealed ? 'Hide License Key' : 'Show License Key'}
+                                      aria-label={isRevealed ? `Hide key for ${lic.id}` : `Show key for ${lic.id}`}
+                                    >
+                                      {isRevealed ? <EyeOff size={13} /> : <Eye size={13} />}
+                                    </button>
+                                    <button
+                                      type="button"
+                                      className="lic-key-icon-btn"
+                                      onClick={() => handleCopyKey(lic.key)}
+                                      title="Copy License Key"
+                                      aria-label={`Copy key for ${lic.id}`}
+                                    >
+                                      <Copy size={13} />
+                                    </button>
+                                  </div>
+                                </div>
+                              </td>
+
+                              <td>
+                                <span className={`lic-status-badge lic-status-${statusKey}`}>
+                                  <span className="status-dot" />
+                                  {lic.status}
+                                </span>
+                              </td>
+
+                              <td className="text-right">
+                                <div className="lic-actions-row">
+                                  <button
+                                    type="button"
+                                    className="lic-action-btn"
+                                    onClick={() => setSelectedLicense(lic)}
+                                    title="View License Details"
+                                  >
+                                    View Details
                                   </button>
-                                )}
-                              </div>
-                            </td>
-                          </tr>
-                        );
-                      })
-                    )}
-                  </tbody>
-                </table>
+                                  <button
+                                    type="button"
+                                    className={`lic-action-btn ${lic.status === 'Active' ? 'lic-action-deactivate' : 'lic-action-activate'}`}
+                                    onClick={() => handleToggleLicenseStatus(lic.id)}
+                                    title={lic.status === 'Active' ? 'Deactivate License' : 'Activate License'}
+                                  >
+                                    {lic.status === 'Active' ? 'Deactivate' : 'Activate'}
+                                  </button>
+                                  {lic.status !== 'Revoked' && (
+                                    <button
+                                      type="button"
+                                      className="lic-action-icon lic-action-revoke"
+                                      onClick={() => handleRevokeLicense(lic.id)}
+                                      title="Revoke License"
+                                      aria-label={`Revoke ${lic.id}`}
+                                    >
+                                      <XCircle size={14} />
+                                    </button>
+                                  )}
+                                </div>
+                              </td>
+                            </tr>
+                          );
+                        })
+                      )}
+                    </tbody>
+                  </table>
+                </div>
               </div>
             </div>
           )}
@@ -2536,13 +2631,13 @@ export default function AdminPanel({
             <div className="inquiry-modal-body">
               <div className="inq-detail-row">
                 <span className="inq-lbl">Software Product:</span>
-                <strong>{selectedLicense.productName}</strong>
+                <strong>{selectedLicense.productName || selectedLicense.product || '—'}</strong>
               </div>
               <div className="inq-detail-row">
                 <span className="inq-lbl">License Key:</span>
-                <div className="key-cell-wrap">
+                <div className="lic-key-cell">
                   <span className="cell-mono text-sm font-bold">{selectedLicense.key}</span>
-                  <button className="btn btn-secondary btn-xs" onClick={() => handleCopyKey(selectedLicense.key)}>
+                  <button type="button" className="lic-action-btn" onClick={() => handleCopyKey(selectedLicense.key)}>
                     <Copy size={12} />
                     <span>Copy</span>
                   </button>
@@ -2550,11 +2645,14 @@ export default function AdminPanel({
               </div>
               <div className="inq-detail-row">
                 <span className="inq-lbl">Customer:</span>
-                <span>{selectedLicense.customerName} ({selectedLicense.customerEmail})</span>
+                <span>
+                  {selectedLicense.customerName || selectedLicense.clientName || '—'}
+                  {selectedLicense.customerEmail ? ` (${selectedLicense.customerEmail})` : ''}
+                </span>
               </div>
               <div className="inq-detail-row">
                 <span className="inq-lbl">Organization:</span>
-                <span>{selectedLicense.company}</span>
+                <span>{selectedLicense.company || selectedLicense.clientName || '—'}</span>
               </div>
               <div className="inq-detail-row">
                 <span className="inq-lbl">Bound Domain:</span>
@@ -2562,17 +2660,18 @@ export default function AdminPanel({
               </div>
               <div className="inq-detail-row">
                 <span className="inq-lbl">License Status:</span>
-                <span className={`status-pill ${selectedLicense.status === 'Active' ? 'pill-closed' : 'status-archived'}`}>
+                <span className={`lic-status-badge lic-status-${(selectedLicense.status || 'Active').toLowerCase()}`}>
+                  <span className="status-dot" />
                   {selectedLicense.status}
                 </span>
               </div>
               <div className="inq-detail-row">
                 <span className="inq-lbl">Issued Date:</span>
-                <span>{selectedLicense.issuedDate}</span>
+                <span>{selectedLicense.issuedDate || '—'}</span>
               </div>
               <div className="inq-detail-row">
                 <span className="inq-lbl">Term:</span>
-                <span>{selectedLicense.expiryDate}</span>
+                <span>{selectedLicense.expiryDate || selectedLicense.validUntil || '—'}</span>
               </div>
             </div>
 
