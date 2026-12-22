@@ -10113,7 +10113,8 @@ button {
 
 /* Homepage catalog layout refinements: preserve all content, improve spacing and flow. */
 @media (min-width: 1200px) {
-  .container { max-width: 1640px; }
+  .market-navbar .container,
+  .featured-software-section > .container { max-width: 1400px; }
 }
 
 .featured-software-section { padding: 20px 0 48px; }
@@ -10141,7 +10142,11 @@ button {
 }
 .featured-software-section .pro-category-tab { flex: 0 0 auto; min-height: 40px; padding: 7px 14px; }
 .featured-software-section .software-cards-grid { align-items: stretch; gap: 18px; }
-.featured-software-section .card-screenshot-wrap .preview-graphic.compact { height: 140px; }
+.featured-software-section .card-screenshot-wrap .product-screenshot-frame { height: 140px !important; }
+.featured-software-section .card-screenshot-wrap .product-screenshot-img {
+  object-fit: contain;
+  background: #15181E;
+}
 .featured-software-section .software-card-enhanced { min-width: 0; height: 100%; }
 .featured-software-section .card-info-pane { padding: 12px 13px 11px; }
 .featured-software-section .card-name { font-size: 14px; line-height: 1.35; height: 38px; }
@@ -10150,10 +10155,6 @@ button {
 
 @media (min-width: 900px) and (max-width: 1199px) {
   .featured-software-section .software-cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-
-@media (min-width: 1200px) {
-  .featured-software-section .card-screenshot-wrap .preview-graphic.compact { height: 168px; }
 }
 
 @media (max-width: 768px) {
