@@ -219,7 +219,7 @@ export default function App() {
 
   const handleHeroSearchSubmit = (query, catId) => {
     setSearchQuery(query);
-    if (catId && catId !== 'all') {
+    if (catId) {
       setSelectedCategory(catId);
     }
     const catalogSection = document.getElementById('featured-software');
@@ -487,8 +487,12 @@ export default function App() {
         <main>
           {/* STEP 1: Streamlined Hero Section */}
           <Hero 
+            products={products.filter(p => p.status !== 'draft')}
             onSearchSubmit={handleHeroSearchSubmit}
             selectedCategory={selectedCategory}
+            onSelectCategory={setSelectedCategory}
+            searchQuery={searchQuery}
+            onSearchChange={setSearchQuery}
           />
 
           {/* STEP 2: Production-Ready Software Catalog (4 Cards per row) */}

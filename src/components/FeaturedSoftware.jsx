@@ -7,7 +7,6 @@ import {
   ShoppingCart,
   Star,
 } from "lucide-react";
-import { CATEGORIES } from "../data/products";
 import { productService } from "../services/productService";
 import ProductScreenshot from "./ProductScreenshot";
 import ScreenshotGalleryModal from "./ScreenshotGalleryModal";
@@ -102,42 +101,6 @@ export default function FeaturedSoftware({
               deployment, and zero recurring royalties.
             </p>
           </div>
-        </div>
-
-        {/* Category Tabs Bar */}
-        <div className="pro-category-tabs-nav" role="tablist">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeFilterTab === "all"}
-            className={`pro-category-tab ${activeFilterTab === "all" ? "active" : ""}`}
-            onClick={() => handleTabClick("all")}
-          >
-            <span className="tab-title">All Software</span>
-            <span className="tab-count-badge">{sourceProducts.length}</span>
-          </button>
-          {CATEGORIES.map((cat) => {
-            const count = sourceProducts.filter(
-              (p) => p.categoryId === cat.id,
-            ).length;
-            return (
-              <button
-                key={cat.id}
-                type="button"
-                role="tab"
-                aria-selected={activeFilterTab === cat.id}
-                className={`pro-category-tab ${activeFilterTab === cat.id ? "active" : ""}`}
-                onClick={() => handleTabClick(cat.id)}
-              >
-                <span className="tab-title">{cat.name}</span>
-                <span
-                  className={`tab-count-badge ${count === 0 ? "badge-zero" : ""}`}
-                >
-                  {count}
-                </span>
-              </button>
-            );
-          })}
         </div>
 
         {/* Active Search Indicator */}
@@ -304,17 +267,17 @@ export default function FeaturedSoftware({
           </div>
         )}
 
-        {/* Bottom Catalog Action Bar */}
-        <div
-          className="catalog-bottom-bar"
-          style={{
-            marginTop: "28px",
-            display: "flex",
-            justifyContent: "center",
-            alignItems: "center",
-          }}
-        >
-          {activeFilterTab !== "all" || (searchQuery && searchQuery.trim()) ? (
+        {/* Bottom Catalog Action Bar (only shown when filtered) */}
+        {(activeFilterTab !== "all" || (searchQuery && searchQuery.trim())) && (
+          <div
+            className="catalog-bottom-bar"
+            style={{
+              marginTop: "22px",
+              display: "flex",
+              justifyContent: "center",
+              alignItems: "center",
+            }}
+          >
             <button
               type="button"
               className="btn btn-secondary btn-md"
@@ -326,37 +289,8 @@ export default function FeaturedSoftware({
               <span>View All Software ({sourceProducts.length} Suites)</span>
               <ArrowRight size={14} />
             </button>
-          ) : (
-            <div
-              className="catalog-count-note"
-              style={{
-                fontSize: "13px",
-                color: "var(--text-secondary)",
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "8px",
-                padding: "6px 16px",
-                background: "var(--bg-soft)",
-                borderRadius: "var(--radius-pill)",
-                border: "1px solid var(--border)",
-              }}
-            >
-              <span
-                style={{
-                  width: "8px",
-                  height: "8px",
-                  borderRadius: "50%",
-                  backgroundColor: "#10B981",
-                  display: "inline-block",
-                }}
-              />
-              <span>
-                Showing all {sourceProducts.length} production-ready enterprise
-                software suites
-              </span>
-            </div>
-          )}
-        </div>
+          </div>
+        )}
       </div>
 
       {/* Screenshot Gallery Modal */}
