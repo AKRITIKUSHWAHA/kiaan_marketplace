@@ -3695,9 +3695,35 @@ button {
 .brand-anchor {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
   text-decoration: none;
   flex-shrink: 0;
+}
+
+.brand-logo-img {
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  max-width: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid rgba(245, 130, 32, 0.35);
+  box-shadow: 0 2px 10px rgba(245, 130, 32, 0.22);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.brand-anchor:hover .brand-logo-img {
+  transform: scale(1.04);
+  border-color: rgba(245, 130, 32, 0.7);
+  box-shadow: 0 3px 14px rgba(245, 130, 32, 0.35);
+}
+
+.brand-logo-img.small {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  max-width: 34px;
 }
 
 .brand-mark {
