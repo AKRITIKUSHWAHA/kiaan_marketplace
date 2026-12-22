@@ -219,13 +219,16 @@ export default function App() {
 
   const handleHeroSearchSubmit = (query, catId) => {
     setSearchQuery(query);
-    if (catId && catId !== 'all') {
-      setSelectedCategory(catId);
-    }
+    setSelectedCategory(catId || 'all');
     const catalogSection = document.getElementById('featured-software');
     if (catalogSection) {
       catalogSection.scrollIntoView({ behavior: 'smooth' });
     }
+  };
+
+  const handleResetCatalogFilters = () => {
+    setSearchQuery('');
+    setSelectedCategory('all');
   };
 
   // View Navigation Handlers
@@ -487,8 +490,11 @@ export default function App() {
         <main>
           {/* STEP 1: Streamlined Hero Section */}
           <Hero 
+            searchQuery={searchQuery}
+            onSearchChange={setSearchQuery}
             onSearchSubmit={handleHeroSearchSubmit}
             selectedCategory={selectedCategory}
+            onCategoryChange={setSelectedCategory}
           />
 
           {/* STEP 2: Production-Ready Software Catalog (4 Cards per row) */}
@@ -497,6 +503,8 @@ export default function App() {
             selectedCategory={selectedCategory}
             onSelectCategory={setSelectedCategory}
             searchQuery={searchQuery}
+            onClearSearch={() => setSearchQuery('')}
+            onResetFilters={handleResetCatalogFilters}
             onViewDetails={handleViewProduct}
             onLaunchDemo={handleLaunchDemo}
             onAddToCart={handleAddToCart}

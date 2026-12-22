@@ -2,88 +2,164 @@ import React, { useState } from 'react';
 import { 
   Play, 
   ArrowRight, 
-  Image as ImageIcon,
-  FileText,
   ShoppingCart,
+  Check,
+  List,
   Star
 } from 'lucide-react';
 import { CATEGORIES } from '../data/products';
 import { productService } from '../services/productService';
 import ProductScreenshot from './ProductScreenshot';
 import ScreenshotGalleryModal from './ScreenshotGalleryModal';
-import DocumentationModal from './DocumentationModal';
+
+// Featured 4-card landing page configuration (preserves all 7 products in catalog/DB)
+// Note: previewMetrics are sample figures rendered ONLY in dev preview (import.meta.env.DEV)
+// when verified rating/review/sales data is not yet present on the product record.
+const FEATURED_LANDING_SLOTS = [
+  {
+    id: 'recruitflow-pro-saas',
+    coverImage: '/posters/property-os.jpg',
+    demoUrl: 'https://property-ui.kiaansoftwaredemo.shop/',
+    priceDisplay: '₹1,499',
+    badge: { label: 'Flagship', variant: 'flagship' },
+    previewMetrics: { rating: 4.8, reviewsCount: 24, sales: 120 }
+  },
+  {
+    id: 'kiaan-erp-enterprise',
+    coverImage: '/posters/propmanager-pro.jpg',
+    demoUrl: 'https://propertythree.softwaredemolive.live/',
+    priceDisplay: '₹1,799',
+    badge: { label: 'Popular', variant: 'popular' },
+    previewMetrics: { rating: 4.9, reviewsCount: 31, sales: 145 }
+  },
+  {
+    id: 'kiaan-workforce-hrms',
+    coverImage: '/posters/payroll-hrms.jpg',
+    demoUrl: 'https://payroll-demo.kiaansoftware.com/',
+    priceDisplay: '₹1,999',
+    badge: { label: 'Featured', variant: 'featured' },
+    previewMetrics: { rating: 4.8, reviewsCount: 19, sales: 98 }
+  },
+  {
+    id: 'kiaan-pulse-crm',
+    coverImage: '/posters/whatsapp-crm.jpg',
+    demoUrl: 'https://whatsapp-crm.kiaansoftwaredemo.shop/',
+    priceDisplay: '₹1,699',
+    badge: { label: 'New Arrival', variant: 'new' },
+    previewMetrics: { rating: 4.7, reviewsCount: 16, sales: 84 }
+  }
+];
 
 export default function FeaturedSoftware({ 
   products = null,
   selectedCategory = 'all', 
   onSelectCategory,
   searchQuery = '', 
+  onClearSearch,
+  onResetFilters,
   onViewDetails, 
   onLaunchDemo,
   onAddToCart
 }) {
-  const [activeFilterTab, setActiveFilterTab] = useState(selectedCategory || 'all');
-  const [sortBy, setSortBy] = useState('featured');
-
   // Modals local state
   const [screenshotModalProduct, setScreenshotModalProduct] = useState(null);
-  const [docModalProduct, setDocModalProduct] = useState(null);
 
-  const sourceProducts = products && products.length > 0 ? products : productService.getPublishedProducts();
+  const rawProducts = products && products.length > 0 ? products : productService.getPublishedProducts();
+  const activeCategory = selectedCategory || 'all';
+  const activeCategoryObj = CATEGORIES.find(c => c.id === activeCategory);
+  const hasActiveFilter = activeCategory !== 'all' || Boolean(searchQuery && searchQuery.trim());
 
-  React.useEffect(() => {
-    if (selectedCategory) {
-      setActiveFilterTab(selectedCategory);
-    }
-  }, [selectedCategory]);
+  // Enrich featured products with their real project posters, live demo URLs, approved prices & editorial badges
+  const slotById = new Map(FEATURED_LANDING_SLOTS.map(slot => [slot.id, slot]));
+  const enrichedProducts = rawProducts.map(product => {
+    const slot = slotById.get(product.id);
+    if (!slot) return product;
+    return {
+      ...product,
+      coverImage: slot.coverImage,
+      demoUrl: slot.demoUrl,
+      editorialBadge: slot.badge,
+      previewMetrics: slot.previewMetrics,
+      pricing: {
+        ...(product.pricing || {}),
+        priceDisplay: slot.priceDisplay
+      },
+      pricingTiers: {
+        ...(product.pricingTiers || {}),
+        regular: slot.priceDisplay
+      }
+    };
+  });
 
-  const handleTabClick = (catId) => {
-    setActiveFilterTab(catId);
-    if (onSelectCategory) {
-      onSelectCategory(catId);
+  // Landing default view shows exactly the 4 selected featured cards;
+  // searching/filtering searches across the full published catalog.
+  const featuredFourProducts = FEATURED_LANDING_SLOTS
+    .map(slot => enrichedProducts.find(p => p.id === slot.id))
+    .filter(Boolean);
+
+  const handleResetAll = () => {
+    if (onResetFilters) {
+      onResetFilters();
+    } else {
+      if (onSelectCategory) onSelectCategory('all');
+      if (onClearSearch) onClearSearch();
     }
   };
 
   const handleLiveDemoClick = (product) => {
-    if (onLaunchDemo) {
-      onLaunchDemo(product);
-    } else if (product.demoUrl) {
+    if (product?.demoUrl && product.demoUrl.startsWith('http')) {
       window.open(product.demoUrl, '_blank', 'noopener,noreferrer');
+    } else if (onLaunchDemo) {
+      onLaunchDemo(product);
+    }
+  };
+
+  const handleViewFeaturesClick = (product) => {
+    if (onViewDetails) {
+      onViewDetails(product);
+      setTimeout(() => {
+        const el = document.getElementById('section-features');
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }, 120);
     }
   };
 
   // Filter products based on search query and category
-  const filteredProducts = sourceProducts.filter(product => {
-    // 1. Category Filter
-    if (activeFilterTab !== 'all' && product.categoryId !== activeFilterTab) {
-      return false;
-    }
+  const filteredProducts = hasActiveFilter
+    ? enrichedProducts.filter(product => {
+        // 1. Category Filter
+        if (activeCategory !== 'all' && product.categoryId !== activeCategory) {
+          return false;
+        }
 
-    // 2. Search Query Filter
-    if (searchQuery && searchQuery.trim()) {
-      const q = searchQuery.toLowerCase().trim();
-      const nameMatch = product.name?.toLowerCase().includes(q);
-      const descMatch = product.shortDesc?.toLowerCase().includes(q) || product.description?.toLowerCase().includes(q);
-      const tagMatch = product.tags?.some(tag => tag.toLowerCase().includes(q));
-      const catMatch = product.category?.toLowerCase().includes(q);
-      const stackMatch = product.techStack?.some(tech => tech.toLowerCase().includes(q));
+        // 2. Search Query Filter
+        if (searchQuery && searchQuery.trim()) {
+          const q = searchQuery.toLowerCase().trim();
+          const nameMatch = product.name?.toLowerCase().includes(q);
+          const descMatch = product.shortDesc?.toLowerCase().includes(q) || product.fullDesc?.toLowerCase().includes(q) || product.description?.toLowerCase().includes(q);
+          const tagMatch = product.tags?.some(tag => tag.toLowerCase().includes(q));
+          const catMatch = product.category?.toLowerCase().includes(q);
+          const stackMatch = Array.isArray(product.techStack)
+            ? product.techStack.some(tech => tech.toLowerCase().includes(q))
+            : typeof product.techStack === 'string' && product.techStack.toLowerCase().includes(q);
+          const moduleMatch = product.modules?.some(mod => mod.toLowerCase().includes(q));
 
-      if (!nameMatch && !descMatch && !tagMatch && !catMatch && !stackMatch) {
-        return false;
-      }
-    }
+          if (!nameMatch && !descMatch && !tagMatch && !catMatch && !stackMatch && !moduleMatch) {
+            return false;
+          }
+        }
 
-    return true;
-  });
+        return true;
+      })
+    : featuredFourProducts;
 
   return (
     <section id="featured-software" className="featured-software-section">
       <div className="container">
         
-        {/* Modern Section Header */}
+        {/* Clean Catalog Header */}
         <div className="catalog-header-wrap">
           <div className="catalog-title-group">
-            <span className="section-eyebrow">READY-TO-DEPLOY SUITES</span>
             <h2 className="catalog-headline">Production-Ready Software Suites</h2>
             <p className="catalog-subdeck">
               Enterprise-grade systems with 100% source code, self-hosted deployment, and zero recurring royalties.
@@ -91,42 +167,16 @@ export default function FeaturedSoftware({
           </div>
         </div>
 
-        {/* Category Tabs Bar */}
-        <div className="pro-category-tabs-nav" role="tablist">
-          <button 
-            type="button"
-            role="tab"
-            aria-selected={activeFilterTab === 'all'}
-            className={`pro-category-tab ${activeFilterTab === 'all' ? 'active' : ''}`}
-            onClick={() => handleTabClick('all')}
-          >
-            <span className="tab-title">All Software</span>
-            <span className="tab-count-badge">{sourceProducts.length}</span>
-          </button>
-          {CATEGORIES.map(cat => {
-            const count = sourceProducts.filter(p => p.categoryId === cat.id).length;
-            return (
-              <button 
-                key={cat.id} 
-                type="button"
-                role="tab"
-                aria-selected={activeFilterTab === cat.id}
-                className={`pro-category-tab ${activeFilterTab === cat.id ? 'active' : ''}`}
-                onClick={() => handleTabClick(cat.id)}
-              >
-                <span className="tab-title">{cat.name}</span>
-                <span className={`tab-count-badge ${count === 0 ? 'badge-zero' : ''}`}>{count}</span>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Active Search Indicator */}
-        {searchQuery && searchQuery.trim() && (
+        {/* Active Search / Category Filter Indicator */}
+        {hasActiveFilter && (
           <div className="search-status-bar">
-            <span>Showing results for: <strong>"{searchQuery}"</strong> ({filteredProducts.length} suites)</span>
-            <button type="button" className="btn-text-sm" onClick={() => onSelectCategory && onSelectCategory('all')}>
-              Clear search
+            <span>
+              Showing <strong>{filteredProducts.length}</strong> {filteredProducts.length === 1 ? 'suite' : 'suites'}
+              {activeCategoryObj ? <> in <strong>{activeCategoryObj.name}</strong></> : null}
+              {searchQuery && searchQuery.trim() ? <> matching <strong>"{searchQuery.trim()}"</strong></> : null}
+            </span>
+            <button type="button" className="btn-text-sm" onClick={handleResetAll}>
+              Clear filters
             </button>
           </div>
         )}
@@ -135,11 +185,11 @@ export default function FeaturedSoftware({
         {filteredProducts.length === 0 ? (
           <div className="catalog-empty-state">
             <h3>No software suites match your search</h3>
-            <p>Try resetting the category filter or searching for another keyword.</p>
+            <p>Try selecting another category in the search bar or searching for another keyword.</p>
             <button 
               type="button" 
               className="btn btn-secondary btn-sm"
-              onClick={() => handleTabClick('all')}
+              onClick={handleResetAll}
             >
               View All Software
             </button>
@@ -147,28 +197,60 @@ export default function FeaturedSoftware({
         ) : (
           <div className="software-cards-grid">
             {filteredProducts.map((product) => {
-              const priceText = product.pricing?.priceDisplay || product.pricingTiers?.regular || '₹24,999';
-              const ratingScore = (4.8 + (((product.id?.charCodeAt(0) || 7) % 3) * 0.1)).toFixed(1);
-              const salesCount = 28 + (((product.id?.charCodeAt(1) || 9) * 4) % 150);
+              const priceText = product.pricing?.priceDisplay || product.pricingTiers?.regular || '₹1,499';
+              const hasVerifiedRating = typeof product.rating === 'number' && product.rating > 0;
+              const hasVerifiedReviews = typeof product.reviewsCount === 'number' && product.reviewsCount > 0;
+              const hasVerifiedSales = typeof product.sales === 'number' && product.sales > 0;
+              const hasAnyVerified = hasVerifiedRating || hasVerifiedReviews || hasVerifiedSales;
+
+              const isDevSample = !hasAnyVerified && import.meta.env.DEV && Boolean(product.previewMetrics);
+              const displayRating = hasVerifiedRating
+                ? product.rating.toFixed(1)
+                : isDevSample
+                  ? product.previewMetrics.rating.toFixed(1)
+                  : null;
+              const displayReviews = hasVerifiedReviews
+                ? product.reviewsCount
+                : isDevSample
+                  ? product.previewMetrics.reviewsCount
+                  : null;
+              const displaySales = hasVerifiedSales
+                ? product.sales
+                : isDevSample
+                  ? product.previewMetrics.sales
+                  : null;
+
+              const cardBadge = product.editorialBadge || (product.isFlagship ? { label: 'Flagship', variant: 'flagship' } : null);
+
+              const rawFeatures =
+                (product.modules && product.modules.length > 0 && product.modules) ||
+                (product.tags && product.tags.length > 0 && product.tags) ||
+                (product.features && product.features.length > 0 && product.features) ||
+                [];
+              const cardFeatures = rawFeatures.slice(0, 3);
 
               return (
                 <div key={product.id} className="market-product-card software-card-enhanced">
                   
-                  {/* Card Image Area */}
-                  <div 
-                    className="card-screenshot-wrap"
-                    onClick={() => onViewDetails && onViewDetails(product)}
-                  >
-                    <ProductScreenshot product={product} height={140} />
-                    {product.isFlagship && (
-                      <span className="card-flagship-pill">★ Flagship</span>
-                    )}
+                  {/* 1. Inset Rounded Product Poster */}
+                  <div className="card-media-frame">
+                    <div 
+                      className="card-screenshot-wrap"
+                      onClick={() => onViewDetails && onViewDetails(product)}
+                    >
+                      <ProductScreenshot product={product} height={170} />
+                      {cardBadge && (
+                        <span className={`card-badge-pill badge-${cardBadge.variant}`}>
+                          {cardBadge.label}
+                        </span>
+                      )}
+                    </div>
                   </div>
 
                   {/* Card Main Info */}
                   <div className="card-info-pane">
                     
-                    {/* 1. Name */}
+                    {/* 2. Product Name */}
                     <h3 
                       className="card-name"
                       onClick={() => onViewDetails && onViewDetails(product)}
@@ -177,28 +259,67 @@ export default function FeaturedSoftware({
                       {product.name}
                     </h3>
 
-                    {/* Author & Category line */}
+                    {/* 3. Company Name & Software Category */}
                     <div className="card-author-line">
-                      <span>by <strong>Kiaan Technology</strong> in {product.category || 'Software'}</span>
+                      <span>by <strong>Kiaan Technology</strong></span>
+                      <span className="card-author-dot" aria-hidden="true">•</span>
+                      <span>{product.category || 'Software'}</span>
                     </div>
 
-                    {/* Price */}
+                    {/* 4. Product Price */}
                     <div className="card-price-container">
-                      <div className="price-tag-wrap">
-                        <span className="price-main">{priceText}</span>
-                      </div>
+                      <span className="price-main">{priceText}</span>
+                      <span className="price-term-note">One-time</span>
                     </div>
 
-                    {/* 2. Rating & Sales */}
-                    <div className="card-rating-sales-row">
-                      <div className="card-rating-stars-wrap">
-                        <span className="stars-symbol">★★★★★</span>
-                        <span className="rating-score-num">({ratingScore})</span>
+                    {/* 5. Compact Rating & Sales Row (Verified data, or clearly labelled dev preview sample) */}
+                    {(displayRating || displayReviews || displaySales) && (
+                      <div
+                        className="card-metrics-row"
+                        title={isDevSample ? 'Sample preview metrics (development mode only)' : undefined}
+                      >
+                        {displayRating && (
+                          <span className="card-metric-rating">
+                            <Star size={12} className="card-star-icon" aria-hidden="true" />
+                            <strong className="metric-rating-val">{displayRating}/5</strong>
+                          </span>
+                        )}
+                        {displayReviews && (
+                          <>
+                            <span className="metric-sep" aria-hidden="true">·</span>
+                            <span className="metric-reviews">{displayReviews} Reviews</span>
+                          </>
+                        )}
+                        {displaySales && (
+                          <>
+                            <span className="metric-pipe" aria-hidden="true">|</span>
+                            <span className="metric-sales">{displaySales} Sales</span>
+                          </>
+                        )}
+                        {isDevSample && (
+                          <span className="metric-sample-tag">Sample</span>
+                        )}
                       </div>
-                      <span className="sales-count-badge">{salesCount} Sales</span>
+                    )}
+
+                    {/* 6. Compact 3-Row Key Features */}
+                    <div className="card-feature-list">
+                      {cardFeatures.length > 0 ? (
+                        cardFeatures.map((feat, idx) => (
+                          <div key={idx} className="card-feature-row" title={feat}>
+                            <Check size={13} className="card-feature-check" aria-hidden="true" />
+                            <span className="card-feature-text">{feat}</span>
+                          </div>
+                        ))
+                      ) : (
+                        <div className="card-feature-row">
+                          <Check size={13} className="card-feature-check" aria-hidden="true" />
+                          <span className="card-feature-text">Self-Hosted Commercial Suite</span>
+                        </div>
+                      )}
                     </div>
 
-                    {/* 3. Actions: Add to Cart, Live Demo, Document */}
+                    {/* 7 & 8. Actions: Primary Add to Cart + Side-by-Side Live Demo & Features */}
                     <div className="card-marketplace-actions">
                       <button 
                         type="button"
@@ -223,34 +344,34 @@ export default function FeaturedSoftware({
                           }}
                           title={`Launch Live Interactive Demo for ${product.name}`}
                         >
-                          <Play size={11} />
+                          <Play size={12} />
                           <span>Live Demo</span>
                         </button>
 
                         <button 
                           type="button"
-                          className="card-btn-doc-view"
+                          className="card-btn-features"
                           onClick={(e) => {
                             e.stopPropagation();
-                            setDocModalProduct(product);
+                            handleViewFeaturesClick(product);
                           }}
-                          title={`View Technical Architecture and Documentation for ${product.name}`}
+                          title={`Explore key features of ${product.name}`}
                         >
-                          <FileText size={11} />
-                          <span>Document</span>
+                          <List size={13} />
+                          <span>Features</span>
                         </button>
                       </div>
                     </div>
 
-                    {/* Card Bottom Quick Link */}
+                    {/* 9. Bottom Centered View Full Details Link */}
                     <div className="card-details-footer">
                       <button 
                         type="button"
                         className="btn-link-details"
                         onClick={() => onViewDetails && onViewDetails(product)}
                       >
-                        <span>Full Details</span>
-                        <ArrowRight size={12} />
+                        <span>View Full Details</span>
+                        <ArrowRight size={13} />
                       </button>
                     </div>
 
@@ -263,23 +384,20 @@ export default function FeaturedSoftware({
         )}
 
         {/* Bottom Catalog Action Bar */}
-        <div className="catalog-bottom-bar" style={{ marginTop: '28px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-          {(activeFilterTab !== 'all' || (searchQuery && searchQuery.trim())) ? (
+        <div className="catalog-bottom-bar">
+          {hasActiveFilter ? (
             <button 
               type="button" 
               className="btn btn-secondary btn-md"
-              onClick={() => {
-                setActiveFilterTab('all');
-                if (onSelectCategory) onSelectCategory('all');
-              }}
+              onClick={handleResetAll}
             >
-              <span>View All Software ({sourceProducts.length} Suites)</span>
+              <span>View Featured Software ({featuredFourProducts.length} Suites)</span>
               <ArrowRight size={14} />
             </button>
           ) : (
-            <div className="catalog-count-note" style={{ fontSize: '13px', color: 'var(--text-secondary)', display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '6px 16px', background: 'var(--bg-soft)', borderRadius: 'var(--radius-pill)', border: '1px solid var(--border)' }}>
-              <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#10B981', display: 'inline-block' }} />
-              <span>Showing all {sourceProducts.length} production-ready enterprise software suites</span>
+            <div className="catalog-count-note">
+              <span className="catalog-count-dot" />
+              <span>Showing {featuredFourProducts.length} featured production-ready enterprise software suites</span>
             </div>
           )}
         </div>
@@ -291,15 +409,6 @@ export default function FeaturedSoftware({
         <ScreenshotGalleryModal 
           product={screenshotModalProduct}
           onClose={() => setScreenshotModalProduct(null)}
-          onViewDetails={onViewDetails}
-        />
-      )}
-
-      {/* Documentation Modal */}
-      {docModalProduct && (
-        <DocumentationModal 
-          product={docModalProduct}
-          onClose={() => setDocModalProduct(null)}
           onViewDetails={onViewDetails}
         />
       )}

@@ -197,6 +197,20 @@ export default function ProductDetailPage({
         'Access the application in your browser and complete the initial setup wizard.'
       ];
 
+  // Helper to style inline CLI commands, config files, and env keys without altering text
+  const formatInstructionText = (text) => {
+    if (!text || typeof text !== 'string') return text;
+    const tokenPattern = /(docker compose up -d --build|docker compose up -d|npm install && npm run build|npm run db:migrate|npm install|npm start|composer install --optimize-autoloader --no-dev|composer install --optimize-autoloader|php artisan key:generate|php artisan migrate --seed|php artisan storage:link|http:\/\/localhost:\d+|chmod \d+|\.env\.example|\.env|\/public|\bDB_DATABASE\b|\bDB_USERNAME\b|\bDB_PASSWORD\b|\bDB_HOST\b|\bDB_USER\b|\bAPP_URL\b|\bPORT\b)/g;
+    const parts = text.split(tokenPattern);
+    return parts.map((part, idx) =>
+      idx % 2 === 1 ? (
+        <code key={idx} className="install-inline-code">{part}</code>
+      ) : (
+        <React.Fragment key={idx}>{part}</React.Fragment>
+      )
+    );
+  };
+
   return (
     <div className="product-detail-page">
       
@@ -231,15 +245,15 @@ export default function ProductDetailPage({
           <div className="detail-badges-row">
             <span className="badge badge-gold">{product.category}</span>
             <span className="badge badge-subtle">
-              <Server size={12} className="inline mr-1 text-gold" />
-              Self-Hosted
+              <Server size={12} className="text-gold" />
+              <span>Self-Hosted</span>
             </span>
             {product.isFlagship && (
               <span className="badge badge-active">Flagship Suite</span>
             )}
             <span className="badge badge-subtle">
-              <Code2 size={12} className="inline mr-1 text-primary" />
-              100% Source Code Included
+              <Code2 size={12} className="text-primary" />
+              <span>100% Source Code Included</span>
             </span>
           </div>
 
@@ -362,426 +376,72 @@ export default function ProductDetailPage({
 
 
             {/* ============================================================= */}
-            {/* SECTION 1: OVERVIEW & FIT                                     */}
+            {/* SECTION 1: SOFTWARE OVERVIEW & ADVANTAGES                     */}
             {/* ============================================================= */}
             <section id="section-overview" className="detail-section-block">
               <div className="detail-tab-content">
                 <section className="detail-content-card">
-                  <h2 className="content-card-title">Software Overview & Ecosystem</h2>
+                  <h2 className="content-card-title">Software Overview</h2>
                   <div className="content-paragraphs">
                     <p className="lead-paragraph">{product.fullDesc || product.shortDesc}</p>
-                    <p>
-                      Built with modern enterprise standards, this software suite is delivered with complete, 
-                      unencrypted source code. It empowers your engineering and business teams to launch without 
-                      per-user subscription overhead, vendor lock-in, or third-party data tracking.
-                    </p>
                   </div>
-                </section>
 
-                {/* Who Should Use This Software */}
-                {product.whoShouldUse && (
-                  <section className="detail-content-card">
-                    <h2 className="content-card-title">Target Audience & Ideal Use-Cases</h2>
-                    <p className="audience-text">{product.whoShouldUse}</p>
-                  </section>
-                )}
+                  {/* Primary Use-Case & Audience (Merged from Target Audience) */}
+                  {product.whoShouldUse && (
+                    <div className="overview-audience-strip">
+                      <span className="overview-strip-label">IDEAL FOR</span>
+                      <p className="audience-text">{product.whoShouldUse}</p>
+                    </div>
+                  )}
+
+                  {/* Top 3-4 Product-Specific Highlights */}
+                  {product.features && product.features.length > 0 && (
+                    <div className="overview-highlights-block">
+                      <span className="overview-strip-label">KEY HIGHLIGHTS</span>
+                      <div className="overview-highlights-grid">
+                        {product.features.slice(0, 4).map((highlight, idx) => (
+                          <div key={idx} className="overview-highlight-item">
+                            <CheckCircle2 size={15} className="text-success flex-shrink-0" />
+                            <span>{highlight}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </section>
 
                 {/* 4 Sovereign Commercial Pillars */}
                 <section className="detail-content-card">
                   <h2 className="content-card-title">Commercial & Architecture Advantages</h2>
                   <div className="advantages-quad-grid">
                     <div className="adv-quad-card">
-                      <div className="adv-icon"><Server size={20} className="text-gold" /></div>
+                      <div className="adv-icon"><Server size={18} className="text-gold" /></div>
                       <div>
                         <strong>100% Data Sovereignty</strong>
-                        <p>Deploy on your private Linux, Docker, or Cloud server. Zero vendor telemetry or data leaks.</p>
+                        <p>Deploy on your private Linux, Docker, or Cloud server with zero vendor telemetry.</p>
                       </div>
                     </div>
                     <div className="adv-quad-card">
-                      <div className="adv-icon"><KeyRound size={20} className="text-gold" /></div>
+                      <div className="adv-icon"><KeyRound size={18} className="text-gold" /></div>
                       <div>
                         <strong>No Monthly Per-User Fees</strong>
-                        <p>One-time perpetual licensing. Unlimited internal employees, admins, and operational seats.</p>
+                        <p>One-time perpetual licensing with unlimited internal employees and admin seats.</p>
                       </div>
                     </div>
                     <div className="adv-quad-card">
-                      <div className="adv-icon"><Code2 size={20} className="text-gold" /></div>
+                      <div className="adv-icon"><Code2 size={18} className="text-gold" /></div>
                       <div>
                         <strong>Full Source Code Included</strong>
-                        <p>Complete unencrypted codebase (.php, .js, .sql, Docker) for complete customization control.</p>
+                        <p>Complete unencrypted codebase and deployment files for full customization control.</p>
                       </div>
                     </div>
                     <div className="adv-quad-card">
-                      <div className="adv-icon"><ShieldCheck size={20} className="text-gold" /></div>
+                      <div className="adv-icon"><ShieldCheck size={18} className="text-gold" /></div>
                       <div>
                         <strong>Direct Engineer Support</strong>
-                        <p>Direct consultation and optional adaptation services from Kiaan Technology software engineers.</p>
+                        <p>Direct consultation and adaptation services from Kiaan Technology engineers.</p>
                       </div>
                     </div>
-                  </div>
-                </section>
-              </div>
-            </section>
-
-            {/* ============================================================= */}
-            {/* SECTION 2: LIVE DEMO & TEST LOGINS (SECOND NUMBER)            */}
-            {/* ============================================================= */}
-            <section id="section-demo" className="detail-section-block">
-              <div className="detail-tab-content">
-                <section className="detail-content-card">
-                  <div className="demo-header-banner">
-                    <div>
-                      <h2 className="content-card-title">Live Interactive Demo Access</h2>
-                      <p className="content-sub-text">
-                        Test all available dashboards and administrative workflows in a sandbox environment.
-                      </p>
-                    </div>
-                    {hasLiveDemo && (
-                      <button 
-                        type="button"
-                        className="btn btn-gold btn-md"
-                        onClick={handleLiveDemoClick}
-                      >
-                        <Play size={15} />
-                        <span>Open Live Demo</span>
-                        <ExternalLink size={13} className="ml-1" />
-                      </button>
-                    )}
-                  </div>
-
-                  {/* Demo URL Bar */}
-                  <div className="demo-url-box">
-                    <Globe size={18} className="text-gold flex-shrink-0" />
-                    <div className="demo-url-text">
-                      <span className="demo-url-lbl">DEMO HOST URL:</span>
-                      <a 
-                        href={product.demoUrl || '#'} 
-                        target="_blank" 
-                        rel="noopener noreferrer" 
-                        className="demo-url-link font-mono"
-                      >
-                        {product.demoUrl || 'https://demo.kiaantechnology.com'}
-                      </a>
-                    </div>
-                    <button 
-                      type="button" 
-                      className="demo-copy-url-btn"
-                      onClick={() => handleCopy(product.demoUrl || 'https://demo.kiaantechnology.com', 'demo-url')}
-                    >
-                      <Copy size={13} />
-                      <span>{copiedKey === 'demo-url' ? 'Copied URL!' : 'Copy Link'}</span>
-                    </button>
-                  </div>
-
-                  {/* Multi-Role Demo Credentials Cards */}
-                  <div className="demo-accounts-stack">
-                    <h3 className="demo-accounts-heading">Pre-configured Demo Test Accounts:</h3>
-                    
-                    {demoAccounts.map((acc, idx) => (
-                      <div key={idx} className="demo-account-card">
-                        <div className="demo-acc-top">
-                          <div className="demo-acc-role-wrap">
-                            <span className="demo-acc-badge">{acc.role}</span>
-                            {acc.url && acc.url !== product.demoUrl && (
-                              <a href={acc.url} target="_blank" rel="noopener noreferrer" className="demo-acc-direct-link">
-                                <span>Login URL</span>
-                                <ExternalLink size={12} />
-                              </a>
-                            )}
-                          </div>
-                          {acc.note && <span className="demo-acc-note">{acc.note}</span>}
-                        </div>
-
-                        <div className="demo-acc-creds-row">
-                          <div className="cred-pill">
-                            <span className="cred-lbl">Email:</span>
-                            <span className="cred-val font-mono">{acc.email}</span>
-                            <button 
-                              type="button"
-                              className="cred-copy-btn"
-                              onClick={() => handleCopy(acc.email, `email-${idx}`)}
-                              title="Copy email"
-                            >
-                              <Copy size={12} />
-                              <span>{copiedKey === `email-${idx}` ? 'Copied' : 'Copy'}</span>
-                            </button>
-                          </div>
-
-                          <div className="cred-pill">
-                            <span className="cred-lbl">Password:</span>
-                            <span className="cred-val font-mono">{acc.password}</span>
-                            <button 
-                              type="button"
-                              className="cred-copy-btn"
-                              onClick={() => handleCopy(acc.password, `pass-${idx}`)}
-                              title="Copy password"
-                            >
-                              <Copy size={12} />
-                              <span>{copiedKey === `pass-${idx}` ? 'Copied' : 'Copy'}</span>
-                            </button>
-                          </div>
-
-                          {acc.url && (
-                            <a 
-                              href={acc.url} 
-                              target="_blank" 
-                              rel="noopener noreferrer" 
-                              className="btn btn-secondary btn-sm ml-auto"
-                            >
-                              <span>Launch {acc.role.split(' ')[0]}</span>
-                              <ExternalLink size={12} />
-                            </a>
-                          )}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="demo-info-note">
-                    <Info size={16} className="text-gold flex-shrink-0" />
-                    <span>
-                      Demo accounts are refreshed automatically every 24 hours. Feel free to explore features, 
-                      create test data, and review administrative controls.
-                    </span>
-                  </div>
-                </section>
-              </div>
-            </section>
-
-            {/* ============================================================= */}
-            {/* SECTION 3: FEATURES & MODULE BREAKDOWN                        */}
-            {/* ============================================================= */}
-            <section id="section-features" className="detail-section-block">
-              <div className="detail-tab-content">
-                
-                {/* Feature Groups (Structured Cards) */}
-                {product.featureGroups && product.featureGroups.length > 0 ? (
-                  <div className="feature-groups-container">
-                    {product.featureGroups.map((group, gIdx) => (
-                      <section key={gIdx} className="detail-content-card group-card">
-                        <div className="group-card-header">
-                          <div className="group-header-left">
-                            <span className="group-badge-icon">
-                              {group.icon === 'ShieldCheck' && <ShieldCheck size={18} className="text-gold" />}
-                              {group.icon === 'Briefcase' && <Briefcase size={18} className="text-gold" />}
-                              {group.icon === 'User' && <User size={18} className="text-gold" />}
-                              {group.icon === 'CreditCard' && <CreditCard size={18} className="text-gold" />}
-                              {group.icon === 'Globe' && <Globe size={18} className="text-gold" />}
-                              {!['ShieldCheck', 'Briefcase', 'User', 'CreditCard', 'Globe'].includes(group.icon) && <Sparkles size={18} className="text-gold" />}
-                            </span>
-                            <h3 className="group-title">{group.title}</h3>
-                          </div>
-                          <span className="group-count">{group.items?.length || 0} Features</span>
-                        </div>
-                        <div className="group-items-grid">
-                          {(group.items || []).map((item, iIdx) => (
-                            <div key={iIdx} className="group-item-row">
-                              <CheckCircle2 size={16} className="text-success flex-shrink-0" />
-                              <span>{item}</span>
-                            </div>
-                          ))}
-                        </div>
-                      </section>
-                    ))}
-                  </div>
-                ) : (
-                  <section className="detail-content-card">
-                    <h2 className="content-card-title">Verified Core Capabilities</h2>
-                    <div className="features-checklist-grid">
-                      {(product.features || []).map((feat, idx) => (
-                        <div key={idx} className="feature-check-row">
-                          <CheckCircle2 size={18} className="text-success feature-icon" />
-                          <span className="feature-text">{feat}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </section>
-                )}
-
-                {/* Integrated Functional Modules */}
-                {product.modules && product.modules.length > 0 && (
-                  <section className="detail-content-card mt-4">
-                    <h2 className="content-card-title">Included Software Functional Modules</h2>
-                    <div className="modules-badge-grid">
-                      {product.modules.map((mod, idx) => (
-                        <div key={idx} className="module-item-card">
-                          <div className="module-index-pill">{idx + 1}</div>
-                          <h4 className="module-name">{mod}</h4>
-                          <span className="module-tag">Production Ready</span>
-                        </div>
-                      ))}
-                    </div>
-                  </section>
-                )}
-
-              </div>
-            </section>
-
-            {/* ============================================================= */}
-            {/* SECTION 4: ARCHITECTURE & TECHNICAL SPECS                     */}
-            {/* ============================================================= */}
-            <section id="section-tech" className="detail-section-block">
-              <div className="detail-tab-content">
-                <section className="detail-content-card">
-                  <div className="tech-header-line">
-                    <Code2 size={20} className="text-gold" />
-                    <h2 className="content-card-title">Technology Stack & System Architecture</h2>
-                  </div>
-                  <p className="content-sub-text">Complete architectural breakdown, framework components, and core runtime deliverables.</p>
-
-                  {/* Visual Tech Stack Cards Grid */}
-                  <div className="tech-stack-cards-grid">
-                    <div className="tech-card-item">
-                      <div className="tech-card-icon-wrap">
-                        <Layers size={18} />
-                      </div>
-                      <div className="tech-card-content">
-                        <span className="tech-card-lbl">Backend Framework</span>
-                        <strong className="tech-card-val font-mono">{techSpecs.framework}</strong>
-                      </div>
-                    </div>
-
-                    <div className="tech-card-item">
-                      <div className="tech-card-icon-wrap">
-                        <Code2 size={18} />
-                      </div>
-                      <div className="tech-card-content">
-                        <span className="tech-card-lbl">Language & Runtime</span>
-                        <strong className="tech-card-val font-mono">{techSpecs.language}</strong>
-                      </div>
-                    </div>
-
-                    <div className="tech-card-item">
-                      <div className="tech-card-icon-wrap">
-                        <Database size={18} />
-                      </div>
-                      <div className="tech-card-content">
-                        <span className="tech-card-lbl">Database Engine</span>
-                        <strong className="tech-card-val font-mono">{techSpecs.database}</strong>
-                      </div>
-                    </div>
-
-                    <div className="tech-card-item">
-                      <div className="tech-card-icon-wrap">
-                        <Globe size={18} />
-                      </div>
-                      <div className="tech-card-content">
-                        <span className="tech-card-lbl">Frontend Architecture</span>
-                        <strong className="tech-card-val">{techSpecs.frontend}</strong>
-                      </div>
-                    </div>
-
-                    <div className="tech-card-item">
-                      <div className="tech-card-icon-wrap">
-                        <Server size={18} />
-                      </div>
-                      <div className="tech-card-content">
-                        <span className="tech-card-lbl">Architecture Pattern</span>
-                        <strong className="tech-card-val">{techSpecs.architecture}</strong>
-                      </div>
-                    </div>
-
-                    <div className="tech-card-item">
-                      <div className="tech-card-icon-wrap">
-                        <Terminal size={18} />
-                      </div>
-                      <div className="tech-card-content">
-                        <span className="tech-card-lbl">Deployment & Containers</span>
-                        <strong className="tech-card-val">Docker / Nginx / Apache</strong>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Comprehensive Specifications Table */}
-                  <div className="tech-specs-table">
-                    <div className="tech-spec-row">
-                      <span className="tech-spec-lbl">Files Included</span>
-                      <span className="tech-spec-val">{techSpecs.filesIncluded}</span>
-                    </div>
-                    <div className="tech-spec-row">
-                      <span className="tech-spec-lbl">Software Version</span>
-                      <span className="tech-spec-val font-mono">{techSpecs.softwareVersion}</span>
-                    </div>
-                    <div className="tech-spec-row">
-                      <span className="tech-spec-lbl">First Production Release</span>
-                      <span className="tech-spec-val">{techSpecs.firstRelease}</span>
-                    </div>
-                    <div className="tech-spec-row">
-                      <span className="tech-spec-lbl">Last Production Update</span>
-                      <span className="tech-spec-val">{techSpecs.lastUpdate}</span>
-                    </div>
-                    <div className="tech-spec-row">
-                      <span className="tech-spec-lbl">Source Code Deliverable</span>
-                      <span className="tech-spec-val text-success"><strong>100% Full Source Code (Unencrypted)</strong></span>
-                    </div>
-                    <div className="tech-spec-row">
-                      <span className="tech-spec-lbl">License Model</span>
-                      <span className="tech-spec-val">Perpetual Single-Vendor Self-Hosted</span>
-                    </div>
-                  </div>
-                </section>
-              </div>
-            </section>
-
-            {/* ============================================================= */}
-            {/* SECTION 5: SERVER REQUIREMENTS                                */}
-            {/* ============================================================= */}
-            <section id="section-requirements" className="detail-section-block">
-              <div className="detail-tab-content">
-                <section className="detail-content-card">
-                  <div className="tech-header-line">
-                    <Server size={20} className="text-gold" />
-                    <h2 className="content-card-title">Production Server & Hosting Requirements</h2>
-                  </div>
-                  <p className="content-sub-text">Ensure your target server or cloud VPS fulfills these prerequisites.</p>
-
-                  <div className="requirements-checklist">
-                    {requirements.map((req, idx) => (
-                      <div key={idx} className="requirement-row">
-                        <CheckCircle2 size={17} className="text-success flex-shrink-0" />
-                        <span className="requirement-text">{req}</span>
-                        <span className="requirement-badge">Verified</span>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="requirements-callout">
-                    <ShieldCheck size={18} className="text-gold flex-shrink-0" />
-                    <div>
-                      <strong>Need Server Installation Assistance?</strong>
-                      <p>Select the optional Server Installation Service option on the right sidebar, and our certified engineers will handle full configuration for you.</p>
-                    </div>
-                  </div>
-                </section>
-              </div>
-            </section>
-
-            {/* ============================================================= */}
-            {/* SECTION 6: SETUP & INSTALLATION GUIDE                         */}
-            {/* ============================================================= */}
-            <section id="section-install" className="detail-section-block">
-              <div className="detail-tab-content">
-                <section className="detail-content-card">
-                  <div className="tech-header-line">
-                    <Terminal size={20} className="text-gold" />
-                    <h2 className="content-card-title">Deployment & Installation Instructions</h2>
-                  </div>
-                  <p className="content-sub-text">Standard deployment workflow to get this software operational on your server.</p>
-
-                  <div className="install-steps-timeline">
-                    {installInstructions.map((step, idx) => (
-                      <div key={idx} className="install-step-item">
-                        <div className="step-number-circle">{idx + 1}</div>
-                        <div className="step-content">
-                          <p className="step-instruction">{step}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="install-docs-footer">
-                    <FileText size={18} className="text-gold" />
-                    <span>Complete PDF documentation and Docker Quickstart guide is packaged within the download bundle.</span>
                   </div>
                 </section>
               </div>
@@ -803,11 +463,21 @@ export default function ProductDetailPage({
                   <div 
                     className={`license-option-card ${licenseType === 'regular' ? 'active' : ''}`}
                     onClick={() => setLicenseType('regular')}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        setLicenseType('regular');
+                      }
+                    }}
                     role="button"
                     tabIndex={0}
+                    aria-pressed={licenseType === 'regular'}
                   >
                     <div className="license-card-head">
-                      <span className="license-name">Regular License</span>
+                      <span className="license-title-wrap">
+                        <span className="license-radio-dot" aria-hidden="true" />
+                        <span className="license-name">Regular License</span>
+                      </span>
                       <strong className="license-price">{regularPriceStr}</strong>
                     </div>
                     <p className="license-desc">
@@ -818,11 +488,21 @@ export default function ProductDetailPage({
                   <div 
                     className={`license-option-card ${licenseType === 'extended' ? 'active' : ''}`}
                     onClick={() => setLicenseType('extended')}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        setLicenseType('extended');
+                      }
+                    }}
                     role="button"
                     tabIndex={0}
+                    aria-pressed={licenseType === 'extended'}
                   >
                     <div className="license-card-head">
-                      <span className="license-name">Extended License</span>
+                      <span className="license-title-wrap">
+                        <span className="license-radio-dot" aria-hidden="true" />
+                        <span className="license-name">Extended License</span>
+                      </span>
                       <strong className="license-price">{extendedPriceStr}</strong>
                     </div>
                     <p className="license-desc">
@@ -938,7 +618,7 @@ export default function ProductDetailPage({
                 <div className="quick-demo-content">
                   <div className="quick-demo-row">
                     <span className="lbl">Admin:</span>
-                    <span className="val font-mono">{demoAccounts[0]?.email || 'admin@demo.com'}</span>
+                    <span className="val font-mono" title={demoAccounts[0]?.email || 'admin@demo.com'}>{demoAccounts[0]?.email || 'admin@demo.com'}</span>
                     <button 
                       type="button" 
                       className="sidebar-copy-btn"
@@ -949,7 +629,7 @@ export default function ProductDetailPage({
                   </div>
                   <div className="quick-demo-pass-row">
                     <span className="lbl">Pass:</span>
-                    <span className="val font-mono">{demoAccounts[0]?.password || 'password'}</span>
+                    <span className="val font-mono" title={demoAccounts[0]?.password || 'password'}>{demoAccounts[0]?.password || 'password'}</span>
                   </div>
                 </div>
               </div>
@@ -999,6 +679,307 @@ export default function ProductDetailPage({
 
             </aside>
           </div>
+
+        </div>
+
+        {/* ================================================================= */}
+        {/* LOWER FULL-WIDTH INFORMATION SECTIONS                             */}
+        {/* ================================================================= */}
+        <div className="detail-lower-sections">
+
+          {/* =============================================================== */}
+          {/* SECTION 2: LIVE INTERACTIVE DEMO ACCESS (FULL WIDTH)            */}
+          {/* =============================================================== */}
+          <section id="section-demo" className="detail-section-block">
+            <div className="detail-tab-content">
+              <section className="detail-content-card demo-access-card">
+                <div className="demo-header-banner">
+                  <div className="demo-header-text">
+                    <h2 className="content-card-title">Live Interactive Demo Access</h2>
+                    <p className="content-sub-text">
+                      Test all available dashboards and administrative workflows in a sandbox environment.
+                    </p>
+                  </div>
+                  {hasLiveDemo && (
+                    <button 
+                      type="button"
+                      className="btn btn-gold btn-md"
+                      onClick={handleLiveDemoClick}
+                    >
+                      <Play size={14} />
+                      <span>Open Live Demo</span>
+                      <ExternalLink size={13} />
+                    </button>
+                  )}
+                </div>
+
+                {/* Demo URL Bar */}
+                <div className="demo-url-box">
+                  <span className="demo-url-icon" aria-hidden="true">
+                    <Globe size={16} className="text-gold" />
+                  </span>
+                  <div className="demo-url-text">
+                    <span className="demo-url-lbl">DEMO HOST URL</span>
+                    <a 
+                      href={product.demoUrl || '#'} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="demo-url-link font-mono"
+                    >
+                      {product.demoUrl || 'https://demo.kiaantechnology.com'}
+                    </a>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          {/* =============================================================== */}
+          {/* SECTION 3: FEATURES & MODULE BREAKDOWN                          */}
+          {/* =============================================================== */}
+          <section id="section-features" className="detail-section-block">
+            <div className="detail-tab-content">
+              
+              {/* Feature Groups (Structured Cards) */}
+              {product.featureGroups && product.featureGroups.length > 0 ? (
+                <div className="feature-groups-container">
+                  {product.featureGroups.map((group, gIdx) => (
+                    <section key={gIdx} className="detail-content-card group-card">
+                      <div className="group-card-header">
+                        <div className="group-header-left">
+                          <span className="group-badge-icon">
+                            {group.icon === 'ShieldCheck' && <ShieldCheck size={18} className="text-gold" />}
+                            {group.icon === 'Briefcase' && <Briefcase size={18} className="text-gold" />}
+                            {group.icon === 'User' && <User size={18} className="text-gold" />}
+                            {group.icon === 'CreditCard' && <CreditCard size={18} className="text-gold" />}
+                            {group.icon === 'Globe' && <Globe size={18} className="text-gold" />}
+                            {!['ShieldCheck', 'Briefcase', 'User', 'CreditCard', 'Globe'].includes(group.icon) && <Sparkles size={18} className="text-gold" />}
+                          </span>
+                          <h3 className="group-title">{group.title}</h3>
+                        </div>
+                        <span className="group-count">{group.items?.length || 0} Features</span>
+                      </div>
+                      <div className="group-items-grid">
+                        {(group.items || []).map((item, iIdx) => (
+                          <div key={iIdx} className="group-item-row">
+                            <CheckCircle2 size={16} className="text-success flex-shrink-0" />
+                            <span>{item}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </section>
+                  ))}
+                </div>
+              ) : (
+                <section className="detail-content-card">
+                  <h2 className="content-card-title">Verified Core Capabilities</h2>
+                  <div className="features-checklist-grid">
+                    {(product.features || []).map((feat, idx) => (
+                      <div key={idx} className="feature-check-row">
+                        <CheckCircle2 size={16} className="text-success feature-icon" />
+                        <span className="feature-text">{feat}</span>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              )}
+
+              {/* Consolidated Included Modules Strip (Compact, Non-Redundant) */}
+              {product.modules && product.modules.length > 0 && (
+                <div className="included-modules-strip">
+                  <span className="included-modules-label">INCLUDED MODULES</span>
+                  <div className="included-modules-chips">
+                    {product.modules.map((mod, idx) => (
+                      <span key={idx} className="included-module-chip">
+                        <span className="module-chip-num">{String(idx + 1).padStart(2, '0')}</span>
+                        <span>{mod}</span>
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+            </div>
+          </section>
+
+          {/* =============================================================== */}
+          {/* SECTION 4: ARCHITECTURE & TECHNICAL SPECS                       */}
+          {/* =============================================================== */}
+          <section id="section-tech" className="detail-section-block">
+            <div className="detail-tab-content">
+              <section className="detail-content-card">
+                <div className="tech-header-line">
+                  <Code2 size={20} className="text-gold" />
+                  <h2 className="content-card-title">Technology Stack & System Architecture</h2>
+                </div>
+                <p className="content-sub-text">Complete architectural breakdown, framework components, and core runtime deliverables.</p>
+
+                {/* Visual Tech Stack Cards Grid */}
+                <div className="tech-stack-cards-grid">
+                  <div className="tech-card-item">
+                    <div className="tech-card-icon-wrap">
+                      <Layers size={18} />
+                    </div>
+                    <div className="tech-card-content">
+                      <span className="tech-card-lbl">Backend Framework</span>
+                      <strong className="tech-card-val">{techSpecs.framework}</strong>
+                    </div>
+                  </div>
+
+                  <div className="tech-card-item">
+                    <div className="tech-card-icon-wrap">
+                      <Code2 size={18} />
+                    </div>
+                    <div className="tech-card-content">
+                      <span className="tech-card-lbl">Language & Runtime</span>
+                      <strong className="tech-card-val">{techSpecs.language}</strong>
+                    </div>
+                  </div>
+
+                  <div className="tech-card-item">
+                    <div className="tech-card-icon-wrap">
+                      <Database size={18} />
+                    </div>
+                    <div className="tech-card-content">
+                      <span className="tech-card-lbl">Database Engine</span>
+                      <strong className="tech-card-val">{techSpecs.database}</strong>
+                    </div>
+                  </div>
+
+                  <div className="tech-card-item">
+                    <div className="tech-card-icon-wrap">
+                      <Globe size={18} />
+                    </div>
+                    <div className="tech-card-content">
+                      <span className="tech-card-lbl">Frontend Architecture</span>
+                      <strong className="tech-card-val">{techSpecs.frontend}</strong>
+                    </div>
+                  </div>
+
+                  <div className="tech-card-item">
+                    <div className="tech-card-icon-wrap">
+                      <Server size={18} />
+                    </div>
+                    <div className="tech-card-content">
+                      <span className="tech-card-lbl">Architecture Pattern</span>
+                      <strong className="tech-card-val">{techSpecs.architecture}</strong>
+                    </div>
+                  </div>
+
+                  <div className="tech-card-item">
+                    <div className="tech-card-icon-wrap">
+                      <Terminal size={18} />
+                    </div>
+                    <div className="tech-card-content">
+                      <span className="tech-card-lbl">Deployment & Containers</span>
+                      <strong className="tech-card-val">Docker / Nginx / Apache</strong>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Comprehensive Specifications Table */}
+                <div className="specs-sub-header">
+                  <h3 className="specs-sub-title">Software Specifications</h3>
+                </div>
+                <div className="tech-specs-table">
+                  <div className="tech-spec-row">
+                    <span className="tech-spec-lbl">Files Included</span>
+                    <span className="tech-spec-val">{techSpecs.filesIncluded}</span>
+                  </div>
+                  <div className="tech-spec-row">
+                    <span className="tech-spec-lbl">Software Version</span>
+                    <span className="tech-spec-val font-mono">{techSpecs.softwareVersion}</span>
+                  </div>
+                  <div className="tech-spec-row">
+                    <span className="tech-spec-lbl">First Production Release</span>
+                    <span className="tech-spec-val">{techSpecs.firstRelease}</span>
+                  </div>
+                  <div className="tech-spec-row">
+                    <span className="tech-spec-lbl">Last Production Update</span>
+                    <span className="tech-spec-val">{techSpecs.lastUpdate}</span>
+                  </div>
+                  <div className="tech-spec-row">
+                    <span className="tech-spec-lbl">Source Code Deliverable</span>
+                    <span className="tech-spec-val text-success"><strong>100% Full Source Code (Unencrypted)</strong></span>
+                  </div>
+                  <div className="tech-spec-row">
+                    <span className="tech-spec-lbl">License Model</span>
+                    <span className="tech-spec-val">Perpetual Single-Vendor Self-Hosted</span>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          {/* =============================================================== */}
+          {/* SECTION 5: SERVER REQUIREMENTS                                  */}
+          {/* =============================================================== */}
+          <section id="section-requirements" className="detail-section-block">
+            <div className="detail-tab-content">
+              <section className="detail-content-card">
+                <div className="tech-header-line">
+                  <Server size={20} className="text-gold" />
+                  <h2 className="content-card-title">Production Server & Hosting Requirements</h2>
+                </div>
+                <p className="content-sub-text">Ensure your target server or cloud VPS fulfills these prerequisites.</p>
+
+                <div className="requirements-checklist">
+                  {requirements.map((req, idx) => (
+                    <div key={idx} className="requirement-row">
+                      <CheckCircle2 size={16} className="text-success flex-shrink-0" />
+                      <span className="requirement-text">{req}</span>
+                      <span className="requirement-badge">Verified</span>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="requirements-callout">
+                  <span className="callout-icon-wrap" aria-hidden="true">
+                    <ShieldCheck size={18} className="text-gold" />
+                  </span>
+                  <div>
+                    <strong>Need Server Installation Assistance?</strong>
+                    <p>Select the optional Server Installation Service option on the right sidebar, and our certified engineers will handle full configuration for you.</p>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          {/* =============================================================== */}
+          {/* SECTION 6: SETUP & INSTALLATION GUIDE                           */}
+          {/* =============================================================== */}
+          <section id="section-install" className="detail-section-block">
+            <div className="detail-tab-content">
+              <section className="detail-content-card">
+                <div className="tech-header-line">
+                  <Terminal size={20} className="text-gold" />
+                  <h2 className="content-card-title">Deployment & Installation Instructions</h2>
+                </div>
+                <p className="content-sub-text">Standard deployment workflow to get this software operational on your server.</p>
+
+                <div className="install-steps-timeline">
+                  {installInstructions.map((step, idx) => (
+                    <div key={idx} className="install-step-item">
+                      <div className="step-rail">
+                        <div className="step-number-circle">{String(idx + 1).padStart(2, '0')}</div>
+                      </div>
+                      <div className="step-content">
+                        <p className="step-instruction">{formatInstructionText(step)}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="install-docs-footer">
+                  <span className="docs-footer-icon" aria-hidden="true">
+                    <FileText size={16} className="text-gold" />
+                  </span>
+                  <span>Complete PDF documentation and Docker Quickstart guide is packaged within the download bundle.</span>
+                </div>
+              </section>
+            </div>
+          </section>
 
         </div>
 

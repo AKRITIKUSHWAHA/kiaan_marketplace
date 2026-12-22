@@ -188,11 +188,11 @@ export const PRODUCTS = [
     techStack: 'Laravel 13, PHP 8.2/8.3, MySQL 8.0+, Tailwind/Vanilla CSS, Blade Templates, Docker Ready',
     pricing: {
       isApproved: true,
-      priceDisplay: '₹24,999',
+      priceDisplay: '₹1,499',
       pricingNote: 'Regular Perpetual License. One-time fee, 100% self-hosted, includes complete source code.'
     },
     pricingTiers: {
-      regular: '₹24,999',
+      regular: '₹1,499',
       extended: '₹64,999',
       installationService: '₹2,999'
     },
@@ -321,11 +321,11 @@ export const PRODUCTS = [
     techStack: 'React frontend, Node.js (Express) backend, MySQL relational database. Compatible with Linux (Ubuntu/Debian), Docker, AWS, or GCP.',
     pricing: {
       isApproved: true,
-      priceDisplay: '₹49,999',
+      priceDisplay: '₹1,799',
       pricingNote: 'Perpetual single-domain license with dedicated server deployment assistance.'
     },
     pricingTiers: {
-      regular: '₹49,999',
+      regular: '₹1,799',
       extended: '₹99,999',
       installationService: '₹4,999'
     },
@@ -439,11 +439,11 @@ export const PRODUCTS = [
     techStack: 'React, Node.js (Express), MySQL database, WebSocket for real-time lead updates.',
     pricing: {
       isApproved: true,
-      priceDisplay: '₹29,999',
+      priceDisplay: '₹1,699',
       pricingNote: 'Perpetual license with full deployment support on your own server.'
     },
     pricingTiers: {
-      regular: '₹29,999',
+      regular: '₹1,699',
       extended: '₹69,999',
       installationService: '₹2,999'
     },
@@ -551,11 +551,11 @@ export const PRODUCTS = [
     techStack: 'React, Node.js, MySQL. Compatible with standard Linux servers and cloud hosts.',
     pricing: {
       isApproved: true,
-      priceDisplay: '₹34,999',
+      priceDisplay: '₹1,999',
       pricingNote: 'Perpetual license. Includes payroll compliance updates.'
     },
     pricingTiers: {
-      regular: '₹34,999',
+      regular: '₹1,999',
       extended: '₹79,999',
       installationService: '₹3,499'
     },
