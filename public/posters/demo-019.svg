@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="720" cy="70" r="150" fill="#38bdf8" fill-opacity="0.14"/>
+  <circle cx="70" cy="450" r="130" fill="#38bdf8" fill-opacity="0.10"/>
+  <rect x="36" y="30" width="728" height="440" rx="18" fill="#0f172a" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <rect x="36" y="30" width="728" height="40" rx="18" fill="#1e293b"/>
+  <rect x="36" y="54" width="728" height="16" fill="#1e293b"/>
+  <circle cx="62" cy="50" r="5" fill="#ef4444"/>
+  <circle cx="80" cy="50" r="5" fill="#f59e0b"/>
+  <circle cx="98" cy="50" r="5" fill="#22c55e"/>
+  <rect x="190" y="39" width="420" height="22" rx="11" fill="#0f172a"/>
+  <text x="400" y="54" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">dental-clinic.kiaansoftwaredemo.shop</text>
+  <text x="64" y="106" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Dental Clinic Management Software</text>
+  <rect x="606" y="85" width="130" height="26" rx="13" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8"/>
+  <text x="671" y="102" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" fill="#38bdf8" text-anchor="middle">LIVE DEMO #019</text>
+  
+      <rect x="64" y="130" width="380" height="314" rx="14" fill="#1e293b"/>
+      <text x="84" y="160" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#38bdf8">HEALTHCARE &amp; MEDICAL • LIVE MATRIX</text>
+      <rect x="84" y="180" width="104" height="66" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+        <text x="136" y="208" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">UNIT-119</text>
+        <text x="136" y="228" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" fill="#38bdf8" text-anchor="middle">ACTIVE</text><rect x="200" y="180" width="104" height="66" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+        <text x="252" y="208" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">UNIT-120</text>
+        <text x="252" y="228" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" fill="#38bdf8" text-anchor="middle">ACTIVE</text><rect x="316" y="180" width="104" height="66" rx="10" fill="#0f172a" stroke="#475569"/>
+        <text x="368" y="208" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">UNIT-121</text>
+        <text x="368" y="228" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">QUEUED</text><rect x="84" y="260" width="104" height="66" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+        <text x="136" y="288" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">UNIT-122</text>
+        <text x="136" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" fill="#38bdf8" text-anchor="middle">ACTIVE</text><rect x="200" y="260" width="104" height="66" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+        <text x="252" y="288" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">UNIT-123</text>
+        <text x="252" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" fill="#38bdf8" text-anchor="middle">ACTIVE</text><rect x="316" y="260" width="104" height="66" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+        <text x="368" y="288" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">UNIT-124</text>
+        <text x="368" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" fill="#38bdf8" text-anchor="middle">ACTIVE</text><rect x="84" y="340" width="104" height="66" rx="10" fill="#0f172a" stroke="#475569"/>
+        <text x="136" y="368" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">UNIT-125</text>
+        <text x="136" y="388" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">QUEUED</text><rect x="200" y="340" width="104" height="66" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+        <text x="252" y="368" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">UNIT-126</text>
+        <text x="252" y="388" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" fill="#38bdf8" text-anchor="middle">ACTIVE</text><rect x="316" y="340" width="104" height="66" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+        <text x="368" y="368" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">UNIT-127</text>
+        <text x="368" y="388" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" fill="#38bdf8" text-anchor="middle">ACTIVE</text>
+      <rect x="464" y="130" width="272" height="314" rx="14" fill="#1e293b"/>
+      <text x="484" y="160" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">CORE MODULES</text>
+      <rect x="484" y="182" width="232" height="60" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4"/>
+      <text x="500" y="216" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#f8fafc">Patient EMR &amp; Appointments</text><rect x="484" y="258" width="232" height="60" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4"/>
+      <text x="500" y="292" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#f8fafc">Digital Rx &amp; Lab Reports</text><rect x="484" y="334" width="232" height="60" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4"/>
+      <text x="500" y="368" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#f8fafc">Clinic Billing &amp; Inventory</text>
+    
+</svg>

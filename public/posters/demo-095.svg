@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#701a75"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="720" cy="70" r="150" fill="#e879f9" fill-opacity="0.14"/>
+  <circle cx="70" cy="450" r="130" fill="#e879f9" fill-opacity="0.10"/>
+  <rect x="36" y="30" width="728" height="440" rx="18" fill="#0f172a" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <rect x="36" y="30" width="728" height="40" rx="18" fill="#1e293b"/>
+  <rect x="36" y="54" width="728" height="16" fill="#1e293b"/>
+  <circle cx="62" cy="50" r="5" fill="#ef4444"/>
+  <circle cx="80" cy="50" r="5" fill="#f59e0b"/>
+  <circle cx="98" cy="50" r="5" fill="#22c55e"/>
+  <rect x="190" y="39" width="420" height="22" rx="11" fill="#0f172a"/>
+  <text x="400" y="54" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">outdoor-kitchen.kiaansoftwaredemo.shop</text>
+  <text x="64" y="106" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Contractor Project Management Soft…</text>
+  <rect x="606" y="85" width="130" height="26" rx="13" fill="#e879f9" fill-opacity="0.2" stroke="#e879f9"/>
+  <text x="671" y="102" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" fill="#e879f9" text-anchor="middle">LIVE DEMO #095</text>
+  
+      <rect x="64" y="130" width="376" height="314" rx="14" fill="#ffffff"/>
+      <text x="88" y="164" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#0f172a">RETAIL &amp; SPECIALIZED</text>
+      <text x="88" y="184" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#64748b">Self-Hosted Commercial Suite • #KT-1094</text>
+      <line x1="88" y1="200" x2="416" y2="200" stroke="#e2e8f0" stroke-width="1.5"/>
+      <text x="88" y="234" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#1e293b">✓ Catalog &amp; Variant Inventory</text><text x="88" y="272" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#1e293b">✓ Online Orders &amp; Booking POS</text><text x="88" y="310" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#1e293b">✓ Customer Loyalty &amp; Invoices</text>
+      <rect x="88" y="366" width="328" height="52" rx="10" fill="#701a75"/>
+      <text x="252" y="397" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">100% SOURCE CODE • ONE-TIME LICENSE</text>
+
+      <rect x="460" y="130" width="276" height="314" rx="14" fill="#1e293b"/>
+      <text x="480" y="162" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#e879f9">SYSTEM SNAPSHOT</text>
+      <rect x="480" y="184" width="236" height="72" rx="10" fill="#0f172a"/>
+      <text x="496" y="210" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#94a3b8">DEPLOYMENT</text>
+      <text x="496" y="236" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="800" fill="#fff">Ready in 15 Mins</text>
+      <rect x="480" y="272" width="236" height="72" rx="10" fill="#0f172a"/>
+      <text x="496" y="298" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#94a3b8">ARCHITECTURE</text>
+      <text x="496" y="324" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="800" fill="#e879f9">Cloud / On-Prem</text>
+      <rect x="480" y="360" width="236" height="60" rx="10" fill="#0f172a"/>
+      <text x="496" y="395" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#34d399">Live Demo Active ●</text>
+    
+</svg>

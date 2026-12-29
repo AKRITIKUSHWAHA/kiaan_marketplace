@@ -1,2161 +1,12407 @@
 /**
  * ============================================================================
- * KIAAN MARKETPLACE — CENTRALIZED PRODUCT CATALOG
- * ============================================================================
- * 
- * LOCATION: src/data/products.js
- * Comprehensive software catalog with full enterprise metadata, multiple screenshots,
- * live demo accounts, technical specifications, server requirements, and setup instructions.
+ * KIAAN MARKETPLACE — CENTRALIZED PRODUCT CATALOG (114 LIVE DEMOS)
  * ============================================================================
  */
 
 export const PRODUCTS = [
   {
-    id: 'recruitflow-pro-saas',
-    slug: 'recruitflow-pro-saas',
-    name: 'RecruitFlow Pro – Complete Recruitment SaaS Platform',
-    category: 'HRMS & Recruitment SaaS',
-    categoryId: 'hrms',
-    shortDesc: 'Modern and feature-rich Laravel 13 Job Board & Recruitment SaaS platform designed for agencies, businesses, and staffing companies.',
-    fullDesc: 'RecruitFlow Pro is a modern and feature-rich Laravel 13 Job Board & Recruitment SaaS platform designed for recruitment agencies, businesses, staffing companies and organizations. It provides dedicated experiences for Administrators, Employers and Jobseekers, along with a professional public-facing job portal. RecruitFlow Pro brings job publishing, candidate sourcing, applications, ATS workflows, employer management, subscriptions, content management and SEO tools together in one powerful platform.',
-    whoShouldUse: 'Recruitment agencies, businesses, staffing companies, HR consultancies, and tech entrepreneurs looking to launch a professional job board, recruitment portal, or recruitment SaaS platform.',
-    coverImage: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1000&auto=format&fit=crop&q=80',
-    demoUrl: 'https://recruitflowpro.onlinefreegamezone.online/',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/recruitflow-pro',
-    screenshots: [
-      { 
-        url: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Super Admin Command Center & Metrics Dashboard' 
-      },
-      { 
-        url: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Employer ATS Candidate Pipeline & Interview Scheduler' 
-      },
-      { 
-        url: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Jobseeker Career Portal & Resume Builder Dashboard' 
-      },
-      { 
-        url: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'SaaS Subscription Plans & Billing Gateway Engine' 
+    "id": "kiaan-001-society-maintenance-management-software",
+    "slug": "kiaan-001-society-maintenance-management-software",
+    "name": "Society Maintenance Management Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Society Maintenance Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Society Maintenance Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-001.svg",
+    "coverImage": "/posters/demo-001.svg",
+    "demoUrl": "https://society-maintenance-service.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/society-maintenance-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-001.svg",
+        "caption": "Society Maintenance Management Software — Live Command Console"
       }
     ],
-    demoAccounts: [
-      { 
-        role: 'Super Admin Console', 
-        url: 'https://recruitflowpro.onlinefreegamezone.online/admin/login', 
-        email: 'admin@demo.com', 
-        password: 'password',
-        note: 'Full command center access for platform monitoring, employer verification, and SEO.'
-      },
-      { 
-        role: 'Employer / Business Workspace', 
-        url: 'https://recruitflowpro.onlinefreegamezone.online/', 
-        email: 'demo@employer.com', 
-        password: 'Demo@123',
-        note: 'Post jobs, review applicant resumes, manage ATS pipeline, and schedule interviews.'
-      },
-      { 
-        role: 'Jobseeker / Student Portal', 
-        url: 'https://recruitflowpro.onlinefreegamezone.online/', 
-        email: 'demo@student.com', 
-        password: 'Demo@123',
-        note: 'Browse job opportunities, track submitted applications, and manage career profile.'
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://society-maintenance-service.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Society Maintenance Management Software."
       }
     ],
-    techSpecs: {
-      framework: 'Laravel 13',
-      language: 'PHP 8.2, PHP 8.3',
-      database: 'MySQL 8.0+ / MariaDB',
-      frontend: 'Modern Responsive UI (Blade, Tailwind/Vanilla CSS, Vanilla JS)',
-      architecture: 'Laravel MVC Architecture & Repository Service Pattern',
-      filesIncluded: '.php, .css, .html, .sql, .xml, JavaScript .js, Dockerfile, Documentation',
-      softwareVersion: 'v2.4.0',
-      firstRelease: '14 August 2026',
-      lastUpdate: '26 August 2026'
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
     },
-    requirements: [
-      'PHP 8.2 or higher (PHP 8.3 fully supported)',
-      'Laravel 13 framework core runtime',
-      'MySQL 8.0+ or MariaDB database server',
-      'Apache or Nginx Web Server with mod_rewrite enabled',
-      'Composer package manager installed on server',
-      'Required PHP Extensions (OpenSSL, PDO, Mbstring, Tokenizer, XML, Ctype, JSON, cURL, Fileinfo, GD)',
-      'URL Rewriting Support enabled in web server host configuration',
-      'SSL/HTTPS Certificate Recommended for production data security',
-      'Writable Laravel Storage & Bootstrap Cache Directories (chmod 775)'
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
     ],
-    installInstructions: [
-      'Upload and unpack the Laravel application zip bundle onto your production web hosting server.',
-      'Create a dedicated MySQL database and database user with full GRANT privileges.',
-      'Copy .env.example to .env and configure database connection parameters (DB_DATABASE, DB_USERNAME, DB_PASSWORD).',
-      'Configure application domain URL (APP_URL) and SMTP email server settings.',
-      'Install Composer dependencies: composer install --optimize-autoloader --no-dev',
-      'Generate encryption key: php artisan key:generate',
-      'Run database schema migrations and seed initial platform data: php artisan migrate --seed',
-      'Link public storage for candidate resume and logo uploads: php artisan storage:link',
-      'Point your web server (Nginx/Apache) document root to the /public folder.',
-      'Access the portal in your browser and log in to the Super Admin Command Center using default credentials.'
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
     ],
-    featureGroups: [
+    "featureGroups": [
       {
-        title: 'Super Admin Management',
-        icon: 'ShieldCheck',
-        items: [
-          'Command Center Executive Dashboard',
-          'Employer Verification & Account Controls',
-          'Jobseeker Directory & Profile Verification',
-          'Job Posting Moderation & Quality Check',
-          'Application Monitoring & Real-time Metrics',
-          'SEO Keywords & Meta Tag Management',
-          'SEO Landing Pages Dynamic Engine',
-          'Job Categories & Industry Management',
-          'CMS Content, Blog & Announcements Moderation',
-          'Campus Hiring & Bulk Placement Portal',
-          'Security, Role Permissions & System Logs'
-        ]
-      },
-      {
-        title: 'Employer Features & ATS Pipeline',
-        icon: 'Briefcase',
-        items: [
-          'Dedicated Employer Workspace & Company Profile',
-          'Create & Publish Job Vacancies with Templates',
-          'Visual Kanban ATS Candidate Pipeline',
-          'Interview Scheduler with Calendar Sync',
-          'Candidate Talent Pool & Direct Sourcing Search',
-          'Team Members & HR Role Permission Management',
-          'Real-time Chat Hub with Prospective Candidates',
-          'Subscription, Plan Invoices & Usage Tracking'
-        ]
-      },
-      {
-        title: 'Jobseeker Portal & Career Experience',
-        icon: 'User',
-        items: [
-          'Professional Jobseeker Career Dashboard',
-          'Advanced Job Search with Dynamic Filters & City SEO',
-          'One-Click Job Applications & Application Tracking',
-          'Dynamic Resume Builder & PDF Attachment Manager',
-          'Automated Instant Job Match Alerts',
-          'Skill Badges, Gamification Points & Profile Views Counter',
-          'Referral Engine & Career Milestones Rewards',
-          'In-depth Profile Analytics & Visibility Score'
-        ]
-      },
-      {
-        title: 'SaaS Monetization & Invoicing',
-        icon: 'CreditCard',
-        items: [
-          'Tiered Subscription Plans Management',
-          'Automated Stripe, Razorpay & Gateway Billing',
-          'Employer Job Posting Limits & Quota Tracking',
-          'AI Resume Screening Credit Management',
-          'Instant PDF Tax Invoices & GST Reporting'
-        ]
-      },
-      {
-        title: 'SEO & Content Management Engine',
-        icon: 'Globe',
-        items: [
-          'Automated High-Performance SEO Landing Pages',
-          'Job & Category Structured Schema (JSON-LD)',
-          'City-specific & Location SEO Routing',
-          'Integrated Blog & Career Guidance Publisher',
-          'Custom CMS Static Pages & Compliance Documents'
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
         ]
       }
     ],
-    features: [
-      'Modern Laravel 13 Recruitment SaaS with complete MVC codebase',
-      'Super Admin Command Center with real-time analytics',
-      'Employer Workspace with full ATS candidate pipeline',
-      'Jobseeker Dashboard with resume builder and alerts',
-      'Subscription & SaaS Billing with customizable plans',
-      'Live Chat & Real-Time Communication Hub',
-      'Advanced SEO & Dynamic City Landing Pages Engine',
-      '100% Responsive interface for desktop, tablet, and mobile'
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
     ],
-    modules: [
-      'Super Admin Command Center',
-      'Employer Dashboard & ATS Pipeline',
-      'Jobseeker Portal & Resume Manager',
-      'SaaS Subscription & Billing Engine',
-      'Live Chat & Notifications System',
-      'SEO & Content Management Suite'
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
     ],
-    techStack: 'Laravel 13, PHP 8.2/8.3, MySQL 8.0+, Tailwind/Vanilla CSS, Blade Templates, Docker Ready',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,499',
-      pricingNote: 'Regular Perpetual License. One-time fee, 100% self-hosted, includes complete source code.'
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
     },
-    pricingTiers: {
-      regular: '₹1,499',
-      extended: '₹64,999',
-      installationService: '₹2,999'
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
     },
-    tags: ['job board', 'laravel', 'job portal', 'recruitment', 'saas', 'ats', 'candidate management', 'recruitment platform', 'employer dashboard', 'applicant tracking'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: true,
-    isFeatured: true
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 14,
+      "sales": 68
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "society",
+      "maintenance",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-erp-enterprise',
-    slug: 'kiaan-erp-enterprise',
-    name: 'KiaanERP Enterprise',
-    category: 'Enterprise Resource Planning',
-    categoryId: 'erp',
-    shortDesc: 'Complete business management software for finance, inventory, purchasing, and operations.',
-    fullDesc: 'KiaanERP Enterprise is an all-in-one business software solution designed to streamline your daily commercial operations. It unites financial accounting, multi-currency ledger management, procurement workflows, and real-time operational reporting into a single intuitive system that you can install on your own servers or cloud.',
-    whoShouldUse: 'Mid-sized to large enterprises, distributors, and manufacturing businesses that need centralized financial control, automated purchasing, and transparent operational ledgers.',
-    coverImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=80',
-    demoUrl: 'https://erp.kiaantechnology.com',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/erp-enterprise',
-    screenshots: [
-      { 
-        url: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Operational Dashboard & Real-Time Executive KPI Analytics' 
-      },
-      { 
-        url: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Multi-Currency Financial Ledger & Consolidated Profit/Loss' 
-      },
-      { 
-        url: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Automated Procurement Approvals & Vendor Price History' 
+    "id": "kiaan-002-rental-property-management-software",
+    "slug": "kiaan-002-rental-property-management-software",
+    "name": "Rental Property Management Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Rental Property Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Rental Property Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-002.svg",
+    "coverImage": "/posters/demo-002.svg",
+    "demoUrl": "https://real-estate-property.kiaansoftwaredemo.shop/",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/rental-property-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-002.svg",
+        "caption": "Rental Property Management Software — Live Command Console"
       }
     ],
-    demoAccounts: [
-      { 
-        role: 'System Administrator', 
-        url: 'https://erp.kiaantechnology.com/admin', 
-        email: 'admin@kiaantechnology.com', 
-        password: 'password',
-        note: 'Complete administrative access to general ledger, user permissions, and tax configuration.'
-      },
-      { 
-        role: 'Finance Officer / Auditor', 
-        url: 'https://erp.kiaantechnology.com', 
-        email: 'finance@demo.com', 
-        password: 'Demo@123',
-        note: 'Review balance sheets, bank reconciliations, and voucher journals.'
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://real-estate-property.kiaansoftwaredemo.shop/",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Rental Property Management Software."
       }
     ],
-    techSpecs: {
-      framework: 'Node.js (Express) & React 19',
-      language: 'TypeScript / Node.js 20 LTS',
-      database: 'MySQL 8.0+ / PostgreSQL 16+',
-      frontend: 'React 19 SPA with Vite & Modern Glassmorphism UI',
-      architecture: 'Clean Architecture with Domain-Driven Design & RESTful APIs',
-      filesIncluded: 'Source Code, Docker Compose cluster, SQL schema, Environment config, Documentation',
-      softwareVersion: 'v3.1.2',
-      firstRelease: 'January 2026',
-      lastUpdate: 'September 2026'
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
     },
-    requirements: [
-      'Node.js 20 LTS or higher / Docker Engine 24+',
-      'MySQL 8.0+ or MariaDB 10.11+ database server',
-      'Linux Ubuntu 22.04 / 24.04 LTS or Cloud VPS',
-      'Minimum 2 CPU Cores and 4 GB RAM recommended',
-      'Nginx Web Server for Reverse Proxy and SSL Termination',
-      'SSL/HTTPS Certificate (Let\'s Encrypt supported)'
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
     ],
-    installInstructions: [
-      'Clone repository bundle or extract deployment archive on your Linux host.',
-      'Copy .env.example to .env and configure DB_HOST, DB_USER, DB_PASSWORD, and PORT.',
-      'Launch container cluster using Docker Compose: docker compose up -d',
-      'Execute database initialization migration: npm run db:migrate',
-      'Configure Nginx reverse proxy with SSL certificate pointing to port 3000.',
-      'Open browser and log in with default administrator credentials.'
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
     ],
-    featureGroups: [
+    "featureGroups": [
       {
-        title: 'Financial Accounting & General Ledger',
-        icon: 'CreditCard',
-        items: [
-          'Multi-Currency General Ledger with Real-Time Balance Sheet',
-          'Automated Profit & Loss, Trial Balance, and Cash Flow Reports',
-          'Bank Statement Reconciliation with Automated Matching',
-          'Tax & GST-Compliant Invoicing and Voucher Generation'
-        ]
-      },
-      {
-        title: 'Procurement & Vendor Hierarchy',
-        icon: 'Briefcase',
-        items: [
-          'Purchase Requisition and Multi-Level Approval Workflows',
-          'Vendor Performance Rating and Historical Price Comparison',
-          'Automated Goods Received Notes (GRN) Verification'
-        ]
-      },
-      {
-        title: 'Enterprise Security & Governance',
-        icon: 'ShieldCheck',
-        items: [
-          'Granular Role-Based Staff Permissions (RBAC)',
-          'Immutable Audit Logs for All Financial Ledger Entries',
-          'Two-Factor Authentication (2FA) Support'
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
         ]
       }
     ],
-    features: [
-      'Multi-currency financial ledger with real-time balance sheets and profit/loss reports',
-      'Automated purchase order workflows with customizable multi-step approval hierarchies',
-      'GST-compliant invoicing, tax calculation, and automated ledger synchronization',
-      'Role-based staff permissions with detailed activity audit logs for accounting integrity',
-      'Bank reconciliation and automated payment receipt generation',
-      'REST APIs for seamless integration with external business applications'
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
     ],
-    modules: [
-      'Financial Accounting & General Ledger',
-      'Purchase Orders & Vendor Management',
-      'Sales Orders & Customer Invoicing',
-      'Multi-Branch Consolidated Reporting',
-      'Staff Access Roles & Permissions',
-      'Tax & GST Calculation Engine'
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
     ],
-    techStack: 'React frontend, Node.js (Express) backend, MySQL relational database. Compatible with Linux (Ubuntu/Debian), Docker, AWS, or GCP.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,799',
-      pricingNote: 'Perpetual single-domain license with dedicated server deployment assistance.'
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
     },
-    pricingTiers: {
-      regular: '₹1,799',
-      extended: '₹99,999',
-      installationService: '₹4,999'
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
     },
-    tags: ['erp', 'financial accounting', 'procurement', 'multi-currency', 'gst invoicing', 'docker', 'self-hosted', 'mysql'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: true,
-    isFeatured: true
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 19,
+      "sales": 81
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "rental",
+      "property",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-pulse-crm',
-    slug: 'kiaan-pulse-crm',
-    name: 'Kiaan Pulse CRM',
-    category: 'Customer Relationship Mgmt',
-    categoryId: 'crm',
-    shortDesc: 'Sales pipeline, lead management, and automated customer communication software.',
-    fullDesc: 'Kiaan Pulse CRM gives your sales and support teams complete visibility into client relationships. Track prospective deals through visual Kanban stages, automate follow-up reminders, synchronize customer communications, and measure sales representative velocity with actionable reporting.',
-    whoShouldUse: 'B2B sales teams, agencies, real estate firms, and service consultancies looking to organize client leads and prevent lost sales opportunities.',
-    coverImage: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1000&auto=format&fit=crop&q=80',
-    demoUrl: 'https://crm.kiaantechnology.com',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/pulse-crm',
-    screenshots: [
-      { 
-        url: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Visual Deal Pipeline Kanban with Probability Weights' 
-      },
-      { 
-        url: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Sales Representative Performance & Conversion Velocity' 
-      },
-      { 
-        url: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Omnichannel Contact Activity Timeline' 
+    "id": "kiaan-003-real-estate-crm-software",
+    "slug": "kiaan-003-real-estate-crm-software",
+    "name": "Real Estate CRM Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Real Estate CRM Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Real Estate CRM Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-003.svg",
+    "coverImage": "/posters/demo-003.svg",
+    "demoUrl": "https://property-ui.kiaansoftwaredemo.shop/#/login",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/real-estate-crm-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-003.svg",
+        "caption": "Real Estate CRM Software — Live Command Console"
       }
     ],
-    demoAccounts: [
-      { 
-        role: 'Sales Director', 
-        url: 'https://crm.kiaantechnology.com', 
-        email: 'sales.director@demo.com', 
-        password: 'password',
-        note: 'Oversee full pipeline, assign leads, and inspect conversion reports.'
-      },
-      { 
-        role: 'Account Executive', 
-        url: 'https://crm.kiaantechnology.com', 
-        email: 'rep@demo.com', 
-        password: 'Demo@123',
-        note: 'Manage individual lead stages, log call notes, and generate proposals.'
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://property-ui.kiaansoftwaredemo.shop/#/login",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Real Estate CRM Software."
       }
     ],
-    techSpecs: {
-      framework: 'Node.js & React 19',
-      language: 'JavaScript / Node.js 20',
-      database: 'MySQL 8.0+ / Redis for WebSockets',
-      frontend: 'React 19 SPA, Tailwind/Vanilla CSS, Lucide Icons',
-      architecture: 'Event-Driven Real-time WebSocket Architecture',
-      filesIncluded: 'Frontend bundle, Node API backend, SQL migrations, Docker Compose, Postman collection',
-      softwareVersion: 'v2.1.0',
-      firstRelease: 'March 2026',
-      lastUpdate: 'September 2026'
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
     },
-    requirements: [
-      'Node.js 20 LTS or Docker Engine',
-      'MySQL 8.0+ Database Server',
-      'Redis 7.0+ for WebSocket state (optional, included in Docker)',
-      '1 GB RAM minimum for production container',
-      'Linux VPS (Ubuntu 22.04 or 24.04)'
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
     ],
-    installInstructions: [
-      'Download package and extract on your server.',
-      'Configure database credentials in .env file.',
-      'Execute: npm install && npm run build',
-      'Run database schema setup: npm run db:migrate',
-      'Start application with PM2 or Docker Compose: docker compose up -d'
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
     ],
-    featureGroups: [
+    "featureGroups": [
       {
-        title: 'Lead & Pipeline Management',
-        icon: 'Briefcase',
-        items: [
-          'Visual Drag-and-Drop Deal Stages',
-          'Lead Scoring & Stage Probability Weighting',
-          'Automated Lead Assignment by Territory'
-        ]
-      },
-      {
-        title: 'Omnichannel Communication',
-        icon: 'MessageSquare',
-        items: [
-          'Unified Email & Call Activity Logging',
-          'WhatsApp Webhook Notification Bridge',
-          'Automated Task Reminders for Follow-ups'
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
         ]
       }
     ],
-    features: [
-      'Visual drag-and-drop Kanban pipeline with custom deal stages and probability weights',
-      'Omnichannel contact timeline syncing email, phone notes, and WhatsApp messages',
-      'Automated task reminders for rep follow-ups, quotes, and contract expirations',
-      'Sales performance dashboards tracking revenue targets and conversion rates'
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
     ],
-    modules: [
-      'Lead & Contact Management',
-      'Visual Deal Pipeline',
-      'Communication Timeline',
-      'Sales Targets & Activity Tracking',
-      'Proposal & Quote Generator'
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
     ],
-    techStack: 'React, Node.js (Express), MySQL database, WebSocket for real-time lead updates.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,699',
-      pricingNote: 'Perpetual license with full deployment support on your own server.'
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
     },
-    pricingTiers: {
-      regular: '₹1,699',
-      extended: '₹69,999',
-      installationService: '₹2,999'
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
     },
-    tags: ['crm', 'sales pipeline', 'leads', 'kanban', 'self-hosted', 'react', 'mysql'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 24,
+      "sales": 94
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "real",
+      "estate",
+      "crm",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-workforce-hrms',
-    slug: 'kiaan-workforce-hrms',
-    name: 'Kiaan Workforce HRMS',
-    category: 'Human Resource Management',
-    categoryId: 'hrms',
-    shortDesc: 'Employee lifecycle, biometric attendance, leave tracking, and payroll management.',
-    fullDesc: 'Kiaan Workforce HRMS handles complete employee operations from recruitment and onboarding to biometric attendance tracking, leave requests, and automated statutory payroll runs with PF, ESI, and tax deductions.',
-    whoShouldUse: 'Companies with 20 to 2,000+ employees seeking automated payroll calculation, biometric integration, and an employee self-service portal.',
-    coverImage: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1000&auto=format&fit=crop&q=80',
-    demoUrl: 'https://hrms.kiaantechnology.com',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/workforce-hrms',
-    screenshots: [
-      { 
-        url: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Employee Attendance & Shift Roster Management' 
-      },
+    "id": "kiaan-004-landlord-property-management-software",
+    "slug": "kiaan-004-landlord-property-management-software",
+    "name": "Landlord Property Management Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Landlord Property Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Landlord Property Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-004.svg",
+    "coverImage": "/posters/demo-004.svg",
+    "demoUrl": "https://property-peach-management.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/landlord-property-management-software",
+    "screenshots": [
       {
-        url: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=1000&auto=format&fit=crop&q=80',
-        caption: 'Automated Statutory Payroll Calculation & Pay Slip Generator'
+        "url": "/posters/demo-004.svg",
+        "caption": "Landlord Property Management Software — Live Command Console"
       }
     ],
-    demoAccounts: [
-      { 
-        role: 'HR Administrator', 
-        url: 'https://hrms.kiaantechnology.com', 
-        email: 'hr.admin@demo.com', 
-        password: 'password',
-        note: 'Manage employees, biometric sync, and execute monthly payroll runs.'
-      },
-      { 
-        role: 'Employee Self-Service', 
-        url: 'https://hrms.kiaantechnology.com/portal', 
-        email: 'employee@demo.com', 
-        password: 'Demo@123',
-        note: 'Apply for leave, check shift roster, and download salary slips.'
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://property-peach-management.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Landlord Property Management Software."
       }
     ],
-    techSpecs: {
-      framework: 'Node.js & React 19',
-      language: 'JavaScript / Node.js 20',
-      database: 'MySQL 8.0+',
-      frontend: 'React 19 Responsive Dashboard',
-      architecture: 'Modular HR & Payroll Engine',
-      filesIncluded: 'Source Code, SQL, Docker, Documentation',
-      softwareVersion: 'v2.0.4',
-      firstRelease: 'February 2026',
-      lastUpdate: 'August 2026'
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
     },
-    requirements: [
-      'Node.js 20+ / Docker Engine',
-      'MySQL 8.0+ Database Server',
-      'Biometric device API endpoint (optional)',
-      'Linux VPS Server'
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
     ],
-    installInstructions: [
-      'Unpack package onto your Linux server.',
-      'Configure database credentials in .env.',
-      'Run docker compose up -d or npm start.',
-      'Access HR Admin portal and import employee master data.'
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
     ],
-    featureGroups: [
+    "featureGroups": [
       {
-        title: 'Employee Lifecycle & Attendance',
-        icon: 'User',
-        items: [
-          'Biometric Fingerprint & RFID Device API Bridge',
-          'Shift Rosters, Overtime & Leave Request Approvals',
-          'Digital Document Locker for Employee Records'
-        ]
-      },
-      {
-        title: 'Statutory Payroll Engine',
-        icon: 'CreditCard',
-        items: [
-          'One-Click Monthly Payroll Generation',
-          'PF, ESI, Professional Tax & TDS Formulas',
-          'Automated Bulk Pay Slip PDF Generation'
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
         ]
       }
     ],
-    features: [
-      'Automated payroll calculation with customizable rules for PF, ESI, TDS, and allowances',
-      'Direct API bridge for standard biometric and RFID attendance hardware',
-      'Employee self-service portal for payslip downloads, leave applications, and tax declarations',
-      'Organizational charts, employee document storage, and asset allocation tracking'
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
     ],
-    modules: [
-      'Employee Directory & Documents',
-      'Biometric Attendance Bridge',
-      'Leave Management & Holidays',
-      'Statutory Payroll & Payslips',
-      'Employee Self-Service Portal'
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
     ],
-    techStack: 'React, Node.js, MySQL. Compatible with standard Linux servers and cloud hosts.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,999',
-      pricingNote: 'Perpetual license. Includes payroll compliance updates.'
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
     },
-    pricingTiers: {
-      regular: '₹1,999',
-      extended: '₹79,999',
-      installationService: '₹3,499'
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
     },
-    tags: ['hrms', 'payroll', 'attendance', 'biometric', 'salary slips', 'self-hosted'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 29,
+      "sales": 107
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "landlord",
+      "property",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-flow-inventory',
-    slug: 'kiaan-flow-inventory',
-    name: 'Kiaan Flow Inventory & WMS',
-    category: 'Supply Chain & Inventory',
-    categoryId: 'inventory',
-    shortDesc: 'Multi-warehouse stock balancing, batch expiry alerts, and barcode dispatch management.',
-    fullDesc: 'Kiaan Flow Inventory is a warehouse management system designed to track stock levels accurately across multiple physical depots, manage batch numbers and expiration dates, generate barcodes, and automate purchase reorder warnings.',
-    whoShouldUse: 'Distributors, FMCG wholesalers, pharma logistics depots, and multi-location retail chains needing real-time stock control.',
-    coverImage: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1000&auto=format&fit=crop&q=80',
-    demoUrl: 'https://wms.kiaantechnology.com',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/flow-inventory',
-    screenshots: [
-      { 
-        url: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Warehouse Depot Visual Stock Heatmap & Low Stock Alerts' 
-      },
-      { 
-        url: 'https://images.unsplash.com/photo-1553413077-190dd305871c?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Batch Tracking, Expiry Locks & Barcode Dispatch Station' 
-      }
-    ],
-    demoAccounts: [
-      { 
-        role: 'Warehouse Operations Manager', 
-        url: 'https://wms.kiaantechnology.com', 
-        email: 'warehouse.manager@demo.com', 
-        password: 'password',
-        note: 'Inspect warehouse bin locations, dispatch orders, and generate inventory valuation.'
-      }
-    ],
-    techSpecs: {
-      framework: 'Node.js & React 19',
-      language: 'JavaScript / Node.js 20',
-      database: 'MySQL 8.0+',
-      frontend: 'React 19 Barcode-Optimized UI',
-      architecture: 'High-Throughput Inventory Service',
-      filesIncluded: 'Source Code, SQL, Docker, Barcode Printer Drivers Guide',
-      softwareVersion: 'v1.8.0',
-      firstRelease: 'March 2026',
-      lastUpdate: 'August 2026'
-    },
-    requirements: [
-      'Node.js 20+ or Docker Engine',
-      'MySQL 8.0+ Database Server',
-      'Barcode / QR Scanner hardware support (USB/HID/Bluetooth)'
-    ],
-    installInstructions: [
-      'Extract code package on server.',
-      'Configure database credentials in .env.',
-      'Run docker compose up -d.',
-      'Access warehouse dashboard and configure warehouse bin locations.'
-    ],
-    featureGroups: [
+    "id": "kiaan-005-tenant-management-software",
+    "slug": "kiaan-005-tenant-management-software",
+    "name": "Tenant Management Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Tenant Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Tenant Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-005.svg",
+    "coverImage": "/posters/demo-005.svg",
+    "demoUrl": "https://property1.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/tenant-management-software",
+    "screenshots": [
       {
-        title: 'Depot & Warehouse Management',
-        icon: 'Package',
-        items: [
-          'Multi-Depot Stock Transfers & In-Transit Tracking',
-          'Bin Location Architecture (Aisle, Rack, Shelf, Bin)',
-          'Automated Low-Stock Reorder Triggers'
-        ]
-      },
-      {
-        title: 'Quality & Expiry Compliance',
-        icon: 'ShieldCheck',
-        items: [
-          'Batch & Lot Number Tracking with FIFO/LIFO Dispatch',
-          'Automatic Expiration Locking for Regulated Goods',
-          'Instant Barcode & Thermal Label Generator'
-        ]
+        "url": "/posters/demo-005.svg",
+        "caption": "Tenant Management Software — Live Command Console"
       }
     ],
-    features: [
-      'Multi-warehouse stock tracking with automated inter-depot transfer orders',
-      'Batch and lot tracking with strict first-in, first-out (FIFO) and expiry locking',
-      'Barcode and QR code generation for thermal label printers',
-      'Minimum stock alert rules that trigger automated purchase requisitions'
-    ],
-    modules: [
-      'Multi-Warehouse Inventory Ledger',
-      'Batch & Expiry Date Controller',
-      'Barcode & Label Printing',
-      'Goods Receipt & Dispatch Inspection',
-      'Stock Audit & Physical Reconciliation'
-    ],
-    techStack: 'React, Node.js, MySQL, Redis cache. Compatible with barcode scanners and thermal printers.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹29,999',
-      pricingNote: 'Perpetual license with unlimited warehouse locations.'
-    },
-    pricingTiers: {
-      regular: '₹29,999',
-      extended: '₹69,999',
-      installationService: '₹2,999'
-    },
-    tags: ['wms', 'warehouse', 'inventory', 'barcode', 'batch tracking', 'fifo', 'self-hosted'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
-  },
-  {
-    id: 'kiaan-swift-pos',
-    slug: 'kiaan-swift-pos',
-    name: 'Kiaan Swift POS & Billing',
-    category: 'Billing & Point of Sale',
-    categoryId: 'pos',
-    shortDesc: 'Fast counter billing, barcode scanning, offline capability, and thermal receipt printing.',
-    fullDesc: 'Kiaan Swift POS is an agile retail checkout software built for high-speed counter billing. Featuring instant barcode scanning, keyboard-only shortcuts, offline transaction queuing, and seamless receipt printer integration.',
-    whoShouldUse: 'Supermarkets, apparel stores, hardware shops, and retail chains that demand zero checkout lag and offline billing resilience.',
-    coverImage: 'https://images.unsplash.com/photo-1556742049-0a67e5572293?w=1000&auto=format&fit=crop&q=80',
-    demoUrl: 'https://pos.kiaantechnology.com',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/swift-pos',
-    screenshots: [
-      { 
-        url: 'https://images.unsplash.com/photo-1556742049-0a67e5572293?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'High-Speed Counter Billing Interface with Touch & Shortcut Support' 
-      },
-      { 
-        url: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Daily Cash Drawer Reconciliation & End of Day Z-Report' 
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://property1.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Tenant Management Software."
       }
     ],
-    demoAccounts: [
-      { 
-        role: 'Head Cashier / Store Manager', 
-        url: 'https://pos.kiaantechnology.com', 
-        email: 'pos.manager@demo.com', 
-        password: 'password',
-        note: 'Inspect register shifts, cash float, and sales reports.'
-      }
-    ],
-    techSpecs: {
-      framework: 'React 19 & Offline IndexedDB Service Worker',
-      language: 'JavaScript / Node.js 20',
-      database: 'SQLite local offline + MySQL 8.0+ master sync',
-      frontend: 'React 19 Touch & Keyboard-First Layout',
-      architecture: 'Offline-First Progressive Architecture',
-      filesIncluded: 'POS Web App, Sync Server, SQL, ESC/POS Printer Drivers',
-      softwareVersion: 'v2.2.0',
-      firstRelease: 'February 2026',
-      lastUpdate: 'August 2026'
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
     },
-    requirements: [
-      'Modern web browser (Chrome, Edge, Firefox) on tablet or PC',
-      'Node.js 20 server for centralized data synchronization',
-      'Thermal receipt printer (ESC/POS compatible via USB or Network)'
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
     ],
-    installInstructions: [
-      'Deploy sync backend using Node.js or Docker.',
-      'Configure store tax rates (GST / VAT) and register terminal IDs.',
-      'Open POS frontend on counter terminals and pair thermal receipt printer.'
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
     ],
-    featureGroups: [
+    "featureGroups": [
       {
-        title: 'Counter Speed & Hardware',
-        icon: 'CreditCard',
-        items: [
-          'Sub-second item scanning with barcode reader integration',
-          'Direct thermal receipt printing (ESC/POS 2-inch and 3-inch)',
-          'Cash drawer kick trigger via printer interface'
-        ]
-      },
-      {
-        title: 'Offline Resiliency',
-        icon: 'ShieldCheck',
-        items: [
-          'Offline queue storing sales locally during internet outages',
-          'Automatic background sync to central server upon reconnect',
-          'Daily register open/close cash float tally'
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
         ]
       }
     ],
-    features: [
-      'Sub-second item lookup via barcode scanner, touch screen, or keyboard shortcuts',
-      'Offline-capable billing with automatic synchronization when internet reconnects',
-      'Supports thermal receipt printers (ESC/POS), barcode label printers, and cash drawers',
-      'Daily register shift management with cash drawer open/close tally'
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
     ],
-    modules: [
-      'Quick Counter Billing',
-      'Barcode & Product Catalog',
-      'Cash Drawer & Shift Settlement',
-      'Thermal Printer Engine',
-      'Customer Loyalty Points'
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
     ],
-    techStack: 'React PWA, Node.js sync server, SQLite/MySQL. ESC/POS thermal printer support.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹19,999',
-      pricingNote: 'Perpetual license. Unlimited billing counters within single store.'
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
     },
-    pricingTiers: {
-      regular: '₹19,999',
-      extended: '₹49,999',
-      installationService: '₹1,999'
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
     },
-    tags: ['pos', 'billing', 'thermal printing', 'offline pos', 'retail', 'barcode', 'self-hosted'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 34,
+      "sales": 120
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "tenant",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-flow-ai',
-    slug: 'kiaan-flow-ai',
-    name: 'Kiaan Flow AI Engine',
-    category: 'AI & Automation',
-    categoryId: 'automation',
-    shortDesc: 'Automated invoice data extraction, customer intent routing, and webhook workflow engine.',
-    fullDesc: 'Kiaan Flow AI Engine automates tedious manual tasks by extracting structured data from vendor invoice PDFs, routing customer inquiries, and orchestrating cross-system business events without requiring expensive third-party SaaS subscriptions.',
-    whoShouldUse: 'Businesses processing hundreds of monthly purchase bills, invoices, or customer support queries looking to automate data entry.',
-    coverImage: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1000&auto=format&fit=crop&q=80',
-    demoUrl: 'https://ai.kiaantechnology.com',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/flow-ai',
-    screenshots: [
-      { 
-        url: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1000&auto=format&fit=crop&q=80', 
-        caption: 'Invoice OCR Parser & Table Extractor' 
-      },
+    "id": "kiaan-006-real-estate-rental-management-software",
+    "slug": "kiaan-006-real-estate-rental-management-software",
+    "name": "Real Estate Rental Management Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Real Estate Rental Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Real Estate Rental Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-006.svg",
+    "coverImage": "/posters/demo-006.svg",
+    "demoUrl": "http://propertythree.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/real-estate-rental-management-software",
+    "screenshots": [
       {
-        url: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=1000&auto=format&fit=crop&q=80',
-        caption: 'Visual Drag-and-Drop Workflow & Webhook Trigger Builder'
+        "url": "/posters/demo-006.svg",
+        "caption": "Real Estate Rental Management Software — Live Command Console"
       }
     ],
-    demoAccounts: [
-      { 
-        role: 'AI Operations Specialist', 
-        url: 'https://ai.kiaantechnology.com', 
-        email: 'ai.admin@demo.com', 
-        password: 'password',
-        note: 'Inspect document OCR pipelines, configure webhook endpoints, and test parsing accuracy.'
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://propertythree.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Real Estate Rental Management Software."
       }
     ],
-    techSpecs: {
-      framework: 'Python FastAPI & Node.js Bridge',
-      language: 'Python 3.11+ / Node.js 20',
-      database: 'PostgreSQL & pgvector for document embeddings',
-      frontend: 'React 19 Visual Pipeline Canvas',
-      architecture: 'Microservice Event Pipeline with Celery Task Queue',
-      filesIncluded: 'FastAPI Backend, React Web UI, Docker Compose cluster, Postman specs',
-      softwareVersion: 'v1.4.0',
-      firstRelease: 'April 2026',
-      lastUpdate: 'September 2026'
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
     },
-    requirements: [
-      'Docker Engine 24+ and Docker Compose',
-      'Python 3.11+ / Node.js 20',
-      'PostgreSQL 15+ with pgvector support',
-      '4 GB RAM minimum for local OCR parser execution',
-      'Linux VPS Server (Ubuntu 22.04 / 24.04)'
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
     ],
-    installInstructions: [
-      'Clone repository onto Linux host.',
-      'Configure environment credentials (.env).',
-      'Run: docker compose up -d --build',
-      'Access AI Engine canvas at http://localhost:8000'
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
     ],
-    featureGroups: [
+    "featureGroups": [
       {
-        title: 'Document OCR & Parsing',
-        icon: 'FileText',
-        items: [
-          'Automatic PDF Invoice Header & Line Item Extraction',
-          'Confidence Scoring & Human-in-the-Loop Review Panel',
-          'Export to JSON, CSV, or direct ERP database injection'
-        ]
-      },
-      {
-        title: 'Workflow Orchestration',
-        icon: 'Sparkles',
-        items: [
-          'Universal Inbound & Outbound Webhook Dispatcher',
-          'Conditional Branching on Business Rules',
-          'Self-Hosted Internal Knowledge Base Assistant'
-        ]
-      }
-    ],
-    features: [
-      'Automated invoice PDF text and table extraction directly into ERP purchase vouchers',
-      'Visual drag-and-drop workflow trigger builder for business events',
-      'Self-hosted company knowledge assistant for internal employee standard operating procedures',
-      'Webhooks listener for connecting external landing pages, payment gateways, and databases'
-    ],
-    modules: [
-      'Document OCR & Extraction',
-      'Visual Workflow Builder',
-      'Knowledge Base Assistant',
-      'Universal Webhook Dispatcher'
-    ],
-    techStack: 'React, Node.js, Python OCR Service, MySQL.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹39,999',
-      pricingNote: 'Dedicated setup assistance and server deployment included.'
-    },
-    pricingTiers: {
-      regular: '₹39,999',
-      extended: '₹89,999',
-      installationService: '₹3,999'
-    },
-    tags: ['ai', 'ocr', 'automation', 'webhooks', 'invoice parser', 'fastapi', 'self-hosted'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
-  },
-  {
-    id: 'kiaan-cloth-rental',
-    slug: 'kiaan-cloth-rental',
-    name: 'Kiaan Cloth Rental & Boutique Suite',
-    category: 'Retail & Rental Management',
-    categoryId: 'industry',
-    shortDesc: 'End-to-end garment rental, boutique inventory, fitting calendar, and security deposit billing platform.',
-    fullDesc: 'Kiaan Cloth Rental & Boutique Suite is a complete self-hosted management platform built for ethnic wear studios, bridal boutiques, tuxedo rentals, and costume houses. Track every outfit by SKU, size, and alteration status, prevent double bookings with a visual rental calendar, and automate security deposits, late fees, and laundry turnarounds.',
-    whoShouldUse: 'Bridal & ethnic wear rental studios, tuxedo & suit hire shops, fashion boutiques, and costume rental agencies.',
-    coverImage: '/posters/cloth-rental.jpg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/clothrental',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/cloth-rental',
-    screenshots: [
-      {
-        url: '/posters/cloth-rental.jpg',
-        caption: 'Boutique Rental Calendar & Garment Availability Matrix'
-      }
-    ],
-    demoAccounts: [
-      {
-        role: 'Boutique Admin',
-        url: 'https://kiaansoftwaredemo.shop/clothrental',
-        email: 'admin@demo.com',
-        password: 'password',
-        note: 'Explore garment catalog, rental bookings, deposit ledger, and alteration schedules.'
-      }
-    ],
-    techSpecs: {
-      framework: 'Laravel 11 / React',
-      language: 'PHP 8.2+ / JavaScript',
-      database: 'MySQL 8.0+',
-      frontend: 'Responsive SaaS UI (Tailwind CSS)',
-      architecture: 'Modular MVC & REST API',
-      filesIncluded: 'Full Source Code, SQL Schema, Setup Guide',
-      softwareVersion: 'v2.1.0',
-      firstRelease: 'May 2026',
-      lastUpdate: 'October 2026'
-    },
-    requirements: [
-      'PHP 8.2+ & Composer',
-      'MySQL 8.0+ / MariaDB',
-      'Nginx or Apache Web Server with SSL'
-    ],
-    installInstructions: [
-      'Upload source code to your web server and configure .env.',
-      'Run database migrations and seed demo boutique catalog.',
-      'Point web root to /public and launch the portal.'
-    ],
-    featureGroups: [
-      {
-        title: 'Rental & Inventory Control',
-        icon: 'Package',
-        items: [
-          'Garment Inventory & Size Matrix',
-          'Rental Booking & Return Calendar',
-          'Laundry & Dry-Clean Turnaround Tracking'
-        ]
-      },
-      {
-        title: 'Billing & Customer Care',
-        icon: 'CreditCard',
-        items: [
-          'Deposit, Alteration & Damage Billing',
-          'Customer Measurement Profiles',
-          'WhatsApp & SMS Return Reminders'
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
         ]
       }
     ],
-    features: [
-      'Conflict-free rental booking calendar with buffer days for dry-cleaning',
-      'Refundable security deposit tracking and automated damage/late-fee calculation',
-      'Customer fitting measurements, alteration notes, and pickup/return receipts',
-      'Barcode/QR garment tagging for fast counter check-in and check-out'
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
     ],
-    modules: [
-      'Garment Inventory & Size Matrix',
-      'Rental Booking & Return Calendar',
-      'Deposit, Alteration & Damage Billing',
-      'Customer Measurement Profiles',
-      'Laundry & Dry-Clean Tracking'
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
     ],
-    techStack: 'Laravel, React, MySQL, Tailwind CSS.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,599',
-      pricingNote: 'One-time commercial license with full source code.'
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
     },
-    pricingTiers: {
-      regular: '₹1,599',
-      extended: '₹4,999',
-      installationService: '₹1,499'
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
     },
-    tags: ['cloth rental', 'boutique', 'garment', 'booking', 'pos', 'inventory'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 39,
+      "sales": 133
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "real",
+      "estate",
+      "rental",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-umrah-travel',
-    slug: 'kiaan-umrah-travel',
-    name: 'Kiaan Umrah & Travel Agency CRM',
-    category: 'Travel & Pilgrimage Booking',
-    categoryId: 'industry',
-    shortDesc: 'Complete Umrah, Hajj, and tour operator platform for package builders, visa tracking, and pilgrim rooming.',
-    fullDesc: 'Kiaan Umrah & Travel Agency CRM streamlines operations for Umrah/Hajj operators and travel agencies. Build tiered Makkah & Madinah packages, track visa processing and flight PNRs, manage group rooming lists, and collect installment payments with automated receipts.',
-    whoShouldUse: 'Umrah & Hajj tour operators, religious travel agencies, B2B travel consolidators, and group tour planners.',
-    coverImage: '/posters/umrah-travel.jpg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/umrahtravel',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/umrah-travel',
-    screenshots: [
+    "id": "kiaan-007-cloud-property-management-software",
+    "slug": "kiaan-007-cloud-property-management-software",
+    "name": "Cloud Property Management Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Cloud Property Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Cloud Property Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-007.svg",
+    "coverImage": "/posters/demo-007.svg",
+    "demoUrl": "https://propety5.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/cloud-property-management-software",
+    "screenshots": [
       {
-        url: '/posters/umrah-travel.jpg',
-        caption: 'Umrah Package Builder & Pilgrim Booking Console'
+        "url": "/posters/demo-007.svg",
+        "caption": "Cloud Property Management Software — Live Command Console"
       }
     ],
-    demoAccounts: [
+    "demoAccounts": [
       {
-        role: 'Agency Admin',
-        url: 'https://kiaansoftwaredemo.shop/umrahtravel',
-        email: 'admin@demo.com',
-        password: 'password',
-        note: 'Manage Umrah packages, pilgrim visas, hotel allotments, and installment ledgers.'
+        "role": "Admin Console",
+        "url": "https://propety5.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Cloud Property Management Software."
       }
     ],
-    techSpecs: {
-      framework: 'Laravel / React',
-      language: 'PHP 8.2+ / JavaScript',
-      database: 'MySQL 8.0+',
-      frontend: 'Modern Responsive Travel Portal',
-      architecture: 'MVC + Multi-Agent Role Architecture',
-      filesIncluded: 'Full Source Code, SQL Dump, Deployment Docs',
-      softwareVersion: 'v2.0.0',
-      firstRelease: 'June 2026',
-      lastUpdate: 'October 2026'
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
     },
-    requirements: [
-      'PHP 8.2+ / Node.js',
-      'MySQL 8.0+ / MariaDB',
-      'Apache or Nginx with HTTPS'
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
     ],
-    installInstructions: [
-      'Deploy application files and configure database credentials in .env.',
-      'Import SQL schema and configure agency branding.',
-      'Access admin dashboard to publish Umrah & tour packages.'
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
     ],
-    featureGroups: [
+    "featureGroups": [
       {
-        title: 'Packages & Pilgrim Logistics',
-        icon: 'Layers',
-        items: [
-          'Umrah & Hajj Package Builder',
-          'Visa, Flight & Hotel Allocation',
-          'Pilgrim Group & Rooming Lists'
-        ]
-      },
-      {
-        title: 'Finance & Sub-Agents',
-        icon: 'CreditCard',
-        items: [
-          'Installment & Multi-Currency Billing',
-          'Agent Commission & Inquiry Portal',
-          'Passport & Document Vault'
-        ]
-      }
-    ],
-    features: [
-      'Dynamic Umrah & Hajj package builder with hotel star ratings and Makkah/Madinah distance',
-      'End-to-end pilgrim visa status tracking, passport vault, and flight PNR management',
-      'Automated hotel rooming lists and group bus manifest generation',
-      'Installment payment schedules, multi-currency invoicing, and B2B sub-agent commissions'
-    ],
-    modules: [
-      'Umrah & Hajj Package Builder',
-      'Visa, Flight & Hotel Allocation',
-      'Pilgrim Group & Rooming Lists',
-      'Installment & Multi-Currency Billing',
-      'Agent Commission & Inquiry Portal'
-    ],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,899',
-      pricingNote: 'One-time commercial license with full source code.'
-    },
-    pricingTiers: {
-      regular: '₹1,899',
-      extended: '₹5,499',
-      installationService: '₹1,499'
-    },
-    tags: ['umrah', 'hajj', 'travel', 'booking', 'visa', 'crm', 'pilgrimage'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
-  },
-  {
-    id: 'kiaan-truck-logistics',
-    slug: 'kiaan-truck-logistics',
-    name: 'Kiaan Fleet & Trucking Portal',
-    category: 'Logistics & Fleet Transport',
-    categoryId: 'industry',
-    shortDesc: 'Modern trucking company website, freight quote calculator, load booking, and fleet dispatch portal.',
-    fullDesc: 'Kiaan Fleet & Trucking Portal combines a conversion-focused logistics website with a practical fleet & load management backend. Shippers can request instant freight quotes, book trucks online, and track consignments, while dispatchers manage drivers, vehicles, and compliance documents.',
-    whoShouldUse: 'Trucking companies, freight brokers, goods transport agencies, and commercial fleet operators.',
-    coverImage: '/posters/truck-website.jpg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/truckwebsite',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/truck-logistics',
-    screenshots: [
-      {
-        url: '/posters/truck-website.jpg',
-        caption: 'Freight Quote Portal & Fleet Dispatch Dashboard'
-      }
-    ],
-    demoAccounts: [
-      {
-        role: 'Fleet Dispatcher',
-        url: 'https://kiaansoftwaredemo.shop/truckwebsite',
-        email: 'admin@demo.com',
-        password: 'password',
-        note: 'View load inquiries, assign trucks & drivers, and manage freight quotes.'
-      }
-    ],
-    techSpecs: {
-      framework: 'React + Node.js / Laravel',
-      language: 'JavaScript / PHP',
-      database: 'MySQL 8.0+',
-      frontend: 'Responsive Logistics Web App',
-      architecture: 'REST API + Admin Console',
-      filesIncluded: 'Source Code, Database Schema, Documentation',
-      softwareVersion: 'v1.8.0',
-      firstRelease: 'July 2026',
-      lastUpdate: 'October 2026'
-    },
-    requirements: [
-      'Node.js 18+ or PHP 8.2+',
-      'MySQL 8.0+',
-      'Linux VPS or Cloud Hosting'
-    ],
-    installInstructions: [
-      'Upload project files and configure .env settings.',
-      'Import database schema and run initial seed.',
-      'Customize company fleet details and start accepting load quotes.'
-    ],
-    featureGroups: [
-      {
-        title: 'Freight & Dispatch',
-        icon: 'Package',
-        items: [
-          'Fleet Showcase & Load Quote Engine',
-          'Shipment Booking & Dispatch Board',
-          'Freight Rate & Route Calculator'
-        ]
-      },
-      {
-        title: 'Fleet & Tracking',
-        icon: 'Layers',
-        items: [
-          'Driver & Vehicle Compliance Logs',
-          'Client Consignment Tracking Portal',
-          'Service & Maintenance Reminders'
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
         ]
       }
     ],
-    features: [
-      'Interactive freight quote calculator by weight, distance, and truck type',
-      'Online load booking portal with instant dispatcher notifications',
-      'Truck & driver registry with license, insurance, and permit expiry alerts',
-      'Live consignment status portal for B2B shipping clients'
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
     ],
-    modules: [
-      'Fleet Showcase & Load Quote Engine',
-      'Shipment Booking & Dispatch Board',
-      'Driver & Vehicle Compliance Logs',
-      'Freight Rate & Route Calculator',
-      'Client Consignment Tracking Portal'
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
     ],
-    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,499',
-      pricingNote: 'One-time commercial license with full source code.'
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
     },
-    pricingTiers: {
-      regular: '₹1,499',
-      extended: '₹4,499',
-      installationService: '₹1,499'
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
     },
-    tags: ['trucking', 'logistics', 'fleet', 'freight', 'transport', 'dispatch'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 16,
+      "sales": 146
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "cloud",
+      "property",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-gym-fitness',
-    slug: 'kiaan-gym-fitness',
-    name: 'Kiaan Gym & Fitness Studio Pro',
-    category: 'Fitness & Membership SaaS',
-    categoryId: 'industry',
-    shortDesc: 'All-in-one gym management software for member check-ins, memberships, trainer schedules, and POS billing.',
-    fullDesc: 'Kiaan Gym & Fitness Studio Pro automates daily operations for gyms, CrossFit boxes, yoga studios, and fitness chains. Manage member subscriptions, renewal reminders, trainer class schedules, personalized workout/diet plans, and supplement POS billing from one clean dashboard.',
-    whoShouldUse: 'Gyms, fitness clubs, personal training studios, yoga & pilates centers, and multi-branch wellness franchises.',
-    coverImage: '/posters/gym-fitness.jpg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/gym',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/gym-pro',
-    screenshots: [
+    "id": "kiaan-008-property-management-software",
+    "slug": "kiaan-008-property-management-software",
+    "name": "Property Management Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Property Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Property Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-008.svg",
+    "coverImage": "/posters/demo-008.svg",
+    "demoUrl": "https://property-door.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/property-management-software",
+    "screenshots": [
       {
-        url: '/posters/gym-fitness.jpg',
-        caption: 'Gym Membership & Attendance Analytics Dashboard'
+        "url": "/posters/demo-008.svg",
+        "caption": "Property Management Software — Live Command Console"
       }
     ],
-    demoAccounts: [
+    "demoAccounts": [
       {
-        role: 'Gym Manager',
-        url: 'https://kiaansoftwaredemo.shop/gym',
-        email: 'admin@demo.com',
-        password: 'password',
-        note: 'Explore member check-ins, membership renewals, trainer slots, and billing.'
+        "role": "Admin Console",
+        "url": "https://property-door.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Property Management Software."
       }
     ],
-    techSpecs: {
-      framework: 'Laravel / React',
-      language: 'PHP 8.2+ / JavaScript',
-      database: 'MySQL 8.0+',
-      frontend: 'Responsive SaaS Dashboard',
-      architecture: 'Multi-Branch MVC Architecture',
-      filesIncluded: 'Full Source Code, SQL Schema, Setup Docs',
-      softwareVersion: 'v2.3.0',
-      firstRelease: 'May 2026',
-      lastUpdate: 'October 2026'
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
     },
-    requirements: [
-      'PHP 8.2+ & MySQL 8.0+',
-      'Apache or Nginx Web Server',
-      'Optional QR/Biometric scanner for front-desk check-in'
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
     ],
-    installInstructions: [
-      'Upload application package and configure .env database settings.',
-      'Run migrations and seed default membership plans.',
-      'Log in as Admin to onboard members and trainers.'
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
     ],
-    featureGroups: [
+    "featureGroups": [
       {
-        title: 'Memberships & Access',
-        icon: 'Users',
-        items: [
-          'Member Check-in & Biometric Sync',
-          'Subscription Plans & Auto-Renewals',
-          'Trainer Scheduling & Workout Plans'
-        ]
-      },
-      {
-        title: 'Wellness & POS',
-        icon: 'CreditCard',
-        items: [
-          'Diet Chart & Body Metrics Tracker',
-          'POS Supplements & Locker Billing',
-          'Automated Expiry & Fee Alerts'
-        ]
-      }
-    ],
-    features: [
-      'QR & biometric member check-in with instant active/expired membership alerts',
-      'Flexible monthly, quarterly, and personal training subscription plans',
-      'Trainer booking calendar, workout templates, and body progress tracking',
-      'Integrated POS for gym merchandise, protein supplements, and locker rentals'
-    ],
-    modules: [
-      'Member Check-in & Biometric Sync',
-      'Subscription Plans & Auto-Renewals',
-      'Trainer Scheduling & Workout Plans',
-      'Diet Chart & Body Metrics Tracker',
-      'POS Supplements & Locker Billing'
-    ],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,399',
-      pricingNote: 'One-time commercial license with full source code.'
-    },
-    pricingTiers: {
-      regular: '₹1,399',
-      extended: '₹3,999',
-      installationService: '₹1,499'
-    },
-    tags: ['gym', 'fitness', 'membership', 'trainer', 'workout', 'pos'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
-  },
-  {
-    id: 'kiaan-primeroute-dispatch',
-    slug: 'kiaan-primeroute-dispatch',
-    name: 'PrimeRoute Delivery & Route Optimizer',
-    category: 'Supply Chain & Dispatch',
-    categoryId: 'inventory',
-    shortDesc: 'Smart last-mile delivery dispatch, multi-stop route optimization, live GPS tracking, and proof-of-delivery.',
-    fullDesc: 'PrimeRoute Delivery & Route Optimizer empowers courier networks, e-commerce fleets, and distribution teams to plan optimal multi-stop routes, monitor drivers in real time, capture digital Proof of Delivery (POD), and send automated customer ETA updates.',
-    whoShouldUse: 'Last-mile delivery fleets, courier & parcel companies, distribution warehouses, and field service teams.',
-    coverImage: '/posters/prime-route.jpg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/primeroute',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/primeroute',
-    screenshots: [
-      {
-        url: '/posters/prime-route.jpg',
-        caption: 'Live Route Optimization & Driver Dispatch Map'
-      }
-    ],
-    demoAccounts: [
-      {
-        role: 'Dispatch Controller',
-        url: 'https://kiaansoftwaredemo.shop/primeroute',
-        email: 'admin@demo.com',
-        password: 'password',
-        note: 'Test route optimization, driver assignment, and live delivery status tracking.'
-      }
-    ],
-    techSpecs: {
-      framework: 'React + Node.js',
-      language: 'TypeScript / JavaScript',
-      database: 'MySQL 8.0+ / Redis',
-      frontend: 'React Dispatch Console',
-      architecture: 'Event-Driven Dispatch & Tracking API',
-      filesIncluded: 'Web Console, API Server, SQL Schema, Docs',
-      softwareVersion: 'v2.2.0',
-      firstRelease: 'June 2026',
-      lastUpdate: 'October 2026'
-    },
-    requirements: [
-      'Node.js 20+ & MySQL 8.0+',
-      'Linux VPS with SSL',
-      'Optional Google Maps / Mapbox API Key'
-    ],
-    installInstructions: [
-      'Clone package, configure .env and map provider keys.',
-      'Run database migrations and start backend API.',
-      'Launch dispatcher console to create manifests and routes.'
-    ],
-    featureGroups: [
-      {
-        title: 'Routing & Tracking',
-        icon: 'Layers',
-        items: [
-          'Live Route Optimization & GPS Tracking',
-          'Multi-Stop Manifest & Driver App',
-          'Automated Customer ETA Alerts'
-        ]
-      },
-      {
-        title: 'Delivery & Accounting',
-        icon: 'CheckCircle2',
-        items: [
-          'Proof of Delivery (POD) & e-Sign',
-          'Fuel, Toll & Trip Expense Ledger',
-          'COD Collection Reconciliation'
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
         ]
       }
     ],
-    features: [
-      'Automated multi-stop route sequencing to cut fuel costs and delivery time',
-      'Real-time driver GPS tracking with live shareable customer ETA links',
-      'Digital Proof of Delivery (e-signature, photo capture, and timestamp)',
-      'Trip expense ledger, COD reconciliation, and driver performance analytics'
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
     ],
-    modules: [
-      'Live Route Optimization & GPS Tracking',
-      'Proof of Delivery (POD) & e-Sign',
-      'Multi-Stop Manifest & Driver App',
-      'Fuel, Toll & Trip Expense Ledger',
-      'Automated Customer ETA Alerts'
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
     ],
-    techStack: 'React, Node.js, MySQL, Maps API.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,799',
-      pricingNote: 'One-time commercial license with full source code.'
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
     },
-    pricingTiers: {
-      regular: '₹1,799',
-      extended: '₹5,499',
-      installationService: '₹1,499'
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
     },
-    tags: ['route optimization', 'delivery', 'dispatch', 'gps', 'logistics', 'pod'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: true,
-    isFeatured: true
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 21,
+      "sales": 159
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "property",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-emp-monitoring',
-    slug: 'kiaan-emp-monitoring',
-    name: 'Kiaan Employee Monitoring & TimeTrack',
-    category: 'Workforce Productivity & HRMS',
-    categoryId: 'hrms',
-    shortDesc: 'Remote & hybrid workforce monitoring with automated timesheets, app/URL analytics, and activity tracking.',
-    fullDesc: 'Kiaan Employee Monitoring & TimeTrack gives operations and HR leaders transparent visibility into remote and hybrid teams. Track active work hours, idle time, app and website usage, optional periodic screenshots, and project-wise timesheets in one privacy-aware dashboard.',
-    whoShouldUse: 'Remote software agencies, BPOs, IT teams, operations managers, and distributed enterprises.',
-    coverImage: '/posters/emp-monitoring.jpg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/empmonitoring',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/emp-monitoring',
-    screenshots: [
+    "id": "kiaan-009-property-tracker-portfolio-management-software",
+    "slug": "kiaan-009-property-tracker-portfolio-management-software",
+    "name": "Property Tracker & Portfolio Management Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Property Tracker & Portfolio Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Property Tracker & Portfolio Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-009.svg",
+    "coverImage": "/posters/demo-009.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/propertytracker",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/property-tracker-portfolio-management-software",
+    "screenshots": [
       {
-        url: '/posters/emp-monitoring.jpg',
-        caption: 'Team Productivity Timeline & App Usage Analytics'
+        "url": "/posters/demo-009.svg",
+        "caption": "Property Tracker & Portfolio Management Software — Live Command Console"
       }
     ],
-    demoAccounts: [
+    "demoAccounts": [
       {
-        role: 'Operations Admin',
-        url: 'https://kiaansoftwaredemo.shop/empmonitoring',
-        email: 'admin@demo.com',
-        password: 'password',
-        note: 'Inspect employee timelines, app/URL reports, and automated timesheets.'
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/propertytracker",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Property Tracker & Portfolio Management Software."
       }
     ],
-    techSpecs: {
-      framework: 'React + Node.js / Laravel',
-      language: 'JavaScript / PHP 8.2+',
-      database: 'MySQL 8.0+',
-      frontend: 'Real-Time Workforce Dashboard',
-      architecture: 'REST API + Lightweight Agent Sync',
-      filesIncluded: 'Admin Web App, API Backend, SQL Schema, Docs',
-      softwareVersion: 'v2.0.1',
-      firstRelease: 'July 2026',
-      lastUpdate: 'October 2026'
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
     },
-    requirements: [
-      'Node.js 20+ or PHP 8.2+',
-      'MySQL 8.0+ / MariaDB',
-      'SSL-enabled Linux VPS'
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
     ],
-    installInstructions: [
-      'Deploy backend and web dashboard onto your server.',
-      'Configure .env and run database migrations.',
-      'Create team departments and invite employees to start tracking.'
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
     ],
-    featureGroups: [
+    "featureGroups": [
       {
-        title: 'Activity & Productivity',
-        icon: 'BarChart3',
-        items: [
-          'Live Activity & Screenshot Capture',
-          'App, URL & Idle Time Analytics',
-          'Project Task & Productivity Scoring'
-        ]
-      },
-      {
-        title: 'Attendance & Timesheets',
-        icon: 'Users',
-        items: [
-          'Automated Timesheets & Shift Logs',
-          'Remote Team Attendance Dashboard',
-          'Exportable Payroll-Ready Hours'
-        ]
-      }
-    ],
-    features: [
-      'Real-time employee online/idle status with configurable screenshot intervals',
-      'Detailed application and website categorization (productive vs. unproductive)',
-      'Automated daily & weekly timesheets linked to client projects and tasks',
-      'Shift attendance compliance and downloadable productivity reports'
-    ],
-    modules: [
-      'Live Activity & Screenshot Capture',
-      'App, URL & Idle Time Analytics',
-      'Automated Timesheets & Shift Logs',
-      'Project Task & Productivity Scoring',
-      'Remote Team Attendance Dashboard'
-    ],
-    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,699',
-      pricingNote: 'One-time commercial license with full source code.'
-    },
-    pricingTiers: {
-      regular: '₹1,699',
-      extended: '₹4,999',
-      installationService: '₹1,499'
-    },
-    tags: ['employee monitoring', 'time tracking', 'productivity', 'remote team', 'hrms'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
-  },
-  {
-    id: 'kiaan-ai-media-studio',
-    slug: 'kiaan-ai-media-studio',
-    name: 'Kiaan AI Image & Video Generator',
-    category: 'AI & Creative Automation',
-    categoryId: 'automation',
-    shortDesc: 'Self-hosted SaaS platform for AI text-to-image generation, AI video synthesis, credit wallets, and subscriptions.',
-    fullDesc: 'Kiaan AI Image & Video Generator is a turnkey generative AI SaaS platform. Launch your own branded creative studio where users generate high-resolution images and short AI videos from text prompts, purchase credit packs or monthly plans, and manage their asset library.',
-    whoShouldUse: 'AI SaaS founders, marketing agencies, content studios, and entrepreneurs launching generative media platforms.',
-    coverImage: '/posters/ai-media-studio.jpg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/imagevideogenerator',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/ai-media-studio',
-    screenshots: [
-      {
-        url: '/posters/ai-media-studio.jpg',
-        caption: 'AI Prompt Studio & Generated Media Gallery'
-      }
-    ],
-    demoAccounts: [
-      {
-        role: 'Studio Creator / Admin',
-        url: 'https://kiaansoftwaredemo.shop/imagevideogenerator',
-        email: 'admin@demo.com',
-        password: 'password',
-        note: 'Test prompt-to-image/video workflows, style presets, and credit wallet.'
-      }
-    ],
-    techSpecs: {
-      framework: 'React + Node.js / Python Bridge',
-      language: 'TypeScript / Python',
-      database: 'MySQL / PostgreSQL',
-      frontend: 'Dark-Mode AI Studio UI',
-      architecture: 'Async Job Queue + Model API Gateway',
-      filesIncluded: 'Frontend Studio, Backend API, SQL Schema, Docs',
-      softwareVersion: 'v1.5.0',
-      firstRelease: 'August 2026',
-      lastUpdate: 'October 2026'
-    },
-    requirements: [
-      'Node.js 20+ & MySQL/PostgreSQL',
-      'API keys for preferred image/video inference provider',
-      'S3-compatible object storage for generated media'
-    ],
-    installInstructions: [
-      'Configure .env with database, storage, and AI model API keys.',
-      'Run schema migrations and seed credit packages.',
-      'Launch studio and start generating AI images and videos.'
-    ],
-    featureGroups: [
-      {
-        title: 'Generative AI Studio',
-        icon: 'Sparkles',
-        items: [
-          'Text-to-Image & Style Transfer Engine',
-          'AI Video Synthesis & Motion Studio',
-          'Prompt Library & Asset Gallery'
-        ]
-      },
-      {
-        title: 'SaaS Monetization',
-        icon: 'CreditCard',
-        items: [
-          'Credit Wallet & SaaS Subscription Plans',
-          'API Keys & Webhook Export Pipeline',
-          'Usage Analytics & Admin Controls'
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
         ]
       }
     ],
-    features: [
-      'Prompt-based AI image and video generation with aspect ratio and style presets',
-      'Built-in SaaS credit wallet, tiered subscriptions, and payment gateway hooks',
-      'Personal asset gallery with one-click HD download and prompt history',
-      'Developer API keys and webhook notifications for automated media pipelines'
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
     ],
-    modules: [
-      'Text-to-Image & Style Transfer Engine',
-      'AI Video Synthesis & Motion Studio',
-      'Credit Wallet & SaaS Subscription Plans',
-      'Prompt Library & Asset Gallery',
-      'API Keys & Webhook Export Pipeline'
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
     ],
-    techStack: 'React, Node.js, AI Inference APIs, MySQL.',
-    pricing: {
-      isApproved: true,
-      priceDisplay: '₹1,999',
-      pricingNote: 'One-time commercial license with full source code.'
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
     },
-    pricingTiers: {
-      regular: '₹1,999',
-      extended: '₹5,999',
-      installationService: '₹1,999'
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
     },
-    tags: ['ai', 'image generator', 'video generator', 'saas', 'generative ai', 'automation'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 26,
+      "sales": 172
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "property",
+      "tracker",
+      "portfolio",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-whatsapp-lead-crm',
-    slug: 'kiaan-whatsapp-lead-crm',
-    name: 'Kiaan WhatsApp Lead CRM',
-    category: 'WhatsApp & Sales CRM',
-    categoryId: 'crm',
-    shortDesc: 'Omnichannel WhatsApp lead capture, automated drip follow-ups, shared team inbox, and deal pipeline.',
-    fullDesc: 'Kiaan WhatsApp Lead CRM turns WhatsApp inquiries into closed deals. Capture leads from click-to-WhatsApp ads, assign chats to sales reps automatically, run broadcast campaigns, and track every conversation through a visual Kanban pipeline.',
-    whoShouldUse: 'Sales teams, marketing agencies, real estate brokers, and D2C brands closing deals over WhatsApp.',
-    coverImage: '/posters/whatsapp-lead-crm.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/whatsappleadcrm',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/whatsapp-lead-crm',
-    screenshots: [{ url: '/posters/whatsapp-lead-crm.svg', caption: 'WhatsApp Shared Inbox & Lead Pipeline' }],
-    demoAccounts: [{ role: 'Sales Admin', url: 'https://kiaansoftwaredemo.shop/whatsappleadcrm', email: 'admin@demo.com', password: 'password', note: 'Test WhatsApp lead routing, broadcast templates, and deal stages.' }],
-    techSpecs: { framework: 'React + Node.js', language: 'JavaScript / Node.js 20', database: 'MySQL 8.0+', frontend: 'Responsive CRM Inbox UI', architecture: 'Webhook + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.1.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
-    requirements: ['Node.js 20+', 'MySQL 8.0+', 'WhatsApp Cloud API / Gateway'],
-    installInstructions: ['Configure .env and WhatsApp webhook token.', 'Run database migrations and start server.', 'Connect sales agents to the shared inbox.'],
-    featureGroups: [
-      { title: 'WhatsApp Lead Capture', icon: 'Users', items: ['WhatsApp Lead Inbox & Auto-Routing', 'Drip Campaigns & Broadcast Templates', 'Deal Pipeline & Follow-Up Reminders'] }
+    "id": "kiaan-010-property-accounting-lease-management-software",
+    "slug": "kiaan-010-property-accounting-lease-management-software",
+    "name": "Property Accounting & Lease Management Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Property Accounting & Lease Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Property Accounting & Lease Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-010.svg",
+    "coverImage": "/posters/demo-010.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/doorloop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/property-accounting-lease-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-010.svg",
+        "caption": "Property Accounting & Lease Management Software — Live Command Console"
+      }
     ],
-    features: ['Shared multi-agent WhatsApp inbox with instant lead assignment', 'Automated drip follow-ups and template broadcasts', 'Visual sales pipeline with conversion analytics'],
-    modules: ['WhatsApp Lead Inbox & Auto-Routing', 'Drip Campaigns & Broadcast Templates', 'Deal Pipeline & Follow-Up Reminders', 'Agent Performance & SLA Tracking'],
-    techStack: 'React, Node.js, MySQL, WhatsApp API.',
-    pricing: { isApproved: true, priceDisplay: '₹1,699', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,699', extended: '₹4,999', installationService: '₹1,499' },
-    tags: ['whatsapp', 'crm', 'leads', 'sales', 'automation'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/doorloop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Property Accounting & Lease Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
+        ]
+      }
+    ],
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 31,
+      "sales": 185
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "property",
+      "accounting",
+      "lease",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-laundry-hub',
-    slug: 'kiaan-laundry-hub',
-    name: 'LaundryHub Dry-Clean & Wash POS',
-    category: 'Laundry & Dry-Clean SaaS',
-    categoryId: 'pos',
-    shortDesc: 'Complete laundry & dry-cleaning POS with garment tagging, pickup/delivery scheduling, and SMS alerts.',
-    fullDesc: 'LaundryHub Dry-Clean & Wash POS streamlines store and pickup-delivery operations for laundromats and dry-cleaning chains. Print garment tags, track wash/press/ready stages, manage route pickups, and notify customers automatically when orders are ready.',
-    whoShouldUse: 'Laundromats, dry-cleaning franchises, steam-press outlets, and on-demand laundry startups.',
-    coverImage: '/posters/laundry-hub.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/laundryhub',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/laundryhub',
-    screenshots: [{ url: '/posters/laundry-hub.svg', caption: 'Laundry POS Counter & Order Stage Tracker' }],
-    demoAccounts: [{ role: 'Store Manager', url: 'https://kiaansoftwaredemo.shop/laundryhub', email: 'admin@demo.com', password: 'password', note: 'Create laundry orders, print tags, and manage pickup/delivery slots.' }],
-    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Touch-Friendly POS UI', architecture: 'MVC + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.0.0', firstRelease: 'May 2026', lastUpdate: 'October 2026' },
-    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Thermal Receipt Printer (optional)'],
-    installInstructions: ['Upload files and configure .env.', 'Import SQL schema and set store pricing.', 'Start billing and tagging garments.'],
-    featureGroups: [
-      { title: 'Order & Garment Workflow', icon: 'Package', items: ['Garment Tagging & Wash Stage Tracking', 'Pickup & Delivery Slot Scheduler', 'Thermal POS Billing & Ready Alerts'] }
+    "id": "kiaan-011-real-estate-marketplace-listing-software",
+    "slug": "kiaan-011-real-estate-marketplace-listing-software",
+    "name": "Real Estate Marketplace & Listing Software",
+    "category": "Property & Real Estate",
+    "categoryId": "property",
+    "shortDesc": "Enterprise-ready Real Estate Marketplace & Listing Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Real Estate Marketplace & Listing Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Property & Real Estate teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Property & Real Estate seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-011.svg",
+    "coverImage": "/posters/demo-011.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/realestatex",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/real-estate-marketplace-listing-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-011.svg",
+        "caption": "Real Estate Marketplace & Listing Software — Live Command Console"
+      }
     ],
-    features: ['Per-piece and per-kg pricing with stain/fabric notes', 'Barcode garment tags and wash-press-ready status board', 'Doorstep pickup & delivery driver assignment'],
-    modules: ['Garment Tagging & Wash Stage Tracking', 'Pickup & Delivery Slot Scheduler', 'Thermal POS Billing & Ready Alerts', 'Customer Wallet & Prepaid Packages'],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,499', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,499', extended: '₹4,499', installationService: '₹1,499' },
-    tags: ['laundry', 'dry clean', 'pos', 'billing', 'pickup'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/realestatex",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Real Estate Marketplace & Listing Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Property & Real Estate Core",
+        "icon": "Layers",
+        "items": [
+          "Unit & Tenant Registry",
+          "Automated Rent & Maintenance",
+          "Lease Renewal & Expense Ledger"
+        ]
+      }
+    ],
+    "features": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Unit & Tenant Registry",
+      "Automated Rent & Maintenance",
+      "Lease Renewal & Expense Ledger",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 36,
+      "sales": 198
+    },
+    "tags": [
+      "property",
+      "property & real estate",
+      "real",
+      "estate",
+      "marketplace",
+      "listing"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-construction-build',
-    slug: 'kiaan-construction-build',
-    name: 'ConstructionBuild Project & Site ERP',
-    category: 'Construction & Contracting ERP',
-    categoryId: 'erp',
-    shortDesc: 'Site progress tracking, BOQ & material procurement, contractor billing, and labor attendance ERP.',
-    fullDesc: 'ConstructionBuild Project & Site ERP gives builders, civil contractors, and real estate developers real-time control over every construction site. Manage BOQs, material indents, subcontractor RA bills, daily site logs, and project budgets in one platform.',
-    whoShouldUse: 'Civil contractors, real estate builders, infrastructure firms, and project management consultancies.',
-    coverImage: '/posters/construction-build.jpg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/constructionbuild',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/constructionbuild',
-    screenshots: [{ url: '/posters/construction-build.jpg', caption: 'Site Costing, BOQ & Material Indent Console' }],
-    demoAccounts: [{ role: 'Project Director', url: 'https://kiaansoftwaredemo.shop/constructionbuild', email: 'admin@demo.com', password: 'password', note: 'Inspect site budgets, BOQ progress, and contractor bills.' }],
-    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Enterprise Construction ERP UI', architecture: 'Multi-Site Modular ERP', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.4.0', firstRelease: 'April 2026', lastUpdate: 'October 2026' },
-    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Nginx / Apache with SSL'],
-    installInstructions: ['Deploy source bundle and configure .env.', 'Run migrations and seed sample BOQ templates.', 'Create sites and assign site engineers.'],
-    featureGroups: [
-      { title: 'Site & BOQ Control', icon: 'Layers', items: ['BOQ & Site Material Indents', 'Subcontractor RA Billing & Ledger', 'Daily Site Progress & Labor Logs'] }
+    "id": "kiaan-012-smart-workforce-management-software",
+    "slug": "kiaan-012-smart-workforce-management-software",
+    "name": "Smart Workforce Management Software",
+    "category": "HR & Employee",
+    "categoryId": "hrms",
+    "shortDesc": "Enterprise-ready Smart Workforce Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Smart Workforce Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for HR & Employee teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in HR & Employee seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-012.svg",
+    "coverImage": "/posters/demo-012.svg",
+    "demoUrl": "https://hrms-attendance-location.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/smart-workforce-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-012.svg",
+        "caption": "Smart Workforce Management Software — Live Command Console"
+      }
     ],
-    features: ['Bill of Quantities (BOQ) vs. actual material consumption tracking', 'Subcontractor work orders, RA bills, and retention money ledger', 'Daily site progress photos, labor muster roll, and equipment logs'],
-    modules: ['BOQ & Site Material Indents', 'Subcontractor RA Billing & Ledger', 'Daily Site Progress & Labor Logs', 'Vendor PO & Site Stock Transfers'],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,899', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,899', extended: '₹5,999', installationService: '₹1,999' },
-    tags: ['construction', 'erp', 'boq', 'contractor', 'real estate'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: true,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://hrms-attendance-location.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Smart Workforce Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "HR & Employee Core",
+        "icon": "Layers",
+        "items": [
+          "Attendance & Shift Sync",
+          "Automated Payroll & Compliance",
+          "Employee Self-Service Portal"
+        ]
+      }
+    ],
+    "features": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 41,
+      "sales": 71
+    },
+    "tags": [
+      "hrms",
+      "hr & employee",
+      "smart",
+      "workforce",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-b2b-portal',
-    slug: 'kiaan-b2b-portal',
-    name: 'Kiaan B2B Wholesale & Trade Portal',
-    category: 'B2B Commerce & Wholesale',
-    categoryId: 'industry',
-    shortDesc: 'Multi-tier B2B wholesale ordering portal with dealer pricing, MOQ rules, RFQ quotes, and credit limits.',
-    fullDesc: 'Kiaan B2B Wholesale & Trade Portal empowers manufacturers, distributors, and wholesalers to accept bulk orders online. Set customer-specific price tiers, minimum order quantities, credit limits, and RFQ negotiations with GST-compliant invoicing.',
-    whoShouldUse: 'Wholesalers, distributors, manufacturers, and B2B trading companies.',
-    coverImage: '/posters/b2b-portal.jpg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/businesstobusiness',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/b2b-portal',
-    screenshots: [{ url: '/posters/b2b-portal.jpg', caption: 'B2B Dealer Catalog & Bulk Order Matrix' }],
-    demoAccounts: [{ role: 'Wholesale Admin', url: 'https://kiaansoftwaredemo.shop/businesstobusiness', email: 'admin@demo.com', password: 'password', note: 'Manage dealer tiers, bulk RFQs, and credit terms.' }],
-    techSpecs: { framework: 'React + Node.js', language: 'JavaScript / Node.js 20', database: 'MySQL 8.0+', frontend: 'B2B Trade Portal UI', architecture: 'Multi-Tier Pricing Engine', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.1.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
-    requirements: ['Node.js 20+', 'MySQL 8.0+', 'SSL-enabled VPS'],
-    installInstructions: ['Configure .env and database connection.', 'Run schema migrations and seed dealer catalog.', 'Onboard wholesale buyers and price tiers.'],
-    featureGroups: [
-      { title: 'Wholesale & Dealers', icon: 'Package', items: ['Tiered Dealer Pricing & MOQ Rules', 'Bulk Quick-Order & RFQ Quotes', 'Credit Limits & Net-30 Invoicing'] }
+    "id": "kiaan-013-payroll-hr-management-software",
+    "slug": "kiaan-013-payroll-hr-management-software",
+    "name": "Payroll & HR Management Software",
+    "category": "HR & Employee",
+    "categoryId": "hrms",
+    "shortDesc": "Enterprise-ready Payroll & HR Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Payroll & HR Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for HR & Employee teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in HR & Employee seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-013.svg",
+    "coverImage": "/posters/demo-013.svg",
+    "demoUrl": "https://payroll-demo.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/payroll-hr-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-013.svg",
+        "caption": "Payroll & HR Management Software — Live Command Console"
+      }
     ],
-    features: ['Custom price lists and volume discounts per dealer group', 'Request-for-Quote (RFQ) workflow and one-click reorder matrix', 'Credit limit enforcement and Net-15/30/60 statement tracking'],
-    modules: ['Tiered Dealer Pricing & MOQ Rules', 'Bulk Quick-Order & RFQ Quotes', 'Credit Limits & Net-30 Invoicing', 'GST Invoice & Dispatch Tracking'],
-    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,799', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,799', extended: '₹5,499', installationService: '₹1,499' },
-    tags: ['b2b', 'wholesale', 'distributor', 'rfq', 'trade'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://payroll-demo.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Payroll & HR Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "HR & Employee Core",
+        "icon": "Layers",
+        "items": [
+          "Attendance & Shift Sync",
+          "Automated Payroll & Compliance",
+          "Employee Self-Service Portal"
+        ]
+      }
+    ],
+    "features": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 18,
+      "sales": 84
+    },
+    "tags": [
+      "hrms",
+      "hr & employee",
+      "payroll",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-flight-booking-crm',
-    slug: 'kiaan-flight-booking-crm',
-    name: 'Kiaan Flight Booking & Travel CRM',
-    category: 'Aviation & Travel CRM',
-    categoryId: 'crm',
-    shortDesc: 'Flight itinerary builder, PNR & fare quote tracking, passenger CRM, and agency commission billing.',
-    fullDesc: 'Kiaan Flight Booking & Travel CRM is built for air ticketing agencies and corporate travel desks. Manage flight inquiries, compare fare quotes, track PNR ticketing & cancellations, store frequent flyer profiles, and automate agency service fee invoicing.',
-    whoShouldUse: 'Air ticketing agencies, corporate travel desks, OTA startups, and travel consolidators.',
-    coverImage: '/posters/flight-booking-crm.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/flightbookingcrm',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/flight-booking-crm',
-    screenshots: [{ url: '/posters/flight-booking-crm.svg', caption: 'Flight PNR Desk & Passenger Itinerary CRM' }],
-    demoAccounts: [{ role: 'Ticketing Manager', url: 'https://kiaansoftwaredemo.shop/flightbookingcrm', email: 'admin@demo.com', password: 'password', note: 'Manage flight PNRs, fare quotes, and corporate client billing.' }],
-    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Travel Desk CRM UI', architecture: 'MVC + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.9.0', firstRelease: 'July 2026', lastUpdate: 'October 2026' },
-    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Apache / Nginx'],
-    installInstructions: ['Upload code and configure .env.', 'Import SQL schema and configure agency details.', 'Start managing flight quotes and PNRs.'],
-    featureGroups: [
-      { title: 'Ticketing & CRM', icon: 'Users', items: ['PNR & Flight Itinerary Manager', 'Multi-Option Fare Quote Builder', 'Corporate Travel & Markup Billing'] }
+    "id": "kiaan-014-employee-management-software",
+    "slug": "kiaan-014-employee-management-software",
+    "name": "Employee Management Software",
+    "category": "HR & Employee",
+    "categoryId": "hrms",
+    "shortDesc": "Enterprise-ready Employee Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Employee Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for HR & Employee teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in HR & Employee seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-014.svg",
+    "coverImage": "/posters/demo-014.svg",
+    "demoUrl": "https://employee-management-system.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/employee-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-014.svg",
+        "caption": "Employee Management Software — Live Command Console"
+      }
     ],
-    features: ['Structured PNR, airline, and departure alert tracking', 'Shareable multi-option flight quote PDFs for clients', 'Passport expiry alerts, GST invoices, and airline commission ledger'],
-    modules: ['PNR & Flight Itinerary Manager', 'Multi-Option Fare Quote Builder', 'Corporate Travel & Markup Billing', 'Passenger Passport & Visa Vault'],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,699', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,699', extended: '₹4,999', installationService: '₹1,499' },
-    tags: ['flight', 'travel', 'crm', 'pnr', 'ticketing'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://employee-management-system.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Employee Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "HR & Employee Core",
+        "icon": "Layers",
+        "items": [
+          "Attendance & Shift Sync",
+          "Automated Payroll & Compliance",
+          "Employee Self-Service Portal"
+        ]
+      }
+    ],
+    "features": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 23,
+      "sales": 97
+    },
+    "tags": [
+      "hrms",
+      "hr & employee",
+      "employee",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-easybill-pos',
-    slug: 'kiaan-easybill-pos',
-    name: 'EasyBill GST Invoicing & POS Suite',
-    category: 'Billing & Point of Sale',
-    categoryId: 'pos',
-    shortDesc: 'Lightning-fast GST billing, barcode POS checkout, e-way bill ready exports, and expense ledger.',
-    fullDesc: 'EasyBill GST Invoicing & POS Suite simplifies retail and wholesale billing. Generate GST-compliant invoices in seconds, scan barcodes at the counter, track customer udhar/credit balances, and export GSTR-1/GSTR-3B ready tax reports.',
-    whoShouldUse: 'Retail stores, supermarkets, electronics shops, wholesalers, and small-to-medium businesses.',
-    coverImage: '/posters/easy-bill.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/easybill',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/easybill',
-    screenshots: [{ url: '/posters/easy-bill.svg', caption: 'Fast GST Billing Terminal & Tax Summary' }],
-    demoAccounts: [{ role: 'Billing Cashier', url: 'https://kiaansoftwaredemo.shop/easybill', email: 'admin@demo.com', password: 'password', note: 'Create GST invoices, scan items, and review tax reports.' }],
-    techSpecs: { framework: 'React + Node.js', language: 'JavaScript', database: 'MySQL 8.0+', frontend: 'Keyboard-First POS UI', architecture: 'REST API + Offline Cache', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.5.0', firstRelease: 'March 2026', lastUpdate: 'October 2026' },
-    requirements: ['Node.js 18+', 'MySQL 8.0+', 'Thermal or A4 Printer'],
-    installInstructions: ['Configure .env and MySQL credentials.', 'Run migrations and set GSTIN & HSN defaults.', 'Launch POS billing counter.'],
-    featureGroups: [
-      { title: 'Billing & GST', icon: 'CreditCard', items: ['Sub-Second Barcode GST Billing', 'GSTR-1 / HSN Summary Exports', 'Party Udhar & Payment Reminders'] }
+    "id": "kiaan-015-hr-management-software",
+    "slug": "kiaan-015-hr-management-software",
+    "name": "HR Management Software",
+    "category": "HR & Employee",
+    "categoryId": "hrms",
+    "shortDesc": "Enterprise-ready HR Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "HR Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for HR & Employee teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in HR & Employee seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-015.svg",
+    "coverImage": "/posters/demo-015.svg",
+    "demoUrl": "https://hrm.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/hr-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-015.svg",
+        "caption": "HR Management Software — Live Command Console"
+      }
     ],
-    features: ['A4, A5, and 80mm thermal invoice printing with UPI QR', 'Automated CGST/SGST/IGST calculation by state code', 'Customer credit ledger, supplier bills, and profit-loss summary'],
-    modules: ['Sub-Second Barcode GST Billing', 'GSTR-1 / HSN Summary Exports', 'Party Udhar & Payment Reminders', 'Stock Alerts & Expense Tracker'],
-    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,299', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,299', extended: '₹3,999', installationService: '₹1,499' },
-    tags: ['billing', 'gst', 'pos', 'invoicing', 'retail'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://hrm.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in HR Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "HR & Employee Core",
+        "icon": "Layers",
+        "items": [
+          "Attendance & Shift Sync",
+          "Automated Payroll & Compliance",
+          "Employee Self-Service Portal"
+        ]
+      }
+    ],
+    "features": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 28,
+      "sales": 110
+    },
+    "tags": [
+      "hrms",
+      "hr & employee",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-ai-shop-manager',
-    slug: 'kiaan-ai-shop-manager',
-    name: 'AI ShopManager Smart Retail Suite',
-    category: 'AI & Retail Automation',
-    categoryId: 'automation',
-    shortDesc: 'AI-powered retail store manager with smart demand forecasting, auto-reorder alerts, and sales copilot.',
-    fullDesc: 'AI ShopManager Smart Retail Suite brings predictive intelligence to retail and e-commerce stores. Forecast SKU demand, prevent stockouts with AI reorder suggestions, analyze basket trends, and chat with your store data using an integrated AI copilot.',
-    whoShouldUse: 'Multi-store retailers, D2C brands, pharmacy/grocery chains, and modern shop owners.',
-    coverImage: '/posters/ai-shop-manager.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/aishopmanager',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/ai-shop-manager',
-    screenshots: [{ url: '/posters/ai-shop-manager.svg', caption: 'AI Demand Forecast & Smart Store Dashboard' }],
-    demoAccounts: [{ role: 'Store Owner', url: 'https://kiaansoftwaredemo.shop/aishopmanager', email: 'admin@demo.com', password: 'password', note: 'Explore AI restock alerts, margin insights, and smart store analytics.' }],
-    techSpecs: { framework: 'React + Node.js / Python', language: 'TypeScript / Python', database: 'MySQL / PostgreSQL', frontend: 'AI Retail Analytics UI', architecture: 'REST API + Forecast Engine', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.6.0', firstRelease: 'August 2026', lastUpdate: 'October 2026' },
-    requirements: ['Node.js 20+', 'MySQL 8.0+', 'AI API Key (optional)'],
-    installInstructions: ['Set .env variables and database URL.', 'Run migrations and import sample catalog.', 'Launch AI ShopManager dashboard.'],
-    featureGroups: [
-      { title: 'AI Store Intelligence', icon: 'Cpu', items: ['AI Demand & Restock Forecasting', 'Smart Margin & Dead-Stock Alerts', 'Natural-Language Store Copilot'] }
+    "id": "kiaan-016-employee-monitoring-productivity-software",
+    "slug": "kiaan-016-employee-monitoring-productivity-software",
+    "name": "Employee Monitoring & Productivity Software",
+    "category": "HR & Employee",
+    "categoryId": "hrms",
+    "shortDesc": "Enterprise-ready Employee Monitoring & Productivity Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Employee Monitoring & Productivity Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for HR & Employee teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in HR & Employee seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-016.svg",
+    "coverImage": "/posters/demo-016.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/empmonitoring",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/employee-monitoring-productivity-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-016.svg",
+        "caption": "Employee Monitoring & Productivity Software — Live Command Console"
+      }
     ],
-    features: ['Automated reorder point predictions based on sales velocity', 'Dead-stock detection and bundle discount recommendations', 'Daily store health digest with profit and category insights'],
-    modules: ['AI Demand & Restock Forecasting', 'Smart Margin & Dead-Stock Alerts', 'Natural-Language Store Copilot', 'POS & Catalog Inventory Sync'],
-    techStack: 'React, Node.js, Python AI, MySQL.',
-    pricing: { isApproved: true, priceDisplay: '₹1,799', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,799', extended: '₹5,499', installationService: '₹1,499' },
-    tags: ['ai', 'retail', 'shop', 'forecasting', 'automation'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/empmonitoring",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Employee Monitoring & Productivity Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "HR & Employee Core",
+        "icon": "Layers",
+        "items": [
+          "Attendance & Shift Sync",
+          "Automated Payroll & Compliance",
+          "Employee Self-Service Portal"
+        ]
+      }
+    ],
+    "features": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Attendance & Shift Sync",
+      "Automated Payroll & Compliance",
+      "Employee Self-Service Portal",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 33,
+      "sales": 123
+    },
+    "tags": [
+      "hrms",
+      "hr & employee",
+      "employee",
+      "monitoring",
+      "productivity",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-sales-analytics',
-    slug: 'kiaan-sales-analytics',
-    name: 'Kiaan Sales Analytics & Revenue BI',
-    category: 'Sales Intelligence & BI',
-    categoryId: 'crm',
-    shortDesc: 'Executive revenue intelligence, rep quota leaderboards, funnel velocity metrics, and cohort forecasting.',
-    fullDesc: 'Kiaan Sales Analytics & Revenue BI gives CROs and sales managers crystal-clear visibility into pipeline health, rep quotas, win/loss reasons, and MRR/ARR growth. Turn raw CRM and billing data into actionable boardroom dashboards.',
-    whoShouldUse: 'B2B sales teams, SaaS founders, revenue operations (RevOps) teams, and regional sales managers.',
-    coverImage: '/posters/sales-analytics.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/salesanalytics',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/sales-analytics',
-    screenshots: [{ url: '/posters/sales-analytics.svg', caption: 'Revenue Forecasting & Sales Quota BI' }],
-    demoAccounts: [{ role: 'VP of Sales', url: 'https://kiaansoftwaredemo.shop/salesanalytics', email: 'admin@demo.com', password: 'password', note: 'Inspect revenue cohorts, rep leaderboards, and funnel conversion rates.' }],
-    techSpecs: { framework: 'React + Node.js', language: 'TypeScript / JavaScript', database: 'MySQL / PostgreSQL', frontend: 'Interactive BI Charts UI', architecture: 'Aggregation API + Scheduled ETL', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.0.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
-    requirements: ['Node.js 20+', 'MySQL 8.0+', 'Modern Browser'],
-    installInstructions: ['Configure .env and connect data sources.', 'Run migrations and seed demo sales cohorts.', 'Open executive BI dashboard.'],
-    featureGroups: [
-      { title: 'Revenue & Pipeline BI', icon: 'BarChart3', items: ['Pipeline Velocity & Win-Rate BI', 'Rep Quota & Commission Leaderboards', 'MRR, Churn & Cohort Forecasting'] }
+    "id": "kiaan-017-phyophysio-clinic-management-software",
+    "slug": "kiaan-017-phyophysio-clinic-management-software",
+    "name": "Phyophysio Clinic Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Phyophysio Clinic Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Phyophysio Clinic Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-017.svg",
+    "coverImage": "/posters/demo-017.svg",
+    "demoUrl": "https://deephysio-clinic.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/phyophysio-clinic-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-017.svg",
+        "caption": "Phyophysio Clinic Management Software — Live Command Console"
+      }
     ],
-    features: ['Real-time quota attainment tracking across teams and territories', 'Stage-by-stage funnel drop-off and deal velocity heatmaps', 'Exportable boardroom PDF/CSV reports and scheduled email digests'],
-    modules: ['Pipeline Velocity & Win-Rate BI', 'Rep Quota & Commission Leaderboards', 'MRR, Churn & Cohort Forecasting', 'Territory & Channel Attribution'],
-    techStack: 'React, Node.js, MySQL, Recharts.',
-    pricing: { isApproved: true, priceDisplay: '₹1,599', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,599', extended: '₹4,999', installationService: '₹1,499' },
-    tags: ['sales', 'analytics', 'bi', 'revenue', 'forecasting'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://deephysio-clinic.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Phyophysio Clinic Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 38,
+      "sales": 136
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "phyophysio",
+      "clinic",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-care-nurture',
-    slug: 'kiaan-care-nurture',
-    name: 'CareNurture Patient & Eldercare CRM',
-    category: 'Homecare & Wellness CRM',
-    categoryId: 'industry',
-    shortDesc: 'Caregiver shift scheduling, patient care plans, vitals logging, and family update portal.',
-    fullDesc: 'CareNurture Patient & Eldercare CRM is designed for home healthcare agencies, senior care centers, and nursing services. Match caregivers to patients, log daily vitals and medication checklists, track shift visits, and keep families updated in real time.',
-    whoShouldUse: 'Home healthcare agencies, eldercare & assisted living centers, and nursing service providers.',
-    coverImage: '/posters/care-nurture.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/carenurture',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/carenurture',
-    screenshots: [{ url: '/posters/care-nurture.svg', caption: 'Caregiver Roster & Patient Care Plan Console' }],
-    demoAccounts: [{ role: 'Care Coordinator', url: 'https://kiaansoftwaredemo.shop/carenurture', email: 'admin@demo.com', password: 'password', note: 'Manage caregiver shifts, patient vitals, and family care logs.' }],
-    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Clean Healthcare CRM UI', architecture: 'Role-Based MVC', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.9.0', firstRelease: 'July 2026', lastUpdate: 'October 2026' },
-    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'SSL-enabled Hosting'],
-    installInstructions: ['Upload files and configure .env.', 'Run database migrations.', 'Add patients, care plans, and caregivers.'],
-    featureGroups: [
-      { title: 'Caregiving & Vitals', icon: 'Users', items: ['Caregiver Shift & Visit Roster', 'Medication & Vitals Checklists', 'Family Portal & Incident Alerts'] }
+    "id": "kiaan-018-hipaa-compliant-healthcare-software",
+    "slug": "kiaan-018-hipaa-compliant-healthcare-software",
+    "name": "HIPAA Compliant Healthcare Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready HIPAA Compliant Healthcare Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "HIPAA Compliant Healthcare Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-018.svg",
+    "coverImage": "/posters/demo-018.svg",
+    "demoUrl": "http://msbi.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/hipaa-compliant-healthcare-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-018.svg",
+        "caption": "HIPAA Compliant Healthcare Software — Live Command Console"
+      }
     ],
-    features: ['Drag-and-drop caregiver shift scheduling with visit check-ins', 'Daily medication administration and vitals trend logs', 'Secure family portal for visit summaries and billing'],
-    modules: ['Caregiver Shift & Visit Roster', 'Medication & Vitals Checklists', 'Family Portal & Incident Alerts', 'Care Plan & Subscription Billing'],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,699', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,699', extended: '₹4,999', installationService: '₹1,499' },
-    tags: ['care', 'eldercare', 'homecare', 'nursing', 'patient'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://msbi.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in HIPAA Compliant Healthcare Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 15,
+      "sales": 149
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "hipaa",
+      "compliant",
+      "healthcare",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-healthcare-hms',
-    slug: 'kiaan-healthcare-hms',
-    name: 'Kiaan Healthcare Hospital & HMS',
-    category: 'Hospital & Healthcare HMS',
-    categoryId: 'industry',
-    shortDesc: 'Full hospital management system with OPD/IPD beds, e-prescriptions, lab diagnostics, and pharmacy.',
-    fullDesc: 'Kiaan Healthcare Hospital & HMS unifies hospital operations across reception, doctors, wards, laboratory, pharmacy, and billing. Manage patient EMRs, IPD bed occupancy, diagnostic lab reports, and insurance/TPA claims in one integrated suite.',
-    whoShouldUse: 'Multi-specialty hospitals, nursing homes, diagnostic centers, and medical groups.',
-    coverImage: '/posters/healthcare-hms.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/healthcare',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/healthcare-hms',
-    screenshots: [{ url: '/posters/healthcare-hms.svg', caption: 'Hospital OPD/IPD & Pharmacy Command Center' }],
-    demoAccounts: [{ role: 'Hospital Admin', url: 'https://kiaansoftwaredemo.shop/healthcare', email: 'admin@demo.com', password: 'password', note: 'Explore OPD queue, IPD ward beds, lab orders, and pharmacy billing.' }],
-    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Medical-Grade HMS UI', architecture: 'Modular Multi-Department HMS', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v3.0.0', firstRelease: 'April 2026', lastUpdate: 'October 2026' },
-    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Nginx / Apache with SSL'],
-    installInstructions: ['Deploy bundle and configure .env.', 'Run migrations and seed hospital departments.', 'Onboard doctors, nurses, and lab staff.'],
-    featureGroups: [
-      { title: 'Clinical & Hospital Ops', icon: 'ShieldCheck', items: ['OPD Queue & IPD Bed Management', 'EMR, Lab Reports & Pharmacy POS', 'TPA Insurance & Discharge Billing'] }
+    "id": "kiaan-019-dental-clinic-management-software",
+    "slug": "kiaan-019-dental-clinic-management-software",
+    "name": "Dental Clinic Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Dental Clinic Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Dental Clinic Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-019.svg",
+    "coverImage": "/posters/demo-019.svg",
+    "demoUrl": "https://dental-clinic.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/dental-clinic-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-019.svg",
+        "caption": "Dental Clinic Management Software — Live Command Console"
+      }
     ],
-    features: ['Complete OPD token queue, doctor scheduling, and digital Rx', 'IPD ward & bed allocation with nursing chart and discharge summary', 'Integrated pathology lab test orders and pharmacy batch inventory'],
-    modules: ['OPD Queue & IPD Bed Management', 'EMR, Lab Reports & Pharmacy POS', 'TPA Insurance & Discharge Billing', 'Doctor Payouts & Diagnostic Logs'],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,999', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,999', extended: '₹6,499', installationService: '₹1,999' },
-    tags: ['healthcare', 'hospital', 'hms', 'emr', 'pharmacy', 'lab'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: true,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://dental-clinic.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Dental Clinic Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 20,
+      "sales": 162
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "dental",
+      "clinic",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-elora-interiors',
-    slug: 'kiaan-elora-interiors',
-    name: 'Elora Interiors & Studio Project Hub',
-    category: 'Interior Design & Architecture',
-    categoryId: 'industry',
-    shortDesc: 'Interior design studio portal for moodboards, 3D/BOQ client approvals, vendor POs, and milestone billing.',
-    fullDesc: 'Elora Interiors & Studio Project Hub is crafted for interior designers, architects, and turnkey decor studios. Present moodboards and room-wise BOQs to clients, capture design sign-offs, track carpenter/vendor milestones, and manage stage payments.',
-    whoShouldUse: 'Interior design studios, architecture firms, modular kitchen brands, and turnkey decor contractors.',
-    coverImage: '/posters/elora-interiors.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/elorainteriors',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/elora-interiors',
-    screenshots: [{ url: '/posters/elora-interiors.svg', caption: 'Design Studio Portfolio & Room BOQ Tracker' }],
-    demoAccounts: [{ role: 'Design Principal', url: 'https://kiaansoftwaredemo.shop/elorainteriors', email: 'admin@demo.com', password: 'password', note: 'View client moodboards, room-wise estimates, and site milestones.' }],
-    techSpecs: { framework: 'React + Node.js', language: 'JavaScript', database: 'MySQL 8.0+', frontend: 'Luxury Studio Portal UI', architecture: 'REST API + Client Portal', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.8.0', firstRelease: 'July 2026', lastUpdate: 'October 2026' },
-    requirements: ['Node.js 18+', 'MySQL 8.0+', 'SSL Hosting'],
-    installInstructions: ['Configure .env and media storage.', 'Run migrations and seed studio portfolio.', 'Invite clients to review proposals.'],
-    featureGroups: [
-      { title: 'Design & Execution', icon: 'Layers', items: ['Moodboards & Client Sign-Offs', 'Room-Wise BOQ & Material Specs', 'Milestone Billing & Vendor Tracking'] }
+    "id": "kiaan-020-dentist-management-software",
+    "slug": "kiaan-020-dentist-management-software",
+    "name": "Dentist Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Dentist Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Dentist Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-020.svg",
+    "coverImage": "/posters/demo-020.svg",
+    "demoUrl": "http://dentist.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/dentist-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-020.svg",
+        "caption": "Dentist Management Software — Live Command Console"
+      }
     ],
-    features: ['Interactive client portal for 3D renders, moodboards, and approvals', 'Room-by-room material & furniture BOQ estimator', 'Execution milestone tracker with contractor & vendor payment logs'],
-    modules: ['Moodboards & Client Sign-Offs', 'Room-Wise BOQ & Material Specs', 'Milestone Billing & Vendor Tracking', 'Studio Portfolio & Lead Capture'],
-    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,599', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,599', extended: '₹4,999', installationService: '₹1,499' },
-    tags: ['interior design', 'architecture', 'boq', 'studio', 'decor'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://dentist.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Dentist Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 25,
+      "sales": 175
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "dentist",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-electronics-repairs',
-    slug: 'kiaan-electronics-repairs',
-    name: 'Kiaan Electronics Repair & JobCard POS',
-    category: 'Repair Shop & Service POS',
-    categoryId: 'pos',
-    shortDesc: 'Mobile, laptop & electronics repair ticketing with IMEI/serial logs, spare parts stock, and warranty POS.',
-    fullDesc: 'Kiaan Electronics Repair & JobCard POS helps mobile, laptop, and appliance service centers run smoothly. Create repair job cards with device photos and IMEI/serial numbers, track technician diagnosis, deduct spare parts from inventory, and send SMS repair status links.',
-    whoShouldUse: 'Mobile & laptop repair shops, electronics service centers, and authorized warranty workshops.',
-    coverImage: '/posters/electronics-repairs.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/electronicsrepairs',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/electronics-repairs',
-    screenshots: [{ url: '/posters/electronics-repairs.svg', caption: 'Repair JobCard Queue & Spare Parts POS' }],
-    demoAccounts: [{ role: 'Service Manager', url: 'https://kiaansoftwaredemo.shop/electronicsrepairs', email: 'admin@demo.com', password: 'password', note: 'Create repair tickets, assign technicians, and bill spare parts.' }],
-    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Service Workshop POS UI', architecture: 'MVC + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.2.0', firstRelease: 'May 2026', lastUpdate: 'October 2026' },
-    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Barcode / Ticket Printer'],
-    installInstructions: ['Upload source and configure .env.', 'Run migrations and set repair checklists.', 'Start logging device job cards.'],
-    featureGroups: [
-      { title: 'JobCards & Spares', icon: 'Package', items: ['IMEI / Serial JobCard Intake', 'Technician Diagnosis & Status SMS', 'Spare Parts Stock & Warranty POS'] }
+    "id": "kiaan-021-clinic-management-software",
+    "slug": "kiaan-021-clinic-management-software",
+    "name": "Clinic Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Clinic Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Clinic Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-021.svg",
+    "coverImage": "/posters/demo-021.svg",
+    "demoUrl": "https://clinic-pro.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/clinic-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-021.svg",
+        "caption": "Clinic Management Software — Live Command Console"
+      }
     ],
-    features: ['Pre-repair device condition checklist, pattern/PIN notes, and intake photos', 'Live repair stage board (Diagnosing, Waiting Parts, Ready for Pickup)', 'Spare parts inventory deduction and service warranty tracking'],
-    modules: ['IMEI / Serial JobCard Intake', 'Technician Diagnosis & Status SMS', 'Spare Parts Stock & Warranty POS', 'Customer Live Ticket Lookup'],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,499', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,499', extended: '₹4,499', installationService: '₹1,499' },
-    tags: ['repair', 'electronics', 'mobile repair', 'jobcard', 'pos'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://clinic-pro.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Clinic Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 30,
+      "sales": 188
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "clinic",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-casesphere-legal',
-    slug: 'kiaan-casesphere-legal',
-    name: 'CaseSphere Legal & Case Management',
-    category: 'LegalTech & Law Practice',
-    categoryId: 'industry',
-    shortDesc: 'Law firm case docket, court hearing calendar, legal document vault, and retainer time-billing.',
-    fullDesc: 'CaseSphere Legal & Case Management organizes case files, court hearing dates, client retainers, and legal briefs for law firms and independent advocates. Never miss a hearing deadline with automated court calendar alerts and searchable evidence folders.',
-    whoShouldUse: 'Law firms, independent advocates, corporate legal departments, and compliance consultancies.',
-    coverImage: '/posters/case-sphere.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/casesphere',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/casesphere',
-    screenshots: [{ url: '/posters/case-sphere.svg', caption: 'Legal Case Docket & Court Hearing Calendar' }],
-    demoAccounts: [{ role: 'Managing Partner', url: 'https://kiaansoftwaredemo.shop/casesphere', email: 'admin@demo.com', password: 'password', note: 'Manage active court cases, hearing dates, and client retainers.' }],
-    techSpecs: { framework: 'React + Node.js', language: 'TypeScript / JavaScript', database: 'MySQL 8.0+', frontend: 'Legal Practice Workspace UI', architecture: 'Role-Based REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.0.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
-    requirements: ['Node.js 20+', 'MySQL 8.0+', 'SSL Hosting'],
-    installInstructions: ['Configure .env and document storage.', 'Run migrations and create practice areas.', 'Add cases, clients, and hearing schedules.'],
-    featureGroups: [
-      { title: 'Cases & Billing', icon: 'Briefcase', items: ['Case Docket & Court Hearing Calendar', 'Encrypted Legal Document Vault', 'Retainer, Billable Hours & Invoicing'] }
+    "id": "kiaan-022-hospital-inventory-management-software",
+    "slug": "kiaan-022-hospital-inventory-management-software",
+    "name": "Hospital Inventory Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Hospital Inventory Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Hospital Inventory Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-022.svg",
+    "coverImage": "/posters/demo-022.svg",
+    "demoUrl": "https://hopistal-inventry.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/hospital-inventory-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-022.svg",
+        "caption": "Hospital Inventory Management Software — Live Command Console"
+      }
     ],
-    features: ['Centralized case timeline with opposing counsel, judge, and next hearing date', 'Encrypted evidence & pleading vault with version history', 'Billable hours timer, retainer balance tracking, and client invoicing'],
-    modules: ['Case Docket & Court Hearing Calendar', 'Encrypted Legal Document Vault', 'Retainer, Billable Hours & Invoicing', 'Client Portal & Task Deadlines'],
-    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,799', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,799', extended: '₹5,499', installationService: '₹1,499' },
-    tags: ['legal', 'law firm', 'case management', 'court', 'retainer'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://hopistal-inventry.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Hospital Inventory Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 35,
+      "sales": 201
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "hospital",
+      "inventory",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-wellness-spa',
-    slug: 'kiaan-wellness-spa',
-    name: 'Kiaan Wellness & Spa Booking Suite',
-    category: 'Salon, Spa & Wellness SaaS',
-    categoryId: 'industry',
-    shortDesc: 'Online appointment booking, therapist roster, membership packages, and spa POS checkout.',
-    fullDesc: 'Kiaan Wellness & Spa Booking Suite delivers a serene booking and management experience for spas, salons, and wellness retreats. Clients book slots online, managers assign treatment rooms and therapists, and front desks handle packages, tips, and retail POS.',
-    whoShouldUse: 'Day spas, luxury salons, ayurveda & wellness centers, and aesthetic clinics.',
-    coverImage: '/posters/wellness-spa.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/wellnessspa',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/wellness-spa',
-    screenshots: [{ url: '/posters/wellness-spa.svg', caption: 'Spa Appointment Calendar & Therapist Roster' }],
-    demoAccounts: [{ role: 'Spa Director', url: 'https://kiaansoftwaredemo.shop/wellnessspa', email: 'admin@demo.com', password: 'password', note: 'View room bookings, therapist commissions, and wellness packages.' }],
-    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Modern Wellness Booking UI', architecture: 'MVC + Booking Engine', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.1.0', firstRelease: 'May 2026', lastUpdate: 'October 2026' },
-    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'SSL Hosting'],
-    installInstructions: ['Upload code and configure .env.', 'Run migrations and seed spa services.', 'Enable online booking widget for clients.'],
-    featureGroups: [
-      { title: 'Bookings & Wellness', icon: 'Users', items: ['Online Slot & Room Booking Engine', 'Therapist Roster & Commissions', 'Gift Cards, Packages & Spa POS'] }
+    "id": "kiaan-023-women-s-health-wellness-management-software",
+    "slug": "kiaan-023-women-s-health-wellness-management-software",
+    "name": "Women's Health & Wellness Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Women's Health & Wellness Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Women's Health & Wellness Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-023.svg",
+    "coverImage": "/posters/demo-023.svg",
+    "demoUrl": "http://healthsakhis.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/women-s-health-wellness-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-023.svg",
+        "caption": "Women's Health & Wellness Management Software — Live Command Console"
+      }
     ],
-    features: ['24/7 online appointment booking with room & therapist conflict checks', 'Automated WhatsApp/SMS appointment reminders to reduce no-shows', 'Prepaid session packages, gift vouchers, and therapist commission reports'],
-    modules: ['Online Slot & Room Booking Engine', 'Therapist Roster & Commissions', 'Gift Cards, Packages & Spa POS', 'Client Preferences & Loyalty'],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,499', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,499', extended: '₹4,499', installationService: '₹1,499' },
-    tags: ['spa', 'salon', 'wellness', 'booking', 'appointments'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://healthsakhis.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Women's Health & Wellness Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 40,
+      "sales": 74
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "women's",
+      "health",
+      "wellness",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-clinic-management',
-    slug: 'kiaan-clinic-management',
-    name: 'Kiaan Clinic & OPD Management Pro',
-    category: 'Clinic & Doctor Practice',
-    categoryId: 'industry',
-    shortDesc: 'Doctor appointment tokens, digital e-prescriptions, patient vitals history, and clinic billing.',
-    fullDesc: 'Kiaan Clinic & OPD Management Pro is tailored for busy doctors, dental clinics, and polyclinics. Manage walk-in & online appointment tokens, write digital prescriptions in seconds, review past visits, and generate clean consultation receipts.',
-    whoShouldUse: 'Private clinics, dental & eye clinics, polyclinics, and independent medical practitioners.',
-    coverImage: '/posters/clinic-management.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/clinicmanagement',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/clinic-management',
-    screenshots: [{ url: '/posters/clinic-management.svg', caption: 'Clinic OPD Queue & Digital Prescription Pad' }],
-    demoAccounts: [{ role: 'Clinic Doctor / Admin', url: 'https://kiaansoftwaredemo.shop/clinicmanagement', email: 'admin@demo.com', password: 'password', note: 'Manage OPD tokens, write e-prescriptions, and bill consultations.' }],
-    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Clean Clinical OPD UI', architecture: 'MVC + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.3.0', firstRelease: 'April 2026', lastUpdate: 'October 2026' },
-    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Apache / Nginx'],
-    installInstructions: ['Configure .env and MySQL database.', 'Run migrations and add doctor profiles.', 'Start managing clinic appointments and Rx.'],
-    featureGroups: [
-      { title: 'OPD & Prescriptions', icon: 'ShieldCheck', items: ['OPD Token Queue & Slot Booking', 'One-Click Digital e-Prescription', 'Patient Vitals & Visit History'] }
+    "id": "kiaan-024-telehealth-management-software",
+    "slug": "kiaan-024-telehealth-management-software",
+    "name": "Telehealth Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Telehealth Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Telehealth Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-024.svg",
+    "coverImage": "/posters/demo-024.svg",
+    "demoUrl": "https://telehealthcare.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/telehealth-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-024.svg",
+        "caption": "Telehealth Management Software — Live Command Console"
+      }
     ],
-    features: ['Live waiting-room token display and doctor slot scheduling', 'Fast medicine & dosage templates for printable/WhatsApp e-prescriptions', 'Complete patient visit history, allergies, and consultation billing'],
-    modules: ['OPD Token Queue & Slot Booking', 'One-Click Digital e-Prescription', 'Patient Vitals & Visit History', 'Consultation & Procedure Billing'],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,599', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,599', extended: '₹4,999', installationService: '₹1,499' },
-    tags: ['clinic', 'opd', 'doctor', 'prescription', 'healthcare'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://telehealthcare.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Telehealth Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 17,
+      "sales": 87
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "telehealth",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-kidworld-preschool',
-    slug: 'kiaan-kidworld-preschool',
-    name: 'KidWorld Preschool & Daycare Portal',
-    category: 'Preschool & Childcare SaaS',
-    categoryId: 'industry',
-    shortDesc: 'Child check-in/out security, daily activity & meal logs, parent photo feed, and tuition fee billing.',
-    fullDesc: 'KidWorld Preschool & Daycare Portal connects preschools and daycare centers with parents. Staff record attendance, naps, meals, and classroom photo moments, while parents receive real-time updates and pay monthly tuition fees online.',
-    whoShouldUse: 'Preschools, kindergartens, daycare nurseries, and after-school activity centers.',
-    coverImage: '/posters/kidworld.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/kidworld',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/kidworld',
-    screenshots: [{ url: '/posters/kidworld.svg', caption: 'Daycare Daily Activity & Parent Feed Console' }],
-    demoAccounts: [{ role: 'Preschool Director', url: 'https://kiaansoftwaredemo.shop/kidworld', email: 'admin@demo.com', password: 'password', note: 'Explore child attendance, daily meal/nap logs, and fee invoices.' }],
-    techSpecs: { framework: 'React + Node.js', language: 'JavaScript', database: 'MySQL 8.0+', frontend: 'Playful & Clean Childcare UI', architecture: 'REST API + Parent Portal', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.9.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
-    requirements: ['Node.js 18+', 'MySQL 8.0+', 'SSL Hosting'],
-    installInstructions: ['Configure .env and storage settings.', 'Run migrations and create classrooms.', 'Onboard teachers, children, and parents.'],
-    featureGroups: [
-      { title: 'Childcare & Parents', icon: 'Users', items: ['QR Child Check-In & Pickup Security', 'Daily Meal, Nap & Activity Logs', 'Parent Photo Feed & Fee Billing'] }
+    "id": "kiaan-025-telemedicine-management-software",
+    "slug": "kiaan-025-telemedicine-management-software",
+    "name": "Telemedicine Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Telemedicine Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Telemedicine Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-025.svg",
+    "coverImage": "/posters/demo-025.svg",
+    "demoUrl": "https://tele-management.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/telemedicine-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-025.svg",
+        "caption": "Telemedicine Management Software — Live Command Console"
+      }
     ],
-    features: ['Verified guardian pickup PIN/QR check-in and attendance logs', 'Teacher-friendly daily reports for meals, naps, and learning milestones', 'Automated monthly daycare fee invoicing and payment receipts'],
-    modules: ['QR Child Check-In & Pickup Security', 'Daily Meal, Nap & Activity Logs', 'Parent Photo Feed & Fee Billing', 'Staff Ratio & Classroom Roster'],
-    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,499', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,499', extended: '₹4,499', installationService: '₹1,499' },
-    tags: ['preschool', 'daycare', 'childcare', 'school', 'parents'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://tele-management.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Telemedicine Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 22,
+      "sales": 100
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "telemedicine",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-property-tracker',
-    slug: 'kiaan-property-tracker',
-    name: 'PropertyTracker Real Estate & Rent OS',
-    category: 'Real Estate & Property Mgmt',
-    categoryId: 'industry',
-    shortDesc: 'Unit & tenant registry, automated rent invoicing, lease renewals, and maintenance ticket tracking.',
-    fullDesc: 'PropertyTracker Real Estate & Rent OS simplifies portfolio management for landlords, co-living operators, and commercial property managers. Track vacant/occupied units, automate monthly rent & utility bills, monitor lease expiries, and resolve tenant maintenance tickets.',
-    whoShouldUse: 'Property managers, real estate landlords, co-living/PG operators, and commercial mall/office owners.',
-    coverImage: '/posters/property-tracker.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/propertytracker',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/property-tracker',
-    screenshots: [{ url: '/posters/property-tracker.svg', caption: 'Unit Occupancy & Rent Collection Dashboard' }],
-    demoAccounts: [{ role: 'Property Manager', url: 'https://kiaansoftwaredemo.shop/propertytracker', email: 'admin@demo.com', password: 'password', note: 'Manage buildings, tenant leases, rent dues, and repair tickets.' }],
-    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Modern PropTech UI', architecture: 'Multi-Property MVC', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.4.0', firstRelease: 'May 2026', lastUpdate: 'October 2026' },
-    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'SSL Hosting'],
-    installInstructions: ['Upload code and configure .env.', 'Run migrations and add properties/units.', 'Assign tenants and enable auto rent billing.'],
-    featureGroups: [
-      { title: 'Units & Leases', icon: 'Building2', items: ['Building, Unit & Tenant Registry', 'Automated Monthly Rent & Utilities', 'Maintenance Tickets & Lease Alerts'] }
+    "id": "kiaan-026-medical-practice-management-software",
+    "slug": "kiaan-026-medical-practice-management-software",
+    "name": "Medical Practice Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Medical Practice Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Medical Practice Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-026.svg",
+    "coverImage": "/posters/demo-026.svg",
+    "demoUrl": "http://medicare.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/medical-practice-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-026.svg",
+        "caption": "Medical Practice Management Software — Live Command Console"
+      }
     ],
-    features: ['Portfolio occupancy overview across residential & commercial units', 'Automated monthly rent invoices, late fees, and security deposit ledger', 'Tenant portal for rent receipts and maintenance photo tickets'],
-    modules: ['Building, Unit & Tenant Registry', 'Automated Monthly Rent & Utilities', 'Maintenance Tickets & Lease Alerts', 'Owner Payout & Expense Statements'],
-    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,699', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,699', extended: '₹4,999', installationService: '₹1,499' },
-    tags: ['property', 'real estate', 'rent', 'tenant', 'lease'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://medicare.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Medical Practice Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 27,
+      "sales": 113
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "medical",
+      "practice",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   },
   {
-    id: 'kiaan-woodcraft-portal',
-    slug: 'kiaan-woodcraft-portal',
-    name: 'WoodCraft Furniture & Millwork Portal',
-    category: 'Custom Furniture & Manufacturing',
-    categoryId: 'inventory',
-    shortDesc: 'Custom furniture order configurator, timber & BOM costing, workshop job tracking, and dealer portal.',
-    fullDesc: 'WoodCraft Furniture & Millwork Portal is purpose-built for custom furniture makers, modular woodwork factories, and timber studios. Capture custom dimensions and finish specs, calculate timber & hardware BOM costs, and track workshop stages from cutting to polish and delivery.',
-    whoShouldUse: 'Custom furniture workshops, modular joinery factories, carpentry studios, and B2B furniture brands.',
-    coverImage: '/posters/woodcraft-portal.svg',
-    demoUrl: 'https://kiaansoftwaredemo.shop/woodcraftportal',
-    demoVideoUrl: '',
-    docUrl: 'https://docs.kiaantechnology.com/woodcraft-portal',
-    screenshots: [{ url: '/posters/woodcraft-portal.svg', caption: 'Custom Woodwork Order & Workshop Stage Tracker' }],
-    demoAccounts: [{ role: 'Workshop Admin', url: 'https://kiaansoftwaredemo.shop/woodcraftportal', email: 'admin@demo.com', password: 'password', note: 'Configure custom furniture orders, timber BOMs, and production stages.' }],
-    techSpecs: { framework: 'React + Node.js', language: 'JavaScript', database: 'MySQL 8.0+', frontend: 'Craft & Manufacturing Portal UI', architecture: 'REST API + Workshop Tracker', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.7.0', firstRelease: 'July 2026', lastUpdate: 'October 2026' },
-    requirements: ['Node.js 18+', 'MySQL 8.0+', 'SSL Hosting'],
-    installInstructions: ['Configure .env and MySQL database.', 'Run migrations and seed wood/finish catalog.', 'Start tracking custom furniture jobs.'],
-    featureGroups: [
-      { title: 'Millwork & Production', icon: 'Package', items: ['Custom Dimension & Finish Quotes', 'Timber & Hardware BOM Costing', 'Workshop Stage & Delivery Tracker'] }
+    "id": "kiaan-027-clinic-appointment-management-software",
+    "slug": "kiaan-027-clinic-appointment-management-software",
+    "name": "Clinic Appointment Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Clinic Appointment Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Clinic Appointment Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-027.svg",
+    "coverImage": "/posters/demo-027.svg",
+    "demoUrl": "https://ev-clinic.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/clinic-appointment-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-027.svg",
+        "caption": "Clinic Appointment Management Software — Live Command Console"
+      }
     ],
-    features: ['Custom furniture configurator for dimensions, wood species, and finishes', 'Automated Bill of Materials (timber, ply, laminate, hardware) estimation', 'Floor-level job tracking across cutting, joinery, polishing, and dispatch'],
-    modules: ['Custom Dimension & Finish Quotes', 'Timber & Hardware BOM Costing', 'Workshop Stage & Delivery Tracker', 'Dealer & Showrooms Order Portal'],
-    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
-    pricing: { isApproved: true, priceDisplay: '₹1,599', pricingNote: 'One-time commercial license with full source code.' },
-    pricingTiers: { regular: '₹1,599', extended: '₹4,999', installationService: '₹1,499' },
-    tags: ['woodcraft', 'furniture', 'millwork', 'carpentry', 'manufacturing'],
-    customizationAvailable: true,
-    status: 'published',
-    isFlagship: false,
-    isFeatured: true
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://ev-clinic.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Clinic Appointment Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 32,
+      "sales": 126
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "clinic",
+      "appointment",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-028-doctor-clinic-management-software",
+    "slug": "kiaan-028-doctor-clinic-management-software",
+    "name": "Doctor Clinic Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Doctor Clinic Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Doctor Clinic Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-028.svg",
+    "coverImage": "/posters/demo-028.svg",
+    "demoUrl": "http://doctor-clinic.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/doctor-clinic-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-028.svg",
+        "caption": "Doctor Clinic Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://doctor-clinic.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Doctor Clinic Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 37,
+      "sales": 139
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "doctor",
+      "clinic",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-029-healthcare-management-software",
+    "slug": "kiaan-029-healthcare-management-software",
+    "name": "Healthcare Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Healthcare Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Healthcare Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-029.svg",
+    "coverImage": "/posters/demo-029.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/healthcare",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/healthcare-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-029.svg",
+        "caption": "Healthcare Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/healthcare",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Healthcare Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 14,
+      "sales": 152
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "healthcare",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-030-smart-clinic-opd-management-software",
+    "slug": "kiaan-030-smart-clinic-opd-management-software",
+    "name": "Smart Clinic & OPD Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Smart Clinic & OPD Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Smart Clinic & OPD Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-030.svg",
+    "coverImage": "/posters/demo-030.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/clinicmanagement",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/smart-clinic-opd-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-030.svg",
+        "caption": "Smart Clinic & OPD Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/clinicmanagement",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Smart Clinic & OPD Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 19,
+      "sales": 165
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "smart",
+      "clinic",
+      "opd",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-031-allied-health-practice-ai-scribe-software",
+    "slug": "kiaan-031-allied-health-practice-ai-scribe-software",
+    "name": "Allied Health Practice & AI Scribe Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Allied Health Practice & AI Scribe Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Allied Health Practice & AI Scribe Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-031.svg",
+    "coverImage": "/posters/demo-031.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/zealthos",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/allied-health-practice-ai-scribe-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-031.svg",
+        "caption": "Allied Health Practice & AI Scribe Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/zealthos",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Allied Health Practice & AI Scribe Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 24,
+      "sales": 178
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "allied",
+      "health",
+      "practice",
+      "scribe"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-032-hospital-patient-care-management-software",
+    "slug": "kiaan-032-hospital-patient-care-management-software",
+    "name": "Hospital & Patient Care Management Software",
+    "category": "Healthcare & Medical",
+    "categoryId": "healthcare",
+    "shortDesc": "Enterprise-ready Hospital & Patient Care Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Hospital & Patient Care Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Healthcare & Medical teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Healthcare & Medical seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-032.svg",
+    "coverImage": "/posters/demo-032.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/healthcarebmount",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/hospital-patient-care-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-032.svg",
+        "caption": "Hospital & Patient Care Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/healthcarebmount",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Hospital & Patient Care Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Healthcare & Medical Core",
+        "icon": "Layers",
+        "items": [
+          "Patient EMR & Appointments",
+          "Digital Rx & Lab Reports",
+          "Clinic Billing & Inventory"
+        ]
+      }
+    ],
+    "features": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Patient EMR & Appointments",
+      "Digital Rx & Lab Reports",
+      "Clinic Billing & Inventory",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 29,
+      "sales": 191
+    },
+    "tags": [
+      "healthcare",
+      "healthcare & medical",
+      "hospital",
+      "patient",
+      "care",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-033-whatsapp-crm-customer-management-software",
+    "slug": "kiaan-033-whatsapp-crm-customer-management-software",
+    "name": "WhatsApp CRM & Customer Management Software",
+    "category": "CRM & Sales",
+    "categoryId": "crm",
+    "shortDesc": "Enterprise-ready WhatsApp CRM & Customer Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "WhatsApp CRM & Customer Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for CRM & Sales teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in CRM & Sales seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-033.svg",
+    "coverImage": "/posters/demo-033.svg",
+    "demoUrl": "https://whatsapp-crm.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/whatsapp-crm-customer-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-033.svg",
+        "caption": "WhatsApp CRM & Customer Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://whatsapp-crm.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in WhatsApp CRM & Customer Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "CRM & Sales Core",
+        "icon": "Layers",
+        "items": [
+          "Lead Capture & Auto-Routing",
+          "Visual Deal Pipeline",
+          "Follow-Up & Campaign Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 34,
+      "sales": 204
+    },
+    "tags": [
+      "crm",
+      "crm & sales",
+      "whatsapp",
+      "crm",
+      "customer",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-034-business-crm-software",
+    "slug": "kiaan-034-business-crm-software",
+    "name": "Business CRM Software",
+    "category": "CRM & Sales",
+    "categoryId": "crm",
+    "shortDesc": "Enterprise-ready Business CRM Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Business CRM Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for CRM & Sales teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in CRM & Sales seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-034.svg",
+    "coverImage": "/posters/demo-034.svg",
+    "demoUrl": "https://english-crm.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/business-crm-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-034.svg",
+        "caption": "Business CRM Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://english-crm.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Business CRM Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "CRM & Sales Core",
+        "icon": "Layers",
+        "items": [
+          "Lead Capture & Auto-Routing",
+          "Visual Deal Pipeline",
+          "Follow-Up & Campaign Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 39,
+      "sales": 77
+    },
+    "tags": [
+      "crm",
+      "crm & sales",
+      "business",
+      "crm",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-035-sales-crm-software",
+    "slug": "kiaan-035-sales-crm-software",
+    "name": "Sales CRM Software",
+    "category": "CRM & Sales",
+    "categoryId": "crm",
+    "shortDesc": "Enterprise-ready Sales CRM Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Sales CRM Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for CRM & Sales teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in CRM & Sales seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-035.svg",
+    "coverImage": "/posters/demo-035.svg",
+    "demoUrl": "https://sales-managment1.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/sales-crm-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-035.svg",
+        "caption": "Sales CRM Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://sales-managment1.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Sales CRM Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "CRM & Sales Core",
+        "icon": "Layers",
+        "items": [
+          "Lead Capture & Auto-Routing",
+          "Visual Deal Pipeline",
+          "Follow-Up & Campaign Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 16,
+      "sales": 90
+    },
+    "tags": [
+      "crm",
+      "crm & sales",
+      "sales",
+      "crm",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-036-sales-inventory-management-software",
+    "slug": "kiaan-036-sales-inventory-management-software",
+    "name": "Sales & Inventory Management Software",
+    "category": "CRM & Sales",
+    "categoryId": "crm",
+    "shortDesc": "Enterprise-ready Sales & Inventory Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Sales & Inventory Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for CRM & Sales teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in CRM & Sales seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-036.svg",
+    "coverImage": "/posters/demo-036.svg",
+    "demoUrl": "https://product-selling.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/sales-inventory-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-036.svg",
+        "caption": "Sales & Inventory Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://product-selling.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Sales & Inventory Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "CRM & Sales Core",
+        "icon": "Layers",
+        "items": [
+          "Lead Capture & Auto-Routing",
+          "Visual Deal Pipeline",
+          "Follow-Up & Campaign Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 21,
+      "sales": 103
+    },
+    "tags": [
+      "crm",
+      "crm & sales",
+      "sales",
+      "inventory",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-037-flight-booking-crm-software",
+    "slug": "kiaan-037-flight-booking-crm-software",
+    "name": "Flight Booking CRM Software",
+    "category": "CRM & Sales",
+    "categoryId": "crm",
+    "shortDesc": "Enterprise-ready Flight Booking CRM Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Flight Booking CRM Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for CRM & Sales teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in CRM & Sales seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-037.svg",
+    "coverImage": "/posters/demo-037.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/flightbookingcrm",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/flight-booking-crm-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-037.svg",
+        "caption": "Flight Booking CRM Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/flightbookingcrm",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Flight Booking CRM Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "CRM & Sales Core",
+        "icon": "Layers",
+        "items": [
+          "Lead Capture & Auto-Routing",
+          "Visual Deal Pipeline",
+          "Follow-Up & Campaign Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 26,
+      "sales": 116
+    },
+    "tags": [
+      "crm",
+      "crm & sales",
+      "flight",
+      "booking",
+      "crm",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-038-crm-marketing-automation-software",
+    "slug": "kiaan-038-crm-marketing-automation-software",
+    "name": "CRM & Marketing Automation Software",
+    "category": "CRM & Sales",
+    "categoryId": "crm",
+    "shortDesc": "Enterprise-ready CRM & Marketing Automation Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "CRM & Marketing Automation Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for CRM & Sales teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in CRM & Sales seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-038.svg",
+    "coverImage": "/posters/demo-038.svg",
+    "demoUrl": "https://plus-hubspot-ui.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/crm-marketing-automation-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-038.svg",
+        "caption": "CRM & Marketing Automation Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://plus-hubspot-ui.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in CRM & Marketing Automation Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "CRM & Sales Core",
+        "icon": "Layers",
+        "items": [
+          "Lead Capture & Auto-Routing",
+          "Visual Deal Pipeline",
+          "Follow-Up & Campaign Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Lead Capture & Auto-Routing",
+      "Visual Deal Pipeline",
+      "Follow-Up & Campaign Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 31,
+      "sales": 129
+    },
+    "tags": [
+      "crm",
+      "crm & sales",
+      "crm",
+      "marketing",
+      "automation",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-039-accounting-management-software",
+    "slug": "kiaan-039-accounting-management-software",
+    "name": "Accounting Management Software",
+    "category": "Finance & Accounting",
+    "categoryId": "finance",
+    "shortDesc": "Enterprise-ready Accounting Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Accounting Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Finance & Accounting teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Finance & Accounting seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-039.svg",
+    "coverImage": "/posters/demo-039.svg",
+    "demoUrl": "https://accounting-new.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/accounting-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-039.svg",
+        "caption": "Accounting Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://accounting-new.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Accounting Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Finance & Accounting Core",
+        "icon": "Layers",
+        "items": [
+          "Automated Billing & GST",
+          "General Ledger & Reconciliation",
+          "Credit, Loan & Tax Reports"
+        ]
+      }
+    ],
+    "features": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 36,
+      "sales": 142
+    },
+    "tags": [
+      "finance",
+      "finance & accounting",
+      "accounting",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-040-loan-credit-management-software",
+    "slug": "kiaan-040-loan-credit-management-software",
+    "name": "Loan & Credit Management Software",
+    "category": "Finance & Accounting",
+    "categoryId": "finance",
+    "shortDesc": "Enterprise-ready Loan & Credit Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Loan & Credit Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Finance & Accounting teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Finance & Accounting seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-040.svg",
+    "coverImage": "/posters/demo-040.svg",
+    "demoUrl": "https://loan-credit-management.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/loan-credit-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-040.svg",
+        "caption": "Loan & Credit Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://loan-credit-management.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Loan & Credit Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Finance & Accounting Core",
+        "icon": "Layers",
+        "items": [
+          "Automated Billing & GST",
+          "General Ledger & Reconciliation",
+          "Credit, Loan & Tax Reports"
+        ]
+      }
+    ],
+    "features": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 41,
+      "sales": 155
+    },
+    "tags": [
+      "finance",
+      "finance & accounting",
+      "loan",
+      "credit",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-041-ai-banking-management-software",
+    "slug": "kiaan-041-ai-banking-management-software",
+    "name": "AI-Banking Management Software",
+    "category": "Finance & Accounting",
+    "categoryId": "finance",
+    "shortDesc": "Enterprise-ready AI-Banking Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "AI-Banking Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Finance & Accounting teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Finance & Accounting seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-041.svg",
+    "coverImage": "/posters/demo-041.svg",
+    "demoUrl": "https://ai-banking.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/ai-banking-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-041.svg",
+        "caption": "AI-Banking Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://ai-banking.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in AI-Banking Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Finance & Accounting Core",
+        "icon": "Layers",
+        "items": [
+          "Automated Billing & GST",
+          "General Ledger & Reconciliation",
+          "Credit, Loan & Tax Reports"
+        ]
+      }
+    ],
+    "features": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 18,
+      "sales": 168
+    },
+    "tags": [
+      "finance",
+      "finance & accounting",
+      "ai-banking",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-042-loan-management-software",
+    "slug": "kiaan-042-loan-management-software",
+    "name": "Loan Management Software",
+    "category": "Finance & Accounting",
+    "categoryId": "finance",
+    "shortDesc": "Enterprise-ready Loan Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Loan Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Finance & Accounting teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Finance & Accounting seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-042.svg",
+    "coverImage": "/posters/demo-042.svg",
+    "demoUrl": "http://loanfistdemo.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/loan-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-042.svg",
+        "caption": "Loan Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://loanfistdemo.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Loan Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Finance & Accounting Core",
+        "icon": "Layers",
+        "items": [
+          "Automated Billing & GST",
+          "General Ledger & Reconciliation",
+          "Credit, Loan & Tax Reports"
+        ]
+      }
+    ],
+    "features": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 23,
+      "sales": 181
+    },
+    "tags": [
+      "finance",
+      "finance & accounting",
+      "loan",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-043-smart-billing-gst-invoicing-software",
+    "slug": "kiaan-043-smart-billing-gst-invoicing-software",
+    "name": "Smart Billing & GST Invoicing Software",
+    "category": "Finance & Accounting",
+    "categoryId": "finance",
+    "shortDesc": "Enterprise-ready Smart Billing & GST Invoicing Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Smart Billing & GST Invoicing Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Finance & Accounting teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Finance & Accounting seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-043.svg",
+    "coverImage": "/posters/demo-043.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/easybill",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/smart-billing-gst-invoicing-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-043.svg",
+        "caption": "Smart Billing & GST Invoicing Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/easybill",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Smart Billing & GST Invoicing Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Finance & Accounting Core",
+        "icon": "Layers",
+        "items": [
+          "Automated Billing & GST",
+          "General Ledger & Reconciliation",
+          "Credit, Loan & Tax Reports"
+        ]
+      }
+    ],
+    "features": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 28,
+      "sales": 194
+    },
+    "tags": [
+      "finance",
+      "finance & accounting",
+      "smart",
+      "billing",
+      "gst",
+      "invoicing"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-044-insurance-agency-management-software",
+    "slug": "kiaan-044-insurance-agency-management-software",
+    "name": "Insurance Agency Management Software",
+    "category": "Finance & Accounting",
+    "categoryId": "finance",
+    "shortDesc": "Enterprise-ready Insurance Agency Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Insurance Agency Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Finance & Accounting teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Finance & Accounting seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-044.svg",
+    "coverImage": "/posters/demo-044.svg",
+    "demoUrl": "https://insurance-managmenet.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/insurance-agency-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-044.svg",
+        "caption": "Insurance Agency Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://insurance-managmenet.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Insurance Agency Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Finance & Accounting Core",
+        "icon": "Layers",
+        "items": [
+          "Automated Billing & GST",
+          "General Ledger & Reconciliation",
+          "Credit, Loan & Tax Reports"
+        ]
+      }
+    ],
+    "features": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Automated Billing & GST",
+      "General Ledger & Reconciliation",
+      "Credit, Loan & Tax Reports",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 33,
+      "sales": 207
+    },
+    "tags": [
+      "finance",
+      "finance & accounting",
+      "insurance",
+      "agency",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-045-logistics-management-software",
+    "slug": "kiaan-045-logistics-management-software",
+    "name": "Logistics Management Software",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Logistics Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Logistics Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-045.svg",
+    "coverImage": "/posters/demo-045.svg",
+    "demoUrl": "http://logistic.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/logistics-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-045.svg",
+        "caption": "Logistics Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://logistic.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Logistics Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 38,
+      "sales": 80
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "logistics",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-046-warehouse-management-software",
+    "slug": "kiaan-046-warehouse-management-software",
+    "name": "Warehouse Management Software",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Warehouse Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Warehouse Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-046.svg",
+    "coverImage": "/posters/demo-046.svg",
+    "demoUrl": "https://warehouse-management-new.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/warehouse-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-046.svg",
+        "caption": "Warehouse Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://warehouse-management-new.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Warehouse Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 15,
+      "sales": 93
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "warehouse",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-047-cloud-warehouse-management-software",
+    "slug": "kiaan-047-cloud-warehouse-management-software",
+    "name": "Cloud Warehouse Management Software",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Cloud Warehouse Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Cloud Warehouse Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-047.svg",
+    "coverImage": "/posters/demo-047.svg",
+    "demoUrl": "https://wmsnew.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/cloud-warehouse-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-047.svg",
+        "caption": "Cloud Warehouse Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://wmsnew.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Cloud Warehouse Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 20,
+      "sales": 106
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "cloud",
+      "warehouse",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-048-truck-fleet-management-software",
+    "slug": "kiaan-048-truck-fleet-management-software",
+    "name": "Truck Fleet Management Software",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Truck Fleet Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Truck Fleet Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-048.svg",
+    "coverImage": "/posters/demo-048.svg",
+    "demoUrl": "https://tuck-managment.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/truck-fleet-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-048.svg",
+        "caption": "Truck Fleet Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://tuck-managment.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Truck Fleet Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 25,
+      "sales": 119
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "truck",
+      "fleet",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-049-car-rental-management-software",
+    "slug": "kiaan-049-car-rental-management-software",
+    "name": "Car Rental Management Software",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Car Rental Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Car Rental Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-049.svg",
+    "coverImage": "/posters/demo-049.svg",
+    "demoUrl": "http://car-drive.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/car-rental-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-049.svg",
+        "caption": "Car Rental Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://car-drive.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Car Rental Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 30,
+      "sales": 132
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "car",
+      "rental",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-050-field-service-management-software",
+    "slug": "kiaan-050-field-service-management-software",
+    "name": "Field Service Management Software",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Field Service Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Field Service Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-050.svg",
+    "coverImage": "/posters/demo-050.svg",
+    "demoUrl": "http://mordern-service.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/field-service-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-050.svg",
+        "caption": "Field Service Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://mordern-service.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Field Service Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 35,
+      "sales": 145
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "field",
+      "service",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-051-trucking-freight-transport-website",
+    "slug": "kiaan-051-trucking-freight-transport-website",
+    "name": "Trucking & Freight Transport Website",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Trucking & Freight Transport Website with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Trucking & Freight Transport Website is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-051.svg",
+    "coverImage": "/posters/demo-051.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/truckwebsite",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/trucking-freight-transport-website",
+    "screenshots": [
+      {
+        "url": "/posters/demo-051.svg",
+        "caption": "Trucking & Freight Transport Website — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/truckwebsite",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Trucking & Freight Transport Website."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 40,
+      "sales": 158
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "trucking",
+      "freight",
+      "transport",
+      "website"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-052-route-optimization-delivery-dispatch-software",
+    "slug": "kiaan-052-route-optimization-delivery-dispatch-software",
+    "name": "Route Optimization & Delivery Dispatch Software",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Route Optimization & Delivery Dispatch Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Route Optimization & Delivery Dispatch Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-052.svg",
+    "coverImage": "/posters/demo-052.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/primeroute",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/route-optimization-delivery-dispatch-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-052.svg",
+        "caption": "Route Optimization & Delivery Dispatch Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/primeroute",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Route Optimization & Delivery Dispatch Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 17,
+      "sales": 171
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "route",
+      "optimization",
+      "delivery",
+      "dispatch"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-053-ride-hailing-taxi-dispatch-software",
+    "slug": "kiaan-053-ride-hailing-taxi-dispatch-software",
+    "name": "Ride-Hailing & Taxi Dispatch Software",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Ride-Hailing & Taxi Dispatch Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Ride-Hailing & Taxi Dispatch Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-053.svg",
+    "coverImage": "/posters/demo-053.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/rideora",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/ride-hailing-taxi-dispatch-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-053.svg",
+        "caption": "Ride-Hailing & Taxi Dispatch Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/rideora",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Ride-Hailing & Taxi Dispatch Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 22,
+      "sales": 184
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "ride-hailing",
+      "taxi",
+      "dispatch",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-054-logistics-wms-fulfillment-software",
+    "slug": "kiaan-054-logistics-wms-fulfillment-software",
+    "name": "Logistics WMS & Fulfillment Software",
+    "category": "Logistics & Fleet",
+    "categoryId": "logistics",
+    "shortDesc": "Enterprise-ready Logistics WMS & Fulfillment Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Logistics WMS & Fulfillment Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Logistics & Fleet teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Logistics & Fleet seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-054.svg",
+    "coverImage": "/posters/demo-054.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/logisticwms",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/logistics-wms-fulfillment-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-054.svg",
+        "caption": "Logistics WMS & Fulfillment Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/logisticwms",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Logistics WMS & Fulfillment Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Logistics & Fleet Core",
+        "icon": "Layers",
+        "items": [
+          "Live GPS & Route Dispatch",
+          "Fleet & Warehouse Inventory",
+          "Proof of Delivery & ETA Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Live GPS & Route Dispatch",
+      "Fleet & Warehouse Inventory",
+      "Proof of Delivery & ETA Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 27,
+      "sales": 197
+    },
+    "tags": [
+      "logistics",
+      "logistics & fleet",
+      "logistics",
+      "wms",
+      "fulfillment",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-055-school-management-software",
+    "slug": "kiaan-055-school-management-software",
+    "name": "School Management Software",
+    "category": "Education & EdTech",
+    "categoryId": "education",
+    "shortDesc": "Enterprise-ready School Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "School Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Education & EdTech teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Education & EdTech seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-055.svg",
+    "coverImage": "/posters/demo-055.svg",
+    "demoUrl": "https://school-management.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/school-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-055.svg",
+        "caption": "School Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://school-management.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in School Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Education & EdTech Core",
+        "icon": "Layers",
+        "items": [
+          "Student & Admission Portal",
+          "Attendance, Exams & LMS",
+          "Fee Billing & Parent Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 32,
+      "sales": 70
+    },
+    "tags": [
+      "education",
+      "education & edtech",
+      "school",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-056-hostel-management-software",
+    "slug": "kiaan-056-hostel-management-software",
+    "name": "Hostel Management Software",
+    "category": "Education & EdTech",
+    "categoryId": "education",
+    "shortDesc": "Enterprise-ready Hostel Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Hostel Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Education & EdTech teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Education & EdTech seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-056.svg",
+    "coverImage": "/posters/demo-056.svg",
+    "demoUrl": "https://hostel-management.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/hostel-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-056.svg",
+        "caption": "Hostel Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://hostel-management.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Hostel Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Education & EdTech Core",
+        "icon": "Layers",
+        "items": [
+          "Student & Admission Portal",
+          "Attendance, Exams & LMS",
+          "Fee Billing & Parent Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 37,
+      "sales": 83
+    },
+    "tags": [
+      "education",
+      "education & edtech",
+      "hostel",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-057-learning-management-system-lms-software",
+    "slug": "kiaan-057-learning-management-system-lms-software",
+    "name": "Learning Management System (LMS) Software",
+    "category": "Education & EdTech",
+    "categoryId": "education",
+    "shortDesc": "Enterprise-ready Learning Management System (LMS) Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Learning Management System (LMS) Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Education & EdTech teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Education & EdTech seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-057.svg",
+    "coverImage": "/posters/demo-057.svg",
+    "demoUrl": "https://lms.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/learning-management-system-lms-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-057.svg",
+        "caption": "Learning Management System (LMS) Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://lms.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Learning Management System (LMS) Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Education & EdTech Core",
+        "icon": "Layers",
+        "items": [
+          "Student & Admission Portal",
+          "Attendance, Exams & LMS",
+          "Fee Billing & Parent Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 14,
+      "sales": 96
+    },
+    "tags": [
+      "education",
+      "education & edtech",
+      "learning",
+      "management",
+      "system",
+      "(lms)"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-058-student-recruitment-management-software",
+    "slug": "kiaan-058-student-recruitment-management-software",
+    "name": "Student Recruitment Management Software",
+    "category": "Education & EdTech",
+    "categoryId": "education",
+    "shortDesc": "Enterprise-ready Student Recruitment Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Student Recruitment Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Education & EdTech teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Education & EdTech seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-058.svg",
+    "coverImage": "/posters/demo-058.svg",
+    "demoUrl": "https://studentrecruitmentvisa.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/student-recruitment-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-058.svg",
+        "caption": "Student Recruitment Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://studentrecruitmentvisa.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Student Recruitment Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Education & EdTech Core",
+        "icon": "Layers",
+        "items": [
+          "Student & Admission Portal",
+          "Attendance, Exams & LMS",
+          "Fee Billing & Parent Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 19,
+      "sales": 109
+    },
+    "tags": [
+      "education",
+      "education & edtech",
+      "student",
+      "recruitment",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-059-visa-consultation-management-software",
+    "slug": "kiaan-059-visa-consultation-management-software",
+    "name": "Visa Consultation Management Software",
+    "category": "Education & EdTech",
+    "categoryId": "education",
+    "shortDesc": "Enterprise-ready Visa Consultation Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Visa Consultation Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Education & EdTech teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Education & EdTech seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-059.svg",
+    "coverImage": "/posters/demo-059.svg",
+    "demoUrl": "https://visa-consultation.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/visa-consultation-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-059.svg",
+        "caption": "Visa Consultation Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://visa-consultation.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Visa Consultation Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Education & EdTech Core",
+        "icon": "Layers",
+        "items": [
+          "Student & Admission Portal",
+          "Attendance, Exams & LMS",
+          "Fee Billing & Parent Alerts"
+        ]
+      }
+    ],
+    "features": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Student & Admission Portal",
+      "Attendance, Exams & LMS",
+      "Fee Billing & Parent Alerts",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 24,
+      "sales": 122
+    },
+    "tags": [
+      "education",
+      "education & edtech",
+      "visa",
+      "consultation",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-060-project-management-software",
+    "slug": "kiaan-060-project-management-software",
+    "name": "Project Management Software",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready Project Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Project Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-060.svg",
+    "coverImage": "/posters/demo-060.svg",
+    "demoUrl": "https://project-managment.kiaantechnology.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/project-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-060.svg",
+        "caption": "Project Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://project-managment.kiaantechnology.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Project Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 29,
+      "sales": 135
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "project",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-061-smart-manufacturing-system",
+    "slug": "kiaan-061-smart-manufacturing-system",
+    "name": "Smart Manufacturing System",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready Smart Manufacturing System with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Smart Manufacturing System is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-061.svg",
+    "coverImage": "/posters/demo-061.svg",
+    "demoUrl": "https://smart-manufacturing-system.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/smart-manufacturing-system",
+    "screenshots": [
+      {
+        "url": "/posters/demo-061.svg",
+        "caption": "Smart Manufacturing System — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://smart-manufacturing-system.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Smart Manufacturing System."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 34,
+      "sales": 148
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "smart",
+      "manufacturing",
+      "system"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-062-coffee-shop-erp-management-software",
+    "slug": "kiaan-062-coffee-shop-erp-management-software",
+    "name": "Coffee Shop ERP & Management Software",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready Coffee Shop ERP & Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Coffee Shop ERP & Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-062.svg",
+    "coverImage": "/posters/demo-062.svg",
+    "demoUrl": "https://cofee-erp.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/coffee-shop-erp-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-062.svg",
+        "caption": "Coffee Shop ERP & Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://cofee-erp.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Coffee Shop ERP & Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 39,
+      "sales": 161
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "coffee",
+      "shop",
+      "erp",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-063-supplier-vendor-management-software",
+    "slug": "kiaan-063-supplier-vendor-management-software",
+    "name": "Supplier & Vendor Management Software",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready Supplier & Vendor Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Supplier & Vendor Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-063.svg",
+    "coverImage": "/posters/demo-063.svg",
+    "demoUrl": "https://link-supplier-bridge.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/supplier-vendor-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-063.svg",
+        "caption": "Supplier & Vendor Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://link-supplier-bridge.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Supplier & Vendor Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 16,
+      "sales": 174
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "supplier",
+      "vendor",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-064-business-operations-management-software",
+    "slug": "kiaan-064-business-operations-management-software",
+    "name": "Business Operations Management Software",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready Business Operations Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Business Operations Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-064.svg",
+    "coverImage": "/posters/demo-064.svg",
+    "demoUrl": "https://cloveo.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/business-operations-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-064.svg",
+        "caption": "Business Operations Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://cloveo.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Business Operations Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 21,
+      "sales": 187
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "business",
+      "operations",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-065-vending-machine-management-software",
+    "slug": "kiaan-065-vending-machine-management-software",
+    "name": "Vending Machine Management Software",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready Vending Machine Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Vending Machine Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-065.svg",
+    "coverImage": "/posters/demo-065.svg",
+    "demoUrl": "http://vending-machine.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/vending-machine-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-065.svg",
+        "caption": "Vending Machine Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://vending-machine.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Vending Machine Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 26,
+      "sales": 200
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "vending",
+      "machine",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-066-multi-tenant-saas-management-software",
+    "slug": "kiaan-066-multi-tenant-saas-management-software",
+    "name": "Multi-Tenant SaaS Management Software",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready Multi-Tenant SaaS Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Multi-Tenant SaaS Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-066.svg",
+    "coverImage": "/posters/demo-066.svg",
+    "demoUrl": "http://multi-tenant-saas.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/multi-tenant-saas-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-066.svg",
+        "caption": "Multi-Tenant SaaS Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://multi-tenant-saas.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Multi-Tenant SaaS Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 31,
+      "sales": 73
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "multi-tenant",
+      "saas",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-067-manufacturing-erp-software",
+    "slug": "kiaan-067-manufacturing-erp-software",
+    "name": "Manufacturing ERP Software",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready Manufacturing ERP Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Manufacturing ERP Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-067.svg",
+    "coverImage": "/posters/demo-067.svg",
+    "demoUrl": "https://dog-treat-erp.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/manufacturing-erp-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-067.svg",
+        "caption": "Manufacturing ERP Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://dog-treat-erp.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Manufacturing ERP Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 36,
+      "sales": 86
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "manufacturing",
+      "erp",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-068-business-erp-software",
+    "slug": "kiaan-068-business-erp-software",
+    "name": "Business ERP Software",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready Business ERP Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Business ERP Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-068.svg",
+    "coverImage": "/posters/demo-068.svg",
+    "demoUrl": "https://oddo-sh.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/business-erp-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-068.svg",
+        "caption": "Business ERP Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://oddo-sh.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Business ERP Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 41,
+      "sales": 99
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "business",
+      "erp",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-069-b2b-business-wholesale-trade-software",
+    "slug": "kiaan-069-b2b-business-wholesale-trade-software",
+    "name": "B2B Business & Wholesale Trade Software",
+    "category": "ERP & Business Ops",
+    "categoryId": "erp",
+    "shortDesc": "Enterprise-ready B2B Business & Wholesale Trade Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "B2B Business & Wholesale Trade Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for ERP & Business Ops teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in ERP & Business Ops seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-069.svg",
+    "coverImage": "/posters/demo-069.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/businesstobusiness",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/b2b-business-wholesale-trade-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-069.svg",
+        "caption": "B2B Business & Wholesale Trade Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/businesstobusiness",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in B2B Business & Wholesale Trade Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "ERP & Business Ops Core",
+        "icon": "Layers",
+        "items": [
+          "Multi-Module Operations Core",
+          "Vendor, PO & Stock Control",
+          "Executive KPIs & Role Access"
+        ]
+      }
+    ],
+    "features": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Multi-Module Operations Core",
+      "Vendor, PO & Stock Control",
+      "Executive KPIs & Role Access",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 18,
+      "sales": 112
+    },
+    "tags": [
+      "erp",
+      "erp & business ops",
+      "b2b",
+      "business",
+      "wholesale",
+      "trade"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-070-case-management-software",
+    "slug": "kiaan-070-case-management-software",
+    "name": "Case Management Software",
+    "category": "Legal & Compliance",
+    "categoryId": "legal",
+    "shortDesc": "Enterprise-ready Case Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Case Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Legal & Compliance teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Legal & Compliance seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-070.svg",
+    "coverImage": "/posters/demo-070.svg",
+    "demoUrl": "http://case-management.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/case-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-070.svg",
+        "caption": "Case Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://case-management.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Case Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Legal & Compliance Core",
+        "icon": "Layers",
+        "items": [
+          "Case Docket & Hearing Dates",
+          "Encrypted Document Vault",
+          "Retainer & Time Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 23,
+      "sales": 125
+    },
+    "tags": [
+      "legal",
+      "legal & compliance",
+      "case",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-071-legal-case-management-software",
+    "slug": "kiaan-071-legal-case-management-software",
+    "name": "Legal Case Management Software",
+    "category": "Legal & Compliance",
+    "categoryId": "legal",
+    "shortDesc": "Enterprise-ready Legal Case Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Legal Case Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Legal & Compliance teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Legal & Compliance seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-071.svg",
+    "coverImage": "/posters/demo-071.svg",
+    "demoUrl": "https://legal-case-ui.softwaredemolive.live/login",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/legal-case-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-071.svg",
+        "caption": "Legal Case Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://legal-case-ui.softwaredemolive.live/login",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Legal Case Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Legal & Compliance Core",
+        "icon": "Layers",
+        "items": [
+          "Case Docket & Hearing Dates",
+          "Encrypted Document Vault",
+          "Retainer & Time Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 28,
+      "sales": 138
+    },
+    "tags": [
+      "legal",
+      "legal & compliance",
+      "legal",
+      "case",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-072-quality-management-software",
+    "slug": "kiaan-072-quality-management-software",
+    "name": "Quality Management Software",
+    "category": "Legal & Compliance",
+    "categoryId": "legal",
+    "shortDesc": "Enterprise-ready Quality Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Quality Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Legal & Compliance teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Legal & Compliance seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-072.svg",
+    "coverImage": "/posters/demo-072.svg",
+    "demoUrl": "http://qualitymanagement.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/quality-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-072.svg",
+        "caption": "Quality Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://qualitymanagement.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Quality Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Legal & Compliance Core",
+        "icon": "Layers",
+        "items": [
+          "Case Docket & Hearing Dates",
+          "Encrypted Document Vault",
+          "Retainer & Time Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 33,
+      "sales": 151
+    },
+    "tags": [
+      "legal",
+      "legal & compliance",
+      "quality",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-073-immigration-case-management-software",
+    "slug": "kiaan-073-immigration-case-management-software",
+    "name": "Immigration Case Management Software",
+    "category": "Legal & Compliance",
+    "categoryId": "legal",
+    "shortDesc": "Enterprise-ready Immigration Case Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Immigration Case Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Legal & Compliance teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Legal & Compliance seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-073.svg",
+    "coverImage": "/posters/demo-073.svg",
+    "demoUrl": "https://immigration-case-management.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/immigration-case-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-073.svg",
+        "caption": "Immigration Case Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://immigration-case-management.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Immigration Case Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Legal & Compliance Core",
+        "icon": "Layers",
+        "items": [
+          "Case Docket & Hearing Dates",
+          "Encrypted Document Vault",
+          "Retainer & Time Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 38,
+      "sales": 164
+    },
+    "tags": [
+      "legal",
+      "legal & compliance",
+      "immigration",
+      "case",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-074-law-firm-practice-management-software",
+    "slug": "kiaan-074-law-firm-practice-management-software",
+    "name": "Law Firm & Practice Management Software",
+    "category": "Legal & Compliance",
+    "categoryId": "legal",
+    "shortDesc": "Enterprise-ready Law Firm & Practice Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Law Firm & Practice Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Legal & Compliance teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Legal & Compliance seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-074.svg",
+    "coverImage": "/posters/demo-074.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/casesphere",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/law-firm-practice-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-074.svg",
+        "caption": "Law Firm & Practice Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/casesphere",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Law Firm & Practice Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Legal & Compliance Core",
+        "icon": "Layers",
+        "items": [
+          "Case Docket & Hearing Dates",
+          "Encrypted Document Vault",
+          "Retainer & Time Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Case Docket & Hearing Dates",
+      "Encrypted Document Vault",
+      "Retainer & Time Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 15,
+      "sales": 177
+    },
+    "tags": [
+      "legal",
+      "legal & compliance",
+      "law",
+      "firm",
+      "practice",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-075-mobile-workshop-management-software",
+    "slug": "kiaan-075-mobile-workshop-management-software",
+    "name": "Mobile Workshop Management Software",
+    "category": "Construction & Field",
+    "categoryId": "construction",
+    "shortDesc": "Enterprise-ready Mobile Workshop Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Mobile Workshop Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Construction & Field teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Construction & Field seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-075.svg",
+    "coverImage": "/posters/demo-075.svg",
+    "demoUrl": "https://mobile-workshop.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/mobile-workshop-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-075.svg",
+        "caption": "Mobile Workshop Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://mobile-workshop.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Mobile Workshop Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Construction & Field Core",
+        "icon": "Layers",
+        "items": [
+          "Site BOQ & Job Estimation",
+          "Contractor & Workshop Tracking",
+          "Material & Milestone Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 20,
+      "sales": 190
+    },
+    "tags": [
+      "construction",
+      "construction & field",
+      "mobile",
+      "workshop",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-076-tyre-shop-service-management-software",
+    "slug": "kiaan-076-tyre-shop-service-management-software",
+    "name": "Tyre Shop & Service Management Software",
+    "category": "Construction & Field",
+    "categoryId": "construction",
+    "shortDesc": "Enterprise-ready Tyre Shop & Service Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Tyre Shop & Service Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Construction & Field teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Construction & Field seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-076.svg",
+    "coverImage": "/posters/demo-076.svg",
+    "demoUrl": "https://tyre.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/tyre-shop-service-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-076.svg",
+        "caption": "Tyre Shop & Service Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://tyre.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Tyre Shop & Service Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Construction & Field Core",
+        "icon": "Layers",
+        "items": [
+          "Site BOQ & Job Estimation",
+          "Contractor & Workshop Tracking",
+          "Material & Milestone Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 25,
+      "sales": 203
+    },
+    "tags": [
+      "construction",
+      "construction & field",
+      "tyre",
+      "shop",
+      "service",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-077-garage-workshop-management-software",
+    "slug": "kiaan-077-garage-workshop-management-software",
+    "name": "Garage & Workshop Management Software",
+    "category": "Construction & Field",
+    "categoryId": "construction",
+    "shortDesc": "Enterprise-ready Garage & Workshop Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Garage & Workshop Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Construction & Field teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Construction & Field seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-077.svg",
+    "coverImage": "/posters/demo-077.svg",
+    "demoUrl": "https://garage-workshop.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/garage-workshop-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-077.svg",
+        "caption": "Garage & Workshop Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://garage-workshop.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Garage & Workshop Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Construction & Field Core",
+        "icon": "Layers",
+        "items": [
+          "Site BOQ & Job Estimation",
+          "Contractor & Workshop Tracking",
+          "Material & Milestone Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 30,
+      "sales": 76
+    },
+    "tags": [
+      "construction",
+      "construction & field",
+      "garage",
+      "workshop",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-078-contractor-management-software",
+    "slug": "kiaan-078-contractor-management-software",
+    "name": "Contractor Management Software",
+    "category": "Construction & Field",
+    "categoryId": "construction",
+    "shortDesc": "Enterprise-ready Contractor Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Contractor Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Construction & Field teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Construction & Field seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-078.svg",
+    "coverImage": "/posters/demo-078.svg",
+    "demoUrl": "http://mini-contactor.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/contractor-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-078.svg",
+        "caption": "Contractor Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://mini-contactor.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Contractor Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Construction & Field Core",
+        "icon": "Layers",
+        "items": [
+          "Site BOQ & Job Estimation",
+          "Contractor & Workshop Tracking",
+          "Material & Milestone Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 35,
+      "sales": 89
+    },
+    "tags": [
+      "construction",
+      "construction & field",
+      "contractor",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-079-painting-contractor-management-software",
+    "slug": "kiaan-079-painting-contractor-management-software",
+    "name": "Painting Contractor Management Software",
+    "category": "Construction & Field",
+    "categoryId": "construction",
+    "shortDesc": "Enterprise-ready Painting Contractor Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Painting Contractor Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Construction & Field teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Construction & Field seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-079.svg",
+    "coverImage": "/posters/demo-079.svg",
+    "demoUrl": "https://painting.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/painting-contractor-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-079.svg",
+        "caption": "Painting Contractor Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://painting.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Painting Contractor Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Construction & Field Core",
+        "icon": "Layers",
+        "items": [
+          "Site BOQ & Job Estimation",
+          "Contractor & Workshop Tracking",
+          "Material & Milestone Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 40,
+      "sales": 102
+    },
+    "tags": [
+      "construction",
+      "construction & field",
+      "painting",
+      "contractor",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-080-construction-company-website",
+    "slug": "kiaan-080-construction-company-website",
+    "name": "Construction Company Website",
+    "category": "Construction & Field",
+    "categoryId": "construction",
+    "shortDesc": "Enterprise-ready Construction Company Website with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Construction Company Website is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Construction & Field teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Construction & Field seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-080.svg",
+    "coverImage": "/posters/demo-080.svg",
+    "demoUrl": "https://construction-landingpage.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/construction-company-website",
+    "screenshots": [
+      {
+        "url": "/posters/demo-080.svg",
+        "caption": "Construction Company Website — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://construction-landingpage.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Construction Company Website."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Construction & Field Core",
+        "icon": "Layers",
+        "items": [
+          "Site BOQ & Job Estimation",
+          "Contractor & Workshop Tracking",
+          "Material & Milestone Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 17,
+      "sales": 115
+    },
+    "tags": [
+      "construction",
+      "construction & field",
+      "construction",
+      "company",
+      "website"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-081-construction-build-project-management-software",
+    "slug": "kiaan-081-construction-build-project-management-software",
+    "name": "Construction Build & Project Management Software",
+    "category": "Construction & Field",
+    "categoryId": "construction",
+    "shortDesc": "Enterprise-ready Construction Build & Project Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Construction Build & Project Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Construction & Field teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Construction & Field seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-081.svg",
+    "coverImage": "/posters/demo-081.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/constructionbuild",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/construction-build-project-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-081.svg",
+        "caption": "Construction Build & Project Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/constructionbuild",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Construction Build & Project Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Construction & Field Core",
+        "icon": "Layers",
+        "items": [
+          "Site BOQ & Job Estimation",
+          "Contractor & Workshop Tracking",
+          "Material & Milestone Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 22,
+      "sales": 128
+    },
+    "tags": [
+      "construction",
+      "construction & field",
+      "construction",
+      "build",
+      "project",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-082-interior-design-studio-management-software",
+    "slug": "kiaan-082-interior-design-studio-management-software",
+    "name": "Interior Design & Studio Management Software",
+    "category": "Construction & Field",
+    "categoryId": "construction",
+    "shortDesc": "Enterprise-ready Interior Design & Studio Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Interior Design & Studio Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Construction & Field teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Construction & Field seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-082.svg",
+    "coverImage": "/posters/demo-082.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/elorainteriors",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/interior-design-studio-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-082.svg",
+        "caption": "Interior Design & Studio Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/elorainteriors",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Interior Design & Studio Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Construction & Field Core",
+        "icon": "Layers",
+        "items": [
+          "Site BOQ & Job Estimation",
+          "Contractor & Workshop Tracking",
+          "Material & Milestone Billing"
+        ]
+      }
+    ],
+    "features": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Site BOQ & Job Estimation",
+      "Contractor & Workshop Tracking",
+      "Material & Milestone Billing",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 27,
+      "sales": 141
+    },
+    "tags": [
+      "construction",
+      "construction & field",
+      "interior",
+      "design",
+      "studio",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-083-boat-jet-ski-rental-booking-software",
+    "slug": "kiaan-083-boat-jet-ski-rental-booking-software",
+    "name": "Boat & Jet Ski Rental Booking Software",
+    "category": "Events & Entertainment",
+    "categoryId": "events",
+    "shortDesc": "Enterprise-ready Boat & Jet Ski Rental Booking Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Boat & Jet Ski Rental Booking Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Events & Entertainment teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Events & Entertainment seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-083.svg",
+    "coverImage": "/posters/demo-083.svg",
+    "demoUrl": "http://boat-jet-booking.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/boat-jet-ski-rental-booking-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-083.svg",
+        "caption": "Boat & Jet Ski Rental Booking Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://boat-jet-booking.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Boat & Jet Ski Rental Booking Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Events & Entertainment Core",
+        "icon": "Layers",
+        "items": [
+          "Online Slot & Ticket Booking",
+          "Package & Itinerary Builder",
+          "Vendor & Guest Check-In"
+        ]
+      }
+    ],
+    "features": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 32,
+      "sales": 154
+    },
+    "tags": [
+      "events",
+      "events & entertainment",
+      "boat",
+      "jet",
+      "ski",
+      "rental"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-084-event-management-software",
+    "slug": "kiaan-084-event-management-software",
+    "name": "Event Management Software",
+    "category": "Events & Entertainment",
+    "categoryId": "events",
+    "shortDesc": "Enterprise-ready Event Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Event Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Events & Entertainment teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Events & Entertainment seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-084.svg",
+    "coverImage": "/posters/demo-084.svg",
+    "demoUrl": "https://event-management.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/event-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-084.svg",
+        "caption": "Event Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://event-management.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Event Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Events & Entertainment Core",
+        "icon": "Layers",
+        "items": [
+          "Online Slot & Ticket Booking",
+          "Package & Itinerary Builder",
+          "Vendor & Guest Check-In"
+        ]
+      }
+    ],
+    "features": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 37,
+      "sales": 167
+    },
+    "tags": [
+      "events",
+      "events & entertainment",
+      "event",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-085-carnival-management-software",
+    "slug": "kiaan-085-carnival-management-software",
+    "name": "Carnival Management Software",
+    "category": "Events & Entertainment",
+    "categoryId": "events",
+    "shortDesc": "Enterprise-ready Carnival Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Carnival Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Events & Entertainment teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Events & Entertainment seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-085.svg",
+    "coverImage": "/posters/demo-085.svg",
+    "demoUrl": "https://carnival-management.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/carnival-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-085.svg",
+        "caption": "Carnival Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://carnival-management.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Carnival Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Events & Entertainment Core",
+        "icon": "Layers",
+        "items": [
+          "Online Slot & Ticket Booking",
+          "Package & Itinerary Builder",
+          "Vendor & Guest Check-In"
+        ]
+      }
+    ],
+    "features": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 14,
+      "sales": 180
+    },
+    "tags": [
+      "events",
+      "events & entertainment",
+      "carnival",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-086-wedding-photography-website",
+    "slug": "kiaan-086-wedding-photography-website",
+    "name": "Wedding Photography Website",
+    "category": "Events & Entertainment",
+    "categoryId": "events",
+    "shortDesc": "Enterprise-ready Wedding Photography Website with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Wedding Photography Website is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Events & Entertainment teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Events & Entertainment seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-086.svg",
+    "coverImage": "/posters/demo-086.svg",
+    "demoUrl": "http://wedding-photography-website.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/wedding-photography-website",
+    "screenshots": [
+      {
+        "url": "/posters/demo-086.svg",
+        "caption": "Wedding Photography Website — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://wedding-photography-website.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Wedding Photography Website."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Events & Entertainment Core",
+        "icon": "Layers",
+        "items": [
+          "Online Slot & Ticket Booking",
+          "Package & Itinerary Builder",
+          "Vendor & Guest Check-In"
+        ]
+      }
+    ],
+    "features": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 19,
+      "sales": 193
+    },
+    "tags": [
+      "events",
+      "events & entertainment",
+      "wedding",
+      "photography",
+      "website"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-087-travel-agency-management-software",
+    "slug": "kiaan-087-travel-agency-management-software",
+    "name": "Travel Agency Management Software",
+    "category": "Events & Entertainment",
+    "categoryId": "events",
+    "shortDesc": "Enterprise-ready Travel Agency Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Travel Agency Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Events & Entertainment teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Events & Entertainment seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-087.svg",
+    "coverImage": "/posters/demo-087.svg",
+    "demoUrl": "https://travel.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/travel-agency-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-087.svg",
+        "caption": "Travel Agency Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://travel.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Travel Agency Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Events & Entertainment Core",
+        "icon": "Layers",
+        "items": [
+          "Online Slot & Ticket Booking",
+          "Package & Itinerary Builder",
+          "Vendor & Guest Check-In"
+        ]
+      }
+    ],
+    "features": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 24,
+      "sales": 206
+    },
+    "tags": [
+      "events",
+      "events & entertainment",
+      "travel",
+      "agency",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-088-club-event-management-software",
+    "slug": "kiaan-088-club-event-management-software",
+    "name": "Club & Event Management Software",
+    "category": "Events & Entertainment",
+    "categoryId": "events",
+    "shortDesc": "Enterprise-ready Club & Event Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Club & Event Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Events & Entertainment teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Events & Entertainment seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-088.svg",
+    "coverImage": "/posters/demo-088.svg",
+    "demoUrl": "https://event-club-management.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/club-event-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-088.svg",
+        "caption": "Club & Event Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://event-club-management.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Club & Event Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Events & Entertainment Core",
+        "icon": "Layers",
+        "items": [
+          "Online Slot & Ticket Booking",
+          "Package & Itinerary Builder",
+          "Vendor & Guest Check-In"
+        ]
+      }
+    ],
+    "features": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 29,
+      "sales": 79
+    },
+    "tags": [
+      "events",
+      "events & entertainment",
+      "club",
+      "event",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-089-umrah-hajj-travel-management-software",
+    "slug": "kiaan-089-umrah-hajj-travel-management-software",
+    "name": "Umrah & Hajj Travel Management Software",
+    "category": "Events & Entertainment",
+    "categoryId": "events",
+    "shortDesc": "Enterprise-ready Umrah & Hajj Travel Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Umrah & Hajj Travel Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Events & Entertainment teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Events & Entertainment seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-089.svg",
+    "coverImage": "/posters/demo-089.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/umrahtravel",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/umrah-hajj-travel-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-089.svg",
+        "caption": "Umrah & Hajj Travel Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/umrahtravel",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Umrah & Hajj Travel Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Events & Entertainment Core",
+        "icon": "Layers",
+        "items": [
+          "Online Slot & Ticket Booking",
+          "Package & Itinerary Builder",
+          "Vendor & Guest Check-In"
+        ]
+      }
+    ],
+    "features": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Online Slot & Ticket Booking",
+      "Package & Itinerary Builder",
+      "Vendor & Guest Check-In",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 34,
+      "sales": 92
+    },
+    "tags": [
+      "events",
+      "events & entertainment",
+      "umrah",
+      "hajj",
+      "travel",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-090-sports-turf-management-software",
+    "slug": "kiaan-090-sports-turf-management-software",
+    "name": "Sports Turf Management Software",
+    "category": "Sports & Fitness",
+    "categoryId": "fitness",
+    "shortDesc": "Enterprise-ready Sports Turf Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Sports Turf Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Sports & Fitness teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Sports & Fitness seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-090.svg",
+    "coverImage": "/posters/demo-090.svg",
+    "demoUrl": "http://turf-new.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/sports-turf-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-090.svg",
+        "caption": "Sports Turf Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://turf-new.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Sports Turf Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Sports & Fitness Core",
+        "icon": "Layers",
+        "items": [
+          "Member Check-In & Plans",
+          "Trainer & Turf Scheduling",
+          "Renewals & POS Checkout"
+        ]
+      }
+    ],
+    "features": [
+      "Member Check-In & Plans",
+      "Trainer & Turf Scheduling",
+      "Renewals & POS Checkout",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Member Check-In & Plans",
+      "Trainer & Turf Scheduling",
+      "Renewals & POS Checkout",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 39,
+      "sales": 105
+    },
+    "tags": [
+      "fitness",
+      "sports & fitness",
+      "sports",
+      "turf",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-091-gym-management-software",
+    "slug": "kiaan-091-gym-management-software",
+    "name": "Gym Management Software",
+    "category": "Sports & Fitness",
+    "categoryId": "fitness",
+    "shortDesc": "Enterprise-ready Gym Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Gym Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Sports & Fitness teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Sports & Fitness seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-091.svg",
+    "coverImage": "/posters/demo-091.svg",
+    "demoUrl": "http://gym.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/gym-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-091.svg",
+        "caption": "Gym Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://gym.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Gym Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Sports & Fitness Core",
+        "icon": "Layers",
+        "items": [
+          "Member Check-In & Plans",
+          "Trainer & Turf Scheduling",
+          "Renewals & POS Checkout"
+        ]
+      }
+    ],
+    "features": [
+      "Member Check-In & Plans",
+      "Trainer & Turf Scheduling",
+      "Renewals & POS Checkout",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Member Check-In & Plans",
+      "Trainer & Turf Scheduling",
+      "Renewals & POS Checkout",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 16,
+      "sales": 118
+    },
+    "tags": [
+      "fitness",
+      "sports & fitness",
+      "gym",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-092-gym-fitness-club-management-software",
+    "slug": "kiaan-092-gym-fitness-club-management-software",
+    "name": "Gym & Fitness Club Management Software",
+    "category": "Sports & Fitness",
+    "categoryId": "fitness",
+    "shortDesc": "Enterprise-ready Gym & Fitness Club Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Gym & Fitness Club Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Sports & Fitness teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Sports & Fitness seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-092.svg",
+    "coverImage": "/posters/demo-092.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/gym",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/gym-fitness-club-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-092.svg",
+        "caption": "Gym & Fitness Club Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/gym",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Gym & Fitness Club Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Sports & Fitness Core",
+        "icon": "Layers",
+        "items": [
+          "Member Check-In & Plans",
+          "Trainer & Turf Scheduling",
+          "Renewals & POS Checkout"
+        ]
+      }
+    ],
+    "features": [
+      "Member Check-In & Plans",
+      "Trainer & Turf Scheduling",
+      "Renewals & POS Checkout",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Member Check-In & Plans",
+      "Trainer & Turf Scheduling",
+      "Renewals & POS Checkout",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 21,
+      "sales": 131
+    },
+    "tags": [
+      "fitness",
+      "sports & fitness",
+      "gym",
+      "fitness",
+      "club",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-093-fashion-clothing-e-commerce-software",
+    "slug": "kiaan-093-fashion-clothing-e-commerce-software",
+    "name": "Fashion & Clothing E-Commerce Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready Fashion & Clothing E-Commerce Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Fashion & Clothing E-Commerce Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-093.svg",
+    "coverImage": "/posters/demo-093.svg",
+    "demoUrl": "https://clothing-e-commerce.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/fashion-clothing-e-commerce-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-093.svg",
+        "caption": "Fashion & Clothing E-Commerce Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://clothing-e-commerce.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Fashion & Clothing E-Commerce Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 26,
+      "sales": 144
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "fashion",
+      "clothing",
+      "e-commerce",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-094-salon-management-software",
+    "slug": "kiaan-094-salon-management-software",
+    "name": "Salon Management Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready Salon Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Salon Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-094.svg",
+    "coverImage": "/posters/demo-094.svg",
+    "demoUrl": "https://salon.softwaredemolive.live/",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/salon-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-094.svg",
+        "caption": "Salon Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://salon.softwaredemolive.live/",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Salon Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 31,
+      "sales": 157
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "salon",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-095-contractor-project-management-software",
+    "slug": "kiaan-095-contractor-project-management-software",
+    "name": "Contractor Project Management Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready Contractor Project Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Contractor Project Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-095.svg",
+    "coverImage": "/posters/demo-095.svg",
+    "demoUrl": "https://outdoor-kitchen.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/contractor-project-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-095.svg",
+        "caption": "Contractor Project Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://outdoor-kitchen.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Contractor Project Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 36,
+      "sales": 170
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "contractor",
+      "project",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-096-toy-store-inventory-management-software",
+    "slug": "kiaan-096-toy-store-inventory-management-software",
+    "name": "Toy Store Inventory Management Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready Toy Store Inventory Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Toy Store Inventory Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-096.svg",
+    "coverImage": "/posters/demo-096.svg",
+    "demoUrl": "https://toy-ui.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/toy-store-inventory-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-096.svg",
+        "caption": "Toy Store Inventory Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://toy-ui.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Toy Store Inventory Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 41,
+      "sales": 183
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "toy",
+      "store",
+      "inventory",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-097-pet-products-e-commerce-software",
+    "slug": "kiaan-097-pet-products-e-commerce-software",
+    "name": "Pet Products E-Commerce Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready Pet Products E-Commerce Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Pet Products E-Commerce Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-097.svg",
+    "coverImage": "/posters/demo-097.svg",
+    "demoUrl": "https://e-commerce-dog-bucket.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/pet-products-e-commerce-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-097.svg",
+        "caption": "Pet Products E-Commerce Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://e-commerce-dog-bucket.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Pet Products E-Commerce Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 18,
+      "sales": 196
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "pet",
+      "products",
+      "e-commerce",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-098-e-commerce-management-software",
+    "slug": "kiaan-098-e-commerce-management-software",
+    "name": "E-Commerce Management Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready E-Commerce Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "E-Commerce Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-098.svg",
+    "coverImage": "/posters/demo-098.svg",
+    "demoUrl": "https://all-ecommerce-services.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/e-commerce-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-098.svg",
+        "caption": "E-Commerce Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://all-ecommerce-services.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in E-Commerce Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 23,
+      "sales": 69
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "e-commerce",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-099-wellness-spa-management-software",
+    "slug": "kiaan-099-wellness-spa-management-software",
+    "name": "Wellness & Spa Management Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready Wellness & Spa Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Wellness & Spa Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-099.svg",
+    "coverImage": "/posters/demo-099.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/wellnessspa",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/wellness-spa-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-099.svg",
+        "caption": "Wellness & Spa Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/wellnessspa",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Wellness & Spa Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 28,
+      "sales": 82
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "wellness",
+      "spa",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-100-kids-world-e-commerce-store-software",
+    "slug": "kiaan-100-kids-world-e-commerce-store-software",
+    "name": "Kids World E-Commerce & Store Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready Kids World E-Commerce & Store Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Kids World E-Commerce & Store Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-100.svg",
+    "coverImage": "/posters/demo-100.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/kidworld",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/kids-world-e-commerce-store-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-100.svg",
+        "caption": "Kids World E-Commerce & Store Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/kidworld",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Kids World E-Commerce & Store Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 33,
+      "sales": 95
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "kids",
+      "world",
+      "e-commerce",
+      "store"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-101-woodcraft-custom-furniture-portal-software",
+    "slug": "kiaan-101-woodcraft-custom-furniture-portal-software",
+    "name": "Woodcraft & Custom Furniture Portal Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready Woodcraft & Custom Furniture Portal Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Woodcraft & Custom Furniture Portal Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-101.svg",
+    "coverImage": "/posters/demo-101.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/woodcraftportal",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/woodcraft-custom-furniture-portal-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-101.svg",
+        "caption": "Woodcraft & Custom Furniture Portal Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/woodcraftportal",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Woodcraft & Custom Furniture Portal Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 38,
+      "sales": 108
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "woodcraft",
+      "custom",
+      "furniture",
+      "portal"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-102-clothing-apparel-rental-management-software",
+    "slug": "kiaan-102-clothing-apparel-rental-management-software",
+    "name": "Clothing & Apparel Rental Management Software",
+    "category": "Retail & Specialized",
+    "categoryId": "retail",
+    "shortDesc": "Enterprise-ready Clothing & Apparel Rental Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Clothing & Apparel Rental Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Retail & Specialized teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Retail & Specialized seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-102.svg",
+    "coverImage": "/posters/demo-102.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/clothrental",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/clothing-apparel-rental-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-102.svg",
+        "caption": "Clothing & Apparel Rental Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/clothrental",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Clothing & Apparel Rental Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Retail & Specialized Core",
+        "icon": "Layers",
+        "items": [
+          "Catalog & Variant Inventory",
+          "Online Orders & Booking POS",
+          "Customer Loyalty & Invoices"
+        ]
+      }
+    ],
+    "features": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Catalog & Variant Inventory",
+      "Online Orders & Booking POS",
+      "Customer Loyalty & Invoices",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 15,
+      "sales": 121
+    },
+    "tags": [
+      "retail",
+      "retail & specialized",
+      "clothing",
+      "apparel",
+      "rental",
+      "management"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-103-export-management-software",
+    "slug": "kiaan-103-export-management-software",
+    "name": "Export Management Software",
+    "category": "Business Services",
+    "categoryId": "services",
+    "shortDesc": "Enterprise-ready Export Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Export Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Business Services teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Business Services seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-103.svg",
+    "coverImage": "/posters/demo-103.svg",
+    "demoUrl": "https://workana-export.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/export-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-103.svg",
+        "caption": "Export Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://workana-export.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Export Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Business Services Core",
+        "icon": "Layers",
+        "items": [
+          "Service Ticket & Queue Flow",
+          "Automated Client Notifications",
+          "POS Billing & Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 20,
+      "sales": 134
+    },
+    "tags": [
+      "services",
+      "business services",
+      "export",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-104-online-survey-management-software",
+    "slug": "kiaan-104-online-survey-management-software",
+    "name": "Online Survey Management Software",
+    "category": "Business Services",
+    "categoryId": "services",
+    "shortDesc": "Enterprise-ready Online Survey Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Online Survey Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Business Services teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Business Services seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-104.svg",
+    "coverImage": "/posters/demo-104.svg",
+    "demoUrl": "http://surveymate.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/online-survey-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-104.svg",
+        "caption": "Online Survey Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://surveymate.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Online Survey Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Business Services Core",
+        "icon": "Layers",
+        "items": [
+          "Service Ticket & Queue Flow",
+          "Automated Client Notifications",
+          "POS Billing & Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 25,
+      "sales": 147
+    },
+    "tags": [
+      "services",
+      "business services",
+      "online",
+      "survey",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-105-queue-management-software",
+    "slug": "kiaan-105-queue-management-software",
+    "name": "Queue Management Software",
+    "category": "Business Services",
+    "categoryId": "services",
+    "shortDesc": "Enterprise-ready Queue Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Queue Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Business Services teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Business Services seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-105.svg",
+    "coverImage": "/posters/demo-105.svg",
+    "demoUrl": "https://queue-managment.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/queue-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-105.svg",
+        "caption": "Queue Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://queue-managment.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Queue Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Business Services Core",
+        "icon": "Layers",
+        "items": [
+          "Service Ticket & Queue Flow",
+          "Automated Client Notifications",
+          "POS Billing & Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 30,
+      "sales": 160
+    },
+    "tags": [
+      "services",
+      "business services",
+      "queue",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-106-recruitment-placement-management-software",
+    "slug": "kiaan-106-recruitment-placement-management-software",
+    "name": "Recruitment & Placement Management Software",
+    "category": "Business Services",
+    "categoryId": "services",
+    "shortDesc": "Enterprise-ready Recruitment & Placement Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Recruitment & Placement Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Business Services teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Business Services seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-106.svg",
+    "coverImage": "/posters/demo-106.svg",
+    "demoUrl": "http://placementservice.softwaredemolive.live",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/recruitment-placement-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-106.svg",
+        "caption": "Recruitment & Placement Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://placementservice.softwaredemolive.live",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Recruitment & Placement Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Business Services Core",
+        "icon": "Layers",
+        "items": [
+          "Service Ticket & Queue Flow",
+          "Automated Client Notifications",
+          "POS Billing & Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 35,
+      "sales": 173
+    },
+    "tags": [
+      "services",
+      "business services",
+      "recruitment",
+      "placement",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-107-laundry-management-software",
+    "slug": "kiaan-107-laundry-management-software",
+    "name": "Laundry Management Software",
+    "category": "Business Services",
+    "categoryId": "services",
+    "shortDesc": "Enterprise-ready Laundry Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Laundry Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Business Services teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Business Services seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-107.svg",
+    "coverImage": "/posters/demo-107.svg",
+    "demoUrl": "https://laundry-management-system.kiaansoftwaredemo.shop",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/laundry-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-107.svg",
+        "caption": "Laundry Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://laundry-management-system.kiaansoftwaredemo.shop",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Laundry Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Business Services Core",
+        "icon": "Layers",
+        "items": [
+          "Service Ticket & Queue Flow",
+          "Automated Client Notifications",
+          "POS Billing & Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 40,
+      "sales": 186
+    },
+    "tags": [
+      "services",
+      "business services",
+      "laundry",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-108-laundry-hub-dry-cleaning-saas-software",
+    "slug": "kiaan-108-laundry-hub-dry-cleaning-saas-software",
+    "name": "Laundry Hub & Dry Cleaning SaaS Software",
+    "category": "Business Services",
+    "categoryId": "services",
+    "shortDesc": "Enterprise-ready Laundry Hub & Dry Cleaning SaaS Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Laundry Hub & Dry Cleaning SaaS Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Business Services teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Business Services seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-108.svg",
+    "coverImage": "/posters/demo-108.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/laundryhub/",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/laundry-hub-dry-cleaning-saas-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-108.svg",
+        "caption": "Laundry Hub & Dry Cleaning SaaS Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/laundryhub/",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Laundry Hub & Dry Cleaning SaaS Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Business Services Core",
+        "icon": "Layers",
+        "items": [
+          "Service Ticket & Queue Flow",
+          "Automated Client Notifications",
+          "POS Billing & Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,599",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,599",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 17,
+      "sales": 199
+    },
+    "tags": [
+      "services",
+      "business services",
+      "laundry",
+      "hub",
+      "dry",
+      "cleaning"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-109-electronics-repair-service-center-software",
+    "slug": "kiaan-109-electronics-repair-service-center-software",
+    "name": "Electronics Repair & Service Center Software",
+    "category": "Business Services",
+    "categoryId": "services",
+    "shortDesc": "Enterprise-ready Electronics Repair & Service Center Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Electronics Repair & Service Center Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Business Services teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Business Services seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-109.svg",
+    "coverImage": "/posters/demo-109.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/electronicsrepairs",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/electronics-repair-service-center-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-109.svg",
+        "caption": "Electronics Repair & Service Center Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/electronicsrepairs",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Electronics Repair & Service Center Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Business Services Core",
+        "icon": "Layers",
+        "items": [
+          "Service Ticket & Queue Flow",
+          "Automated Client Notifications",
+          "POS Billing & Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,699",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,699",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 22,
+      "sales": 72
+    },
+    "tags": [
+      "services",
+      "business services",
+      "electronics",
+      "repair",
+      "service",
+      "center"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-110-ai-image-video-generator-software",
+    "slug": "kiaan-110-ai-image-video-generator-software",
+    "name": "AI Image & Video Generator Software",
+    "category": "Business Services",
+    "categoryId": "services",
+    "shortDesc": "Enterprise-ready AI Image & Video Generator Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "AI Image & Video Generator Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Business Services teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Business Services seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-110.svg",
+    "coverImage": "/posters/demo-110.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/imagevideogenerator",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/ai-image-video-generator-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-110.svg",
+        "caption": "AI Image & Video Generator Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/imagevideogenerator",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in AI Image & Video Generator Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Business Services Core",
+        "icon": "Layers",
+        "items": [
+          "Service Ticket & Queue Flow",
+          "Automated Client Notifications",
+          "POS Billing & Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,799",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,799",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 27,
+      "sales": 85
+    },
+    "tags": [
+      "services",
+      "business services",
+      "image",
+      "video",
+      "generator",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-111-qr-code-generator-analytics-software",
+    "slug": "kiaan-111-qr-code-generator-analytics-software",
+    "name": "QR Code Generator & Analytics Software",
+    "category": "Business Services",
+    "categoryId": "services",
+    "shortDesc": "Enterprise-ready QR Code Generator & Analytics Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "QR Code Generator & Analytics Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Business Services teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Business Services seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-111.svg",
+    "coverImage": "/posters/demo-111.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/qrcodegenerator",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/qr-code-generator-analytics-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-111.svg",
+        "caption": "QR Code Generator & Analytics Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/qrcodegenerator",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in QR Code Generator & Analytics Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Business Services Core",
+        "icon": "Layers",
+        "items": [
+          "Service Ticket & Queue Flow",
+          "Automated Client Notifications",
+          "POS Billing & Analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Service Ticket & Queue Flow",
+      "Automated Client Notifications",
+      "POS Billing & Analytics",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,899",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,899",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Featured",
+      "variant": "featured"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 32,
+      "sales": 98
+    },
+    "tags": [
+      "services",
+      "business services",
+      "code",
+      "generator",
+      "analytics",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-112-farm-management-software",
+    "slug": "kiaan-112-farm-management-software",
+    "name": "Farm Management Software",
+    "category": "Agriculture & Farming",
+    "categoryId": "agriculture",
+    "shortDesc": "Enterprise-ready Farm Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Farm Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Agriculture & Farming teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Agriculture & Farming seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-112.svg",
+    "coverImage": "/posters/demo-112.svg",
+    "demoUrl": "http://freewayagro.kiaansoftware.com",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/farm-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-112.svg",
+        "caption": "Farm Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "http://freewayagro.kiaansoftware.com",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Farm Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Agriculture & Farming Core",
+        "icon": "Layers",
+        "items": [
+          "Farm Plot & Crop Registry",
+          "Equipment & Fleet Scheduling",
+          "Harvest Yield & Direct Sales"
+        ]
+      }
+    ],
+    "features": [
+      "Farm Plot & Crop Registry",
+      "Equipment & Fleet Scheduling",
+      "Harvest Yield & Direct Sales",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Farm Plot & Crop Registry",
+      "Equipment & Fleet Scheduling",
+      "Harvest Yield & Direct Sales",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,999",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,999",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "New Arrival",
+      "variant": "new"
+    },
+    "previewMetrics": {
+      "rating": 4.7,
+      "reviewsCount": 37,
+      "sales": 111
+    },
+    "tags": [
+      "agriculture",
+      "agriculture & farming",
+      "farm",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-113-tractor-rental-management-software",
+    "slug": "kiaan-113-tractor-rental-management-software",
+    "name": "Tractor Rental Management Software",
+    "category": "Agriculture & Farming",
+    "categoryId": "agriculture",
+    "shortDesc": "Enterprise-ready Tractor Rental Management Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Tractor Rental Management Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Agriculture & Farming teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Agriculture & Farming seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-113.svg",
+    "coverImage": "/posters/demo-113.svg",
+    "demoUrl": "https://tractorlink.netlify.app/farmer",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/tractor-rental-management-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-113.svg",
+        "caption": "Tractor Rental Management Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://tractorlink.netlify.app/farmer",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Tractor Rental Management Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "Laravel 11 / React",
+      "language": "PHP 8.2+ / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Agriculture & Farming Core",
+        "icon": "Layers",
+        "items": [
+          "Farm Plot & Crop Registry",
+          "Equipment & Fleet Scheduling",
+          "Harvest Yield & Direct Sales"
+        ]
+      }
+    ],
+    "features": [
+      "Farm Plot & Crop Registry",
+      "Equipment & Fleet Scheduling",
+      "Harvest Yield & Direct Sales",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Farm Plot & Crop Registry",
+      "Equipment & Fleet Scheduling",
+      "Harvest Yield & Direct Sales",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,399",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,399",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Flagship",
+      "variant": "flagship"
+    },
+    "previewMetrics": {
+      "rating": 4.8,
+      "reviewsCount": 14,
+      "sales": 124
+    },
+    "tags": [
+      "agriculture",
+      "agriculture & farming",
+      "tractor",
+      "rental",
+      "management",
+      "software"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": true,
+    "isFeatured": true
+  },
+  {
+    "id": "kiaan-114-village-farm-organic-produce-software",
+    "slug": "kiaan-114-village-farm-organic-produce-software",
+    "name": "Village Farm & Organic Produce Software",
+    "category": "Agriculture & Farming",
+    "categoryId": "agriculture",
+    "shortDesc": "Enterprise-ready Village Farm & Organic Produce Software with full source code, self-hosted deployment, and multi-role access control.",
+    "fullDesc": "Village Farm & Organic Produce Software is a complete, production-ready self-hosted platform engineered by Kiaan Technology for Agriculture & Farming teams. Includes full source code, modular architecture, role-based dashboards, and zero recurring royalties.",
+    "whoShouldUse": "Organizations, agencies, and businesses in Agriculture & Farming seeking a customizable, self-hosted software suite.",
+    "thumbnail": "/posters/demo-114.svg",
+    "coverImage": "/posters/demo-114.svg",
+    "demoUrl": "https://kiaansoftwaredemo.shop/villagefarm",
+    "demoVideoUrl": "",
+    "docUrl": "https://docs.kiaantechnology.com/village-farm-organic-produce-software",
+    "screenshots": [
+      {
+        "url": "/posters/demo-114.svg",
+        "caption": "Village Farm & Organic Produce Software — Live Command Console"
+      }
+    ],
+    "demoAccounts": [
+      {
+        "role": "Admin Console",
+        "url": "https://kiaansoftwaredemo.shop/villagefarm",
+        "email": "admin@demo.com",
+        "password": "password",
+        "note": "Explore all modules and workflows in Village Farm & Organic Produce Software."
+      }
+    ],
+    "techSpecs": {
+      "framework": "React + Node.js",
+      "language": "TypeScript / JavaScript",
+      "database": "MySQL 8.0+ / MariaDB",
+      "frontend": "Responsive SaaS UI (Tailwind CSS)",
+      "architecture": "Modular MVC & REST API",
+      "filesIncluded": "Full Source Code, SQL Schema, Deployment Docs",
+      "softwareVersion": "v2.4.0",
+      "firstRelease": "May 2026",
+      "lastUpdate": "October 2026"
+    },
+    "requirements": [
+      "PHP 8.2+ or Node.js 20+",
+      "MySQL 8.0+ / MariaDB",
+      "Apache / Nginx with SSL"
+    ],
+    "installInstructions": [
+      "Upload source code bundle to your server and configure .env.",
+      "Run database migrations and seed initial configuration.",
+      "Point web root and launch the application."
+    ],
+    "featureGroups": [
+      {
+        "title": "Agriculture & Farming Core",
+        "icon": "Layers",
+        "items": [
+          "Farm Plot & Crop Registry",
+          "Equipment & Fleet Scheduling",
+          "Harvest Yield & Direct Sales"
+        ]
+      }
+    ],
+    "features": [
+      "Farm Plot & Crop Registry",
+      "Equipment & Fleet Scheduling",
+      "Harvest Yield & Direct Sales",
+      "100% source code ownership with zero recurring royalties",
+      "Role-based access control and audit logs"
+    ],
+    "modules": [
+      "Farm Plot & Crop Registry",
+      "Equipment & Fleet Scheduling",
+      "Harvest Yield & Direct Sales",
+      "Role-Based Access Control",
+      "Automated Reports & Exports"
+    ],
+    "techStack": "React, Node.js / Laravel, MySQL, Tailwind CSS.",
+    "pricing": {
+      "isApproved": true,
+      "priceDisplay": "₹1,499",
+      "pricingNote": "One-time commercial license with full source code."
+    },
+    "pricingTiers": {
+      "regular": "₹1,499",
+      "extended": "₹4,999",
+      "installationService": "₹1,499"
+    },
+    "editorialBadge": {
+      "label": "Popular",
+      "variant": "popular"
+    },
+    "previewMetrics": {
+      "rating": 4.9,
+      "reviewsCount": 19,
+      "sales": 137
+    },
+    "tags": [
+      "agriculture",
+      "agriculture & farming",
+      "village",
+      "farm",
+      "organic",
+      "produce"
+    ],
+    "customizationAvailable": true,
+    "status": "published",
+    "isFlagship": false,
+    "isFeatured": true
   }
 ];
 
 export const CATEGORIES = [
-  { id: 'erp', name: 'ERP Systems', shortName: 'ERP', icon: 'Layers', fullName: 'Enterprise Resource Planning', shortDesc: 'Complete business management for finance, operations, and purchasing.' },
-  { id: 'crm', name: 'CRM Systems', shortName: 'CRM', icon: 'Users', fullName: 'Customer Relationship Management', shortDesc: 'Track leads, organize customer deals, and automate sales reminders.' },
-  { id: 'hrms', name: 'HRMS & Payroll', shortName: 'HRMS', icon: 'Briefcase', fullName: 'Human Resource Management', shortDesc: 'Employee attendance, leave records, and automated statutory payroll.' },
-  { id: 'inventory', name: 'Inventory & WMS', shortName: 'Inventory', icon: 'Package', fullName: 'Supply Chain & Inventory', shortDesc: 'Multi-warehouse stock balancing, barcode dispatch, and expiry alerts.' },
-  { id: 'pos', name: 'Billing & POS', shortName: 'POS & Billing', icon: 'CreditCard', fullName: 'Billing, POS & Invoicing', shortDesc: 'Fast counter billing with offline resilience and thermal receipt printing.' },
-  { id: 'industry', name: 'Industry Solutions', shortName: 'Industry', icon: 'Building2', fullName: 'Specialized Industry Solutions', shortDesc: 'Tailored software for manufacturing, retail, logistics, healthcare, and services.' },
-  { id: 'automation', name: 'AI & Automation', shortName: 'AI & Automate', icon: 'Cpu', fullName: 'AI & Business Automation', shortDesc: 'Automated invoice data extraction and cross-system workflow triggers.' }
+  {
+    "id": "property",
+    "name": "Property & Real Estate",
+    "shortName": "Property",
+    "icon": "Building2",
+    "fullName": "Property & Real Estate Management",
+    "shortDesc": "Society maintenance, rental portfolios, tenant portals, and real estate CRMs."
+  },
+  {
+    "id": "hrms",
+    "name": "HR & Employee",
+    "shortName": "HR & Payroll",
+    "icon": "Briefcase",
+    "fullName": "HR, Payroll & Workforce Management",
+    "shortDesc": "Attendance tracking, statutory payroll, employee monitoring, and HR portals."
+  },
+  {
+    "id": "healthcare",
+    "name": "Healthcare & Medical",
+    "shortName": "Healthcare",
+    "icon": "ShieldCheck",
+    "fullName": "Healthcare, Clinics & Hospital HMS",
+    "shortDesc": "OPD/IPD clinics, dental & physio suites, telehealth, and hospital inventory."
+  },
+  {
+    "id": "crm",
+    "name": "CRM & Sales",
+    "shortName": "CRM & Sales",
+    "icon": "Users",
+    "fullName": "CRM, Leads & Sales Automation",
+    "shortDesc": "WhatsApp CRM, sales pipelines, marketing automation, and travel CRMs."
+  },
+  {
+    "id": "finance",
+    "name": "Finance & Accounting",
+    "shortName": "Finance",
+    "icon": "CreditCard",
+    "fullName": "Finance, Accounting & GST Billing",
+    "shortDesc": "General ledger accounting, loan & credit, AI banking, and GST invoicing."
+  },
+  {
+    "id": "logistics",
+    "name": "Logistics & Fleet",
+    "shortName": "Logistics",
+    "icon": "Package",
+    "fullName": "Logistics, Fleet & Warehouse WMS",
+    "shortDesc": "Cloud WMS, route optimization, fleet dispatch, car rental, and taxi apps."
+  },
+  {
+    "id": "education",
+    "name": "Education & EdTech",
+    "shortName": "EdTech",
+    "icon": "Layers",
+    "fullName": "Education, LMS & Campus Portals",
+    "shortDesc": "School & hostel management, LMS portals, student recruitment, and visa CRM."
+  },
+  {
+    "id": "erp",
+    "name": "ERP & Business Ops",
+    "shortName": "ERP & Ops",
+    "icon": "Layers",
+    "fullName": "ERP & Business Operations",
+    "shortDesc": "Enterprise resource planning, smart manufacturing, vendor portals, and B2B trade."
+  },
+  {
+    "id": "legal",
+    "name": "Legal & Compliance",
+    "shortName": "Legal",
+    "icon": "ShieldCheck",
+    "fullName": "Legal Case & Compliance Management",
+    "shortDesc": "Law firm dockets, court calendars, quality compliance, and immigration cases."
+  },
+  {
+    "id": "construction",
+    "name": "Construction & Field",
+    "shortName": "Construction",
+    "icon": "Building2",
+    "fullName": "Construction, Workshop & Field Service",
+    "shortDesc": "Site BOQ & contractor ERPs, interior studios, garages, and tyre workshops."
+  },
+  {
+    "id": "events",
+    "name": "Events & Entertainment",
+    "shortName": "Events",
+    "icon": "Star",
+    "fullName": "Events, Travel & Entertainment",
+    "shortDesc": "Event & club booking, travel & Umrah agencies, boat rentals, and photography."
+  },
+  {
+    "id": "fitness",
+    "name": "Sports & Fitness",
+    "shortName": "Fitness",
+    "icon": "Users",
+    "fullName": "Sports Turf & Gym Management",
+    "shortDesc": "Gym memberships, trainer scheduling, biometric check-in, and turf booking."
+  },
+  {
+    "id": "retail",
+    "name": "Retail & Specialized",
+    "shortName": "Retail",
+    "icon": "ShoppingCart",
+    "fullName": "Retail, E-Commerce & Specialized",
+    "shortDesc": "Fashion & pet e-commerce, salons, spas, woodcraft portals, and cloth rental."
+  },
+  {
+    "id": "services",
+    "name": "Business Services",
+    "shortName": "Services",
+    "icon": "Cpu",
+    "fullName": "Business Services & AI Tools",
+    "shortDesc": "Laundry SaaS, electronics repair, AI media generator, QR analytics, and queues."
+  },
+  {
+    "id": "agriculture",
+    "name": "Agriculture & Farming",
+    "shortName": "Agriculture",
+    "icon": "Package",
+    "fullName": "Agriculture, Farm & Tractor Tech",
+    "shortDesc": "Farm operations, tractor & equipment rentals, and organic produce marketplaces."
+  }
 ];
 
 export const INDUSTRIES = [

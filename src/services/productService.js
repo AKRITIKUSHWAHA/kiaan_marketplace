@@ -57,8 +57,11 @@ const STORAGE_KEYS = {
   HERO: 'kiaan_marketplace_hero_config',
   CATEGORIES: 'kiaan_marketplace_categories',
   INDUSTRIES: 'kiaan_marketplace_industries',
-  LICENSES: 'kiaan_marketplace_licenses'
+  LICENSES: 'kiaan_marketplace_licenses',
+  CATALOG_VERSION: 'kiaan_marketplace_catalog_version'
 };
+
+const CURRENT_CATALOG_VERSION = 'v114_2026_12_29';
 
 class ProductService {
   constructor() {
@@ -68,7 +71,12 @@ class ProductService {
   initStorage() {
     try {
       if (typeof window !== 'undefined' && window.localStorage) {
-        if (!localStorage.getItem(STORAGE_KEYS.PRODUCTS)) {
+        const currentVer = localStorage.getItem(STORAGE_KEYS.CATALOG_VERSION);
+        if (currentVer !== CURRENT_CATALOG_VERSION) {
+          localStorage.setItem(STORAGE_KEYS.PRODUCTS, JSON.stringify(DEFAULT_PRODUCTS));
+          localStorage.setItem(STORAGE_KEYS.CATEGORIES, JSON.stringify(DEFAULT_CATEGORIES));
+          localStorage.setItem(STORAGE_KEYS.CATALOG_VERSION, CURRENT_CATALOG_VERSION);
+        } else if (!localStorage.getItem(STORAGE_KEYS.PRODUCTS)) {
           localStorage.setItem(STORAGE_KEYS.PRODUCTS, JSON.stringify(DEFAULT_PRODUCTS));
         }
         if (!localStorage.getItem(STORAGE_KEYS.INQUIRIES)) {
