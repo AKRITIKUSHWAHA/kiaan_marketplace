@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { 
   Layers, 
   Users, 
@@ -12,30 +12,32 @@ import {
   Database
 } from 'lucide-react';
 
-export default function ProductScreenshot({ product, className = '', height = 180 }) {
+export default function ProductScreenshot({ product, className = '' }) {
+  const [imgFailed, setImgFailed] = useState(false);
   const cat = product?.categoryId || 'erp';
   const name = product?.name || 'Software Suite';
 
-  // Check if product has a real custom screenshot (not an unsplash generic photo)
-  const isGenericUnsplash = product?.coverImage && product.coverImage.includes('unsplash.com');
-  const hasRealImage = product?.coverImage && !isGenericUnsplash;
+  const imgSrc = product?.thumbnail || product?.coverImage;
+  const isGenericUnsplash = imgSrc && imgSrc.includes('unsplash.com');
+  const hasRealImage = Boolean(imgSrc) && !isGenericUnsplash && !imgFailed;
 
   if (hasRealImage) {
     return (
-      <div className={`product-screenshot-frame ${className}`} style={{ height }}>
+      <div className={`product-screenshot-frame ${className}`}>
         <img 
-          src={product.coverImage} 
+          src={imgSrc} 
           alt={name} 
           className="product-screenshot-img" 
-          loading="lazy" 
+          loading="lazy"
+          onError={() => setImgFailed(true)}
         />
       </div>
     );
   }
 
-  // Authentic Category-Specific Branded Software Interface Placeholder
+  // Authentic Category-Specific Branded Software Interface Fallback
   return (
-    <div className={`product-screenshot-frame category-${cat} ${className}`} style={{ height }}>
+    <div className={`product-screenshot-frame category-${cat} ${className}`}>
       
       {/* Top Browser Bar */}
       <div className="screenshot-topbar">

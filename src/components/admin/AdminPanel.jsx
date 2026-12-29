@@ -38,7 +38,8 @@ import {
   Activity,
   FileCheck,
   Archive,
-  ArchiveRestore
+  ArchiveRestore,
+  LogOut
 } from 'lucide-react';
 import { CATEGORIES as DEFAULT_CATEGORIES, INDUSTRIES as DEFAULT_INDUSTRIES } from '../../data/products';
 import { productService } from '../../services/productService';
@@ -50,7 +51,8 @@ export default function AdminPanel({
   onToggleStatus, 
   onPreviewProduct,
   onBackToMarketplace,
-  onResetDefaults 
+  onResetDefaults,
+  onLogout
 }) {
   // Navigation & Active Module
   // 7 Core Synced Modules: 'overview' | 'catalog' | 'form' | 'categories' | 'industry' | 'homepage' | 'inquiries' | 'licenses'
@@ -573,6 +575,12 @@ export default function AdminPanel({
                 <ExternalLink size={14} />
                 <span>View Public Store</span>
               </button>
+              {onLogout && (
+                <button className="btn btn-secondary btn-sm" onClick={onLogout} title="Sign out of Admin Console">
+                  <LogOut size={14} />
+                  <span>Logout</span>
+                </button>
+              )}
             </div>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { 
   Menu, 
   X, 
@@ -11,8 +12,9 @@ import {
   Package,
   CreditCard,
   Cpu,
-  KeyRound,
-  Building2
+  Building2,
+  LogIn,
+  LogOut
 } from 'lucide-react';
 import { CATEGORIES } from '../data/products';
 import kiaanLogo from '../assets/kiaan-logo.jpg';
@@ -26,11 +28,16 @@ export default function Header({
   onOpenCart,
   onHomeClick,
   onNavigateSection,
-  onOpenPortal,
-  onOpenAdmin
+  onOpenPortal: _onOpenPortal,
+  onOpenAdmin,
+  onOpenLogin,
+  isAuthenticated = false,
+  isCustomerAuthenticated = false,
+  onLogout
 }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -86,9 +93,11 @@ export default function Header({
             href="#" 
             className="brand-anchor"
             onClick={(e) => {
+              e.preventDefault();
               if (onHomeClick) {
-                e.preventDefault();
                 onHomeClick();
+              } else {
+                navigate('/');
               }
             }}
             aria-label="Kiaan Marketplace Homepage"
@@ -164,40 +173,70 @@ export default function Header({
 
           {/* 7-8. Right Action Utilities */}
           <div className="nav-actions">
-            
-            {/* Customer Portal */}
-            <button 
-              type="button" 
-              className="btn-text sign-in-btn"
-              onClick={() => {
-                if (onOpenPortal) {
-                  onOpenPortal();
-                }
-              }}
-              title="Customer License & Account Portal"
-              aria-label="Customer Portal"
-            >
-              <KeyRound size={15} />
-              <span>Customer Portal</span>
-            </button>
 
-            {/* Admin Login */}
-            <button 
-              type="button" 
-              className="btn-text sign-in-btn"
-              onClick={() => {
-                if (onOpenAdmin) {
-                  onOpenAdmin();
-                } else {
-                  window.location.hash = '#admin';
-                }
-              }}
-              title="Admin Console & Management Portal"
-              aria-label="Admin Login"
-            >
-              <User size={15} />
-              <span>Admin Login</span>
-            </button>
+            {/* Login / Workspace / Logout */}
+            {isAuthenticated ? (
+              <>
+                <button 
+                  type="button" 
+                  className="btn-text sign-in-btn"
+                  onClick={() => {
+                    if (onOpenAdmin) {
+                      onOpenAdmin();
+                    } else {
+                      navigate('/admin');
+                    }
+                  }}
+                  title="Open Admin Workspace"
+                  aria-label="Workspace"
+                >
+                  <User size={15} />
+                  <span>Workspace</span>
+                </button>
+                {onLogout && (
+                  <button 
+                    type="button" 
+                    className="btn-text sign-in-btn"
+                    onClick={onLogout}
+                    title="Logout"
+                    aria-label="Logout"
+                  >
+                    <LogOut size={15} />
+                    <span>Logout</span>
+                  </button>
+                )}
+              </>
+            ) : isCustomerAuthenticated ? (
+              onLogout && (
+                <button 
+                  type="button" 
+                  className="btn-text sign-in-btn"
+                  onClick={onLogout}
+                  title="Logout Customer Session"
+                  aria-label="Logout"
+                >
+                  <LogOut size={15} />
+                  <span>Logout</span>
+                </button>
+              )
+            ) : (
+              <button 
+                type="button" 
+                className="btn-text sign-in-btn"
+                onClick={() => {
+                  if (onOpenLogin) {
+                    onOpenLogin();
+                  } else {
+                    navigate('/login');
+                  }
+                }}
+                title="Sign In to Kiaan Technology"
+                aria-label="Login"
+              >
+                <LogIn size={15} />
+                <span>Login</span>
+              </button>
+            )}
 
             {/* 8. Dedicated Cart Action Button (Replaced Explore Catalog) */}
             <button 
@@ -338,17 +377,46 @@ export default function Header({
               </div>
 
               <div className="mobile-drawer-bottom">
-                <button 
-                  type="button" 
-                  className="btn btn-secondary w-full mb-2"
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    if (onOpenPortal) onOpenPortal();
-                  }}
-                >
-                  <User size={15} />
-                  <span>Customer Sign In</span>
-                </button>
+                {isAuthenticated && (
+                  <button 
+                    type="button" 
+                    className="btn btn-secondary w-full mb-2"
+                    onClick={() => {
+                      setMobileMenuOpen(false);
+                      if (onOpenAdmin) onOpenAdmin();
+                      else navigate('/admin');
+                    }}
+                  >
+                    <User size={15} />
+                    <span>Open Workspace</span>
+                  </button>
+                )}
+                {(isAuthenticated || isCustomerAuthenticated) && onLogout ? (
+                  <button 
+                    type="button" 
+                    className="btn btn-secondary w-full mb-2"
+                    onClick={() => {
+                      setMobileMenuOpen(false);
+                      onLogout();
+                    }}
+                  >
+                    <LogOut size={15} />
+                    <span>Logout</span>
+                  </button>
+                ) : (
+                  <button 
+                    type="button" 
+                    className="btn btn-secondary w-full mb-2"
+                    onClick={() => {
+                      setMobileMenuOpen(false);
+                      if (onOpenLogin) onOpenLogin();
+                      else navigate('/login');
+                    }}
+                  >
+                    <LogIn size={15} />
+                    <span>Login</span>
+                  </button>
+                )}
                 <button 
                   type="button" 
                   className="btn btn-primary w-full mobile-drawer-cart-btn"

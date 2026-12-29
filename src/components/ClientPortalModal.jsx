@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { X, Lock, KeyRound, ArrowRight, ShieldCheck, CheckCircle2, User, Building, ExternalLink } from 'lucide-react';
 import { productService } from '../services/productService';
 
-export default function ClientPortalModal({ isOpen, onClose }) {
+export default function ClientPortalModal({ isOpen, onClose, onCustomerLoginSuccess }) {
   const [activeTab, setActiveTab] = useState('license'); // 'license' | 'login'
   const [licenseKey, setLicenseKey] = useState('');
   const [domain, setDomain] = useState('');
@@ -45,9 +45,23 @@ export default function ClientPortalModal({ isOpen, onClose }) {
     setLoading(true);
     setTimeout(() => {
       setLoading(false);
+      if (onCustomerLoginSuccess) onCustomerLoginSuccess(email || 'client@enterprise.com');
       alert('Client workspace session initialized. Welcome to Kiaan Enterprise Customer Portal.');
       onClose();
     }, 600);
+  };
+
+  const handleDemoCustomerLogin = () => {
+    if (loading) return;
+    setEmail('client@enterprise.com');
+    setPassword('demo123456');
+    setLoading(true);
+    setTimeout(() => {
+      setLoading(false);
+      if (onCustomerLoginSuccess) onCustomerLoginSuccess('client@enterprise.com');
+      alert('Demo Customer session initialized. Welcome to Kiaan Enterprise Customer Portal.');
+      onClose();
+    }, 500);
   };
 
   return (
@@ -225,6 +239,16 @@ export default function ClientPortalModal({ isOpen, onClose }) {
                   disabled={loading}
                 >
                   {loading ? 'Authenticating...' : 'Sign In to Client Portal'}
+                </button>
+
+                <button 
+                  type="button" 
+                  className="btn btn-secondary w-full"
+                  onClick={handleDemoCustomerLogin}
+                  disabled={loading}
+                >
+                  <KeyRound size={15} />
+                  <span>Demo Customer Login (client@enterprise.com)</span>
                 </button>
               </form>
 

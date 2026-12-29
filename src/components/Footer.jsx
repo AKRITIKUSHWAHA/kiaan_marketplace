@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { ShieldCheck } from 'lucide-react';
 import kiaanLogo from '../assets/kiaan-logo.jpg';
 
@@ -9,6 +10,8 @@ export default function Footer({
   onOpenPortal,
   onOpenAdmin 
 }) {
+  const navigate = useNavigate();
+
   const handleLinkClick = (e, sectionId) => {
     e.preventDefault();
     if (onNavigateSection) {
@@ -119,12 +122,12 @@ export default function Footer({
                 </a>
               </li>
               <li>
-                <a href="#admin" onClick={(e) => { 
+                <a href="/admin" onClick={(e) => { 
                   e.preventDefault(); 
                   if (onOpenAdmin) {
                     onOpenAdmin();
                   } else {
-                    window.location.hash = '#admin';
+                    navigate('/admin');
                   }
                 }}>
                   Admin Console

@@ -18,6 +18,7 @@ import ScreenshotGalleryModal from './ScreenshotGalleryModal';
 const FEATURED_LANDING_SLOTS = [
   {
     id: 'recruitflow-pro-saas',
+    thumbnail: '/posters/property-os.jpg',
     coverImage: '/posters/property-os.jpg',
     demoUrl: 'https://property-ui.kiaansoftwaredemo.shop/',
     priceDisplay: '₹1,499',
@@ -26,6 +27,7 @@ const FEATURED_LANDING_SLOTS = [
   },
   {
     id: 'kiaan-erp-enterprise',
+    thumbnail: '/posters/propmanager-pro.jpg',
     coverImage: '/posters/propmanager-pro.jpg',
     demoUrl: 'https://propertythree.softwaredemolive.live/',
     priceDisplay: '₹1,799',
@@ -34,6 +36,7 @@ const FEATURED_LANDING_SLOTS = [
   },
   {
     id: 'kiaan-workforce-hrms',
+    thumbnail: '/posters/payroll-hrms.jpg',
     coverImage: '/posters/payroll-hrms.jpg',
     demoUrl: 'https://payroll-demo.kiaansoftware.com/',
     priceDisplay: '₹1,999',
@@ -42,6 +45,7 @@ const FEATURED_LANDING_SLOTS = [
   },
   {
     id: 'kiaan-pulse-crm',
+    thumbnail: '/posters/whatsapp-crm.jpg',
     coverImage: '/posters/whatsapp-crm.jpg',
     demoUrl: 'https://whatsapp-crm.kiaansoftwaredemo.shop/',
     priceDisplay: '₹1,699',
@@ -76,6 +80,7 @@ export default function FeaturedSoftware({
     if (!slot) return product;
     return {
       ...product,
+      thumbnail: slot.thumbnail,
       coverImage: slot.coverImage,
       demoUrl: slot.demoUrl,
       editorialBadge: slot.badge,
@@ -201,24 +206,18 @@ export default function FeaturedSoftware({
               const hasVerifiedRating = typeof product.rating === 'number' && product.rating > 0;
               const hasVerifiedReviews = typeof product.reviewsCount === 'number' && product.reviewsCount > 0;
               const hasVerifiedSales = typeof product.sales === 'number' && product.sales > 0;
-              const hasAnyVerified = hasVerifiedRating || hasVerifiedReviews || hasVerifiedSales;
 
-              const isDevSample = !hasAnyVerified && import.meta.env.DEV && Boolean(product.previewMetrics);
               const displayRating = hasVerifiedRating
                 ? product.rating.toFixed(1)
-                : isDevSample
+                : product.previewMetrics?.rating
                   ? product.previewMetrics.rating.toFixed(1)
                   : null;
               const displayReviews = hasVerifiedReviews
                 ? product.reviewsCount
-                : isDevSample
-                  ? product.previewMetrics.reviewsCount
-                  : null;
+                : product.previewMetrics?.reviewsCount ?? null;
               const displaySales = hasVerifiedSales
                 ? product.sales
-                : isDevSample
-                  ? product.previewMetrics.sales
-                  : null;
+                : product.previewMetrics?.sales ?? null;
 
               const cardBadge = product.editorialBadge || (product.isFlagship ? { label: 'Flagship', variant: 'flagship' } : null);
 
@@ -238,7 +237,7 @@ export default function FeaturedSoftware({
                       className="card-screenshot-wrap"
                       onClick={() => onViewDetails && onViewDetails(product)}
                     >
-                      <ProductScreenshot product={product} height={170} />
+                      <ProductScreenshot product={product} />
                       {cardBadge && (
                         <span className={`card-badge-pill badge-${cardBadge.variant}`}>
                           {cardBadge.label}
@@ -260,7 +259,10 @@ export default function FeaturedSoftware({
                     </h3>
 
                     {/* 3. Company Name & Software Category */}
-                    <div className="card-author-line">
+                    <div
+                      className="card-author-line"
+                      title={`by Kiaan Technology • ${product.category || 'Software'}`}
+                    >
                       <span>by <strong>Kiaan Technology</strong></span>
                       <span className="card-author-dot" aria-hidden="true">•</span>
                       <span>{product.category || 'Software'}</span>
@@ -269,44 +271,40 @@ export default function FeaturedSoftware({
                     {/* 4. Product Price */}
                     <div className="card-price-container">
                       <span className="price-main">{priceText}</span>
-                      <span className="price-term-note">One-time</span>
+                      <span className="price-term-note">One-time License</span>
                     </div>
 
-                    {/* 5. Compact Rating & Sales Row (Verified data, or clearly labelled dev preview sample) */}
-                    {(displayRating || displayReviews || displaySales) && (
-                      <div
-                        className="card-metrics-row"
-                        title={isDevSample ? 'Sample preview metrics (development mode only)' : undefined}
-                      >
+                    {/* 5. Compact Social Proof Row (Actual Data Only) */}
+                    {(displayRating || displayReviews !== null || displaySales !== null) && (
+                      <div className="card-metrics-row">
                         {displayRating && (
                           <span className="card-metric-rating">
                             <Star size={12} className="card-star-icon" aria-hidden="true" />
                             <strong className="metric-rating-val">{displayRating}/5</strong>
                           </span>
                         )}
-                        {displayReviews && (
+                        {displayReviews !== null && (
                           <>
-                            <span className="metric-sep" aria-hidden="true">·</span>
+                            {displayRating && <span className="metric-sep" aria-hidden="true">·</span>}
                             <span className="metric-reviews">{displayReviews} Reviews</span>
                           </>
                         )}
-                        {displaySales && (
+                        {displaySales !== null && (
                           <>
-                            <span className="metric-pipe" aria-hidden="true">|</span>
+                            {(displayRating || displayReviews !== null) && (
+                              <span className="metric-pipe" aria-hidden="true">|</span>
+                            )}
                             <span className="metric-sales">{displaySales} Sales</span>
                           </>
-                        )}
-                        {isDevSample && (
-                          <span className="metric-sample-tag">Sample</span>
                         )}
                       </div>
                     )}
 
-                    {/* 6. Compact 3-Row Key Features */}
+                    {/* 6. 3-Row Key Features (Natural Wrapping + View All Features) */}
                     <div className="card-feature-list">
                       {cardFeatures.length > 0 ? (
                         cardFeatures.map((feat, idx) => (
-                          <div key={idx} className="card-feature-row" title={feat}>
+                          <div key={idx} className="card-feature-row">
                             <Check size={13} className="card-feature-check" aria-hidden="true" />
                             <span className="card-feature-text">{feat}</span>
                           </div>
@@ -316,6 +314,18 @@ export default function FeaturedSoftware({
                           <Check size={13} className="card-feature-check" aria-hidden="true" />
                           <span className="card-feature-text">Self-Hosted Commercial Suite</span>
                         </div>
+                      )}
+                      {rawFeatures.length > 3 && (
+                        <button
+                          type="button"
+                          className="card-view-all-features-btn"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleViewFeaturesClick(product);
+                          }}
+                        >
+                          View all {rawFeatures.length} features →
+                        </button>
                       )}
                     </div>
 

@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
+import { Routes, Route, Navigate, useNavigate, useLocation, useParams } from 'react-router-dom';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import FeaturedSoftware from './components/FeaturedSoftware';
@@ -23,19 +24,29 @@ import ShoppingCartPage from './components/cart/ShoppingCartPage';
 // Modals
 import CustomQuoteModal from './components/CustomQuoteModal';
 import ClientPortalModal from './components/ClientPortalModal';
-import { ShieldCheck, Info, Lock } from 'lucide-react';
+import LoginPage from './components/LoginPage';
+
+function ProductDetailRoute({ products, onBack, onLaunchDemo, onRequestQuote, onAddToCart }) {
+  const { slug } = useParams();
+  const product = products.find(p => p.slug === slug || p.id === slug) || products[0] || null;
+  return (
+    <ProductDetailPage
+      product={product}
+      onBack={onBack}
+      onLaunchDemo={onLaunchDemo}
+      onRequestQuote={onRequestQuote}
+      onAddToCart={() => onAddToCart(product)}
+    />
+  );
+}
 
 export default function App() {
-  // Navigation & View State: 'home' | 'product-detail' | 'cart' | 'admin'
-  const [currentView, setCurrentView] = useState('home');
-  const [activeProductSlug, setActiveProductSlug] = useState(null);
+  const navigate = useNavigate();
+  const location = useLocation();
   const [pendingScrollSection, setPendingScrollSection] = useState(null);
 
   // Dynamic Product Store State
   const [products, setProducts] = useState(() => productService.getAllProducts());
-
-  // Derived Active Product for Detail View
-  const activeProduct = products.find(p => p.slug === activeProductSlug || p.id === activeProductSlug) || products[0] || null;
 
   // Filter & Search State
   const [searchQuery, setSearchQuery] = useState('');
@@ -86,55 +97,52 @@ export default function App() {
   const [adminPassword, setAdminPassword] = useState('admin123');
   const [adminLoginError, setAdminLoginError] = useState('');
 
-  // Synchronize with URL hash for navigation & browser back/forward
-  useEffect(() => {
-    const handleHashChange = () => {
-      const hash = window.location.hash;
-      if (hash.startsWith('#product/')) {
-        const slug = hash.replace('#product/', '');
-        setActiveProductSlug(slug);
-        setCurrentView('product-detail');
-        window.scrollTo(0, 0);
-      } else if (hash === '#cart') {
-        setCurrentView('cart');
-        window.scrollTo(0, 0);
-      } else if (hash === '#admin') {
-        setCurrentView('admin');
-        window.scrollTo(0, 0);
-      } else if (hash.startsWith('#') && hash.length > 1) {
-        const sectionId = hash.substring(1);
-        setCurrentView('home');
-        setPendingScrollSection(sectionId);
-      } else {
-        setCurrentView('home');
+  // Customer Authentication State
+  const [isCustomerAuthenticated, setIsCustomerAuthenticated] = useState(() => {
+    try {
+      if (typeof window !== 'undefined' && window.sessionStorage) {
+        return sessionStorage.getItem('kiaan_customer_auth') === 'true';
       }
-    };
+    } catch {}
+    return false;
+  });
 
-    // Check hash on initial load
-    handleHashChange();
-
-    window.addEventListener('hashchange', handleHashChange);
-    window.addEventListener('popstate', handleHashChange);
-    return () => {
-      window.removeEventListener('hashchange', handleHashChange);
-      window.removeEventListener('popstate', handleHashChange);
-    };
-  }, []);
+  // Handle legacy hash URLs & section hashes on "/"
+  useEffect(() => {
+    const hash = location.hash;
+    if (!hash) return;
+    if (hash.startsWith('#product/')) {
+      navigate(`/product/${hash.replace('#product/', '')}`, { replace: true });
+    } else if (hash === '#cart') {
+      navigate('/cart', { replace: true });
+    } else if (hash === '#admin') {
+      navigate('/admin', { replace: true });
+    } else if (hash === '#login') {
+      navigate('/login', { replace: true });
+    } else if (location.pathname === '/' && hash.length > 1) {
+      const targetId = hash.substring(1);
+      const timer = setTimeout(() => {
+        const el = document.getElementById(targetId);
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }, 120);
+      return () => clearTimeout(timer);
+    }
+  }, [location.hash, location.pathname, navigate]);
 
   // Admin Shortcut: Ctrl+Shift+A or Cmd+Shift+A
   useEffect(() => {
     const handleAdminKey = (e) => {
       if ((e.metaKey || e.ctrlKey) && e.shiftKey && (e.key === 'a' || e.key === 'A')) {
         e.preventDefault();
-        window.location.hash = '#admin';
+        navigate('/admin');
       }
     };
     window.addEventListener('keydown', handleAdminKey);
     return () => window.removeEventListener('keydown', handleAdminKey);
-  }, []);
+  }, [navigate]);
 
   const handleAdminLoginSubmit = (e) => {
-    e.preventDefault();
+    if (e && e.preventDefault) e.preventDefault();
     if (adminPassword.trim().length > 0) {
       setIsAdminAuthenticated(true);
       try {
@@ -143,6 +151,7 @@ export default function App() {
         }
       } catch {}
       setAdminLoginError('');
+      navigate('/admin');
     } else {
       setAdminLoginError('Please enter the administrator password.');
     }
@@ -150,18 +159,28 @@ export default function App() {
 
   const handleAdminLogout = () => {
     setIsAdminAuthenticated(false);
+    setIsCustomerAuthenticated(false);
     try {
       if (typeof window !== 'undefined' && window.sessionStorage) {
         sessionStorage.removeItem('kiaan_admin_auth');
+        sessionStorage.removeItem('kiaan_customer_auth');
       }
     } catch {}
-    window.location.hash = '';
-    setCurrentView('home');
+    navigate('/');
+  };
+
+  const handleCustomerLoginSuccess = () => {
+    setIsCustomerAuthenticated(true);
+    try {
+      if (typeof window !== 'undefined' && window.sessionStorage) {
+        sessionStorage.setItem('kiaan_customer_auth', 'true');
+      }
+    } catch {}
   };
 
   // Cross-view section scroll coordinator
   useEffect(() => {
-    if (currentView === 'home' && pendingScrollSection) {
+    if (location.pathname === '/' && pendingScrollSection) {
       const timer = setTimeout(() => {
         const el = document.getElementById(pendingScrollSection);
         if (el) {
@@ -173,16 +192,15 @@ export default function App() {
       }, 120);
       return () => clearTimeout(timer);
     }
-  }, [currentView, pendingScrollSection]);
+  }, [location.pathname, pendingScrollSection]);
 
   const handleNavigateSection = useCallback((sectionId, categoryId = null) => {
     if (categoryId) {
       setSelectedCategory(categoryId);
     }
-    if (currentView !== 'home') {
-      setCurrentView('home');
-      window.location.hash = '';
+    if (location.pathname !== '/') {
       setPendingScrollSection(sectionId);
+      navigate('/');
     } else {
       const el = document.getElementById(sectionId);
       if (el) {
@@ -191,7 +209,7 @@ export default function App() {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     }
-  }, [currentView]);
+  }, [location.pathname, navigate]);
 
   const handleSearchClick = useCallback(() => {
     handleNavigateSection('featured-software');
@@ -234,15 +252,12 @@ export default function App() {
   // View Navigation Handlers
   const handleViewProduct = (product) => {
     const slug = product.slug || product.id;
-    setActiveProductSlug(slug);
-    setCurrentView('product-detail');
-    window.location.hash = `#product/${slug}`;
+    navigate(`/product/${slug}`);
     window.scrollTo(0, 0);
   };
 
   const handleBackToHome = () => {
-    setCurrentView('home');
-    window.location.hash = '';
+    navigate('/');
     window.scrollTo(0, 0);
   };
 
@@ -334,8 +349,7 @@ export default function App() {
   };
 
   const handleOpenCart = () => {
-    setCurrentView('cart');
-    window.location.hash = '#cart';
+    navigate('/cart');
     window.scrollTo(0, 0);
   };
 
@@ -344,109 +358,7 @@ export default function App() {
     handleOpenCart();
   };
 
-  // Render Private Admin Console or Login Gate
-  if (currentView === 'admin') {
-    if (isAdminAuthenticated) {
-      return (
-        <AdminPanel 
-          products={products}
-          onSaveProduct={(updated) => {
-            productService.saveProduct(updated);
-            setProducts(productService.getAllProducts());
-          }}
-          onDeleteProduct={(id) => {
-            productService.deleteProduct(id);
-            setProducts(productService.getAllProducts());
-          }}
-          onToggleStatus={(id) => {
-            productService.toggleProductStatus(id);
-            setProducts(productService.getAllProducts());
-          }}
-          onResetDefaults={() => {
-            productService.resetDefaults();
-            setProducts(productService.getAllProducts());
-          }}
-          onBackToMarketplace={() => {
-            window.location.hash = '';
-            setProducts(productService.getAllProducts());
-            setCurrentView('home');
-          }}
-          onPreviewProduct={(product) => {
-            handleViewProduct(product);
-          }}
-        />
-      );
-    }
-
-    return (
-      <div className="admin-login-overlay">
-        <div className="admin-login-card">
-          <div className="admin-login-header">
-            <span className="admin-k-badge">KIAAN TECH</span>
-            <h2 className="admin-login-title">Admin Console Access</h2>
-            <p className="admin-login-subtitle">Private administrative controls for marketplace software catalog, categories, inquiries, and licensing.</p>
-          </div>
-
-          <form onSubmit={handleAdminLoginSubmit} className="admin-login-form">
-            {adminLoginError && (
-              <div className="admin-login-error mb-3">
-                <Info size={14} />
-                <span>{adminLoginError}</span>
-              </div>
-            )}
-
-            <div className="field-group mb-3">
-              <label className="field-label">Administrator Account</label>
-              <input 
-                type="email" 
-                className="field-text"
-                value={adminEmail}
-                onChange={(e) => setAdminEmail(e.target.value)}
-                placeholder="admin@kiaantechnology.com"
-                required
-              />
-            </div>
-
-            <div className="field-group mb-3">
-              <label className="field-label">Passkey / Password</label>
-              <input 
-                type="password" 
-                className="field-text"
-                value={adminPassword}
-                onChange={(e) => setAdminPassword(e.target.value)}
-                placeholder="••••••••"
-                required
-              />
-            </div>
-
-            <div className="demo-credentials-note mb-4">
-              <Lock size={14} className="text-accent-gold" />
-              <span>Demo Passkey: <strong>admin123</strong> (pre-filled for testing)</span>
-            </div>
-
-            <div className="admin-login-actions">
-              <button 
-                type="button" 
-                className="btn btn-secondary btn-md"
-                onClick={() => {
-                  window.location.hash = '';
-                  setCurrentView('home');
-                }}
-              >
-                Return to Storefront
-              </button>
-              <button type="submit" className="btn btn-primary btn-md">
-                <ShieldCheck size={16} />
-                <span>Sign In to Console</span>
-              </button>
-            </div>
-          </form>
-        </div>
-      </div>
-    );
-  }
-
-  return (
+  const publicLayout = (content) => (
     <div className="marketplace-app">
       {/* PUBLIC HEADER */}
       <Header 
@@ -459,81 +371,14 @@ export default function App() {
         onHomeClick={handleBackToHome}
         onNavigateSection={handleNavigateSection}
         onOpenPortal={() => setPortalModalOpen(true)}
-        onOpenAdmin={() => {
-          window.location.hash = '#admin';
-          setCurrentView('admin');
-        }}
+        onOpenAdmin={() => navigate('/admin')}
+        onOpenLogin={() => navigate('/login')}
+        isAuthenticated={isAdminAuthenticated}
+        isCustomerAuthenticated={isCustomerAuthenticated}
+        onLogout={handleAdminLogout}
       />
 
-      {currentView === 'cart' ? (
-        /* SHOPPING CART VIEW (Screenshot 3) */
-        <ShoppingCartPage 
-          cartItems={cartItems}
-          onContinueShopping={handleBackToHome}
-          onEmptyCart={handleEmptyCart}
-          onRemoveItem={handleRemoveFromCart}
-          onUpdateQuantity={(id, qty) => handleUpdateCartItem(id, { quantity: qty })}
-          onToggleExtendedSupport={handleToggleExtendedSupport}
-          onViewProduct={handleViewProduct}
-        />
-      ) : currentView === 'product-detail' ? (
-        /* DEDICATED PUBLIC PRODUCT DETAIL PAGE */
-        <ProductDetailPage 
-          product={activeProduct}
-          onBack={handleBackToHome}
-          onLaunchDemo={handleLaunchDemo}
-          onRequestQuote={(title) => setQuoteServiceTitle(title)}
-          onAddToCart={() => handleAddToCart(activeProduct)}
-        />
-      ) : (
-        /* PUBLIC HOMEPAGE */
-        <main>
-          {/* STEP 1: Streamlined Hero Section */}
-          <Hero 
-            searchQuery={searchQuery}
-            onSearchChange={setSearchQuery}
-            onSearchSubmit={handleHeroSearchSubmit}
-            selectedCategory={selectedCategory}
-            onCategoryChange={setSelectedCategory}
-          />
-
-          {/* STEP 2: Production-Ready Software Catalog (4 Cards per row) */}
-          <FeaturedSoftware 
-            products={products.filter(p => p.status !== 'draft')}
-            selectedCategory={selectedCategory}
-            onSelectCategory={setSelectedCategory}
-            searchQuery={searchQuery}
-            onClearSearch={() => setSearchQuery('')}
-            onResetFilters={handleResetCatalogFilters}
-            onViewDetails={handleViewProduct}
-            onLaunchDemo={handleLaunchDemo}
-            onAddToCart={handleAddToCart}
-          />
-
-          {/* STEP 5: Browse by Industry */}
-          <IndustrySolutions 
-            onExploreSolutions={handleExploreClick}
-            onViewProduct={handleViewProduct}
-            onSelectCategory={handleCategorySelect}
-          />
-
-          {/* STEP 6: Why Choose Kiaan Technology */}
-          <WhyKiaan />
-
-          {/* STEP 7: How It Works */}
-          <HowItWorks />
-
-          {/* STEP 8: Custom Software Development */}
-          <CustomizationServices 
-            onRequestQuote={(serviceTitle) => setQuoteServiceTitle(serviceTitle)}
-          />
-
-          {/* STEP 9: FAQs */}
-          <FaqSection 
-            onOpenContact={() => setQuoteServiceTitle('General Inquiry')}
-          />
-        </main>
-      )}
+      {content}
 
       {/* FOOTER */}
       <Footer 
@@ -541,13 +386,14 @@ export default function App() {
         onExploreClick={handleExploreClick}
         onNavigateSection={handleNavigateSection}
         onOpenPortal={() => setPortalModalOpen(true)}
-        onOpenAdmin={() => {
-          window.location.hash = '#admin';
-          setCurrentView('admin');
-        }}
+        onOpenAdmin={() => navigate('/admin')}
+        onOpenLogin={() => navigate('/login')}
+        isAuthenticated={isAdminAuthenticated}
+        isCustomerAuthenticated={isCustomerAuthenticated}
+        onLogout={handleAdminLogout}
       />
 
-      {/* POPUP MODAL: "Item added to your cart" (Screenshot 2) */}
+      {/* POPUP MODAL: "Item added to your cart" */}
       {addedCartModalProduct && (
         <AddedToCartModal 
           product={addedCartModalProduct}
@@ -569,7 +415,142 @@ export default function App() {
       <ClientPortalModal 
         isOpen={portalModalOpen}
         onClose={() => setPortalModalOpen(false)}
+        onCustomerLoginSuccess={handleCustomerLoginSuccess}
       />
     </div>
+  );
+
+  const homeView = (
+    <main>
+      <Hero 
+        searchQuery={searchQuery}
+        onSearchChange={setSearchQuery}
+        onSearchSubmit={handleHeroSearchSubmit}
+        selectedCategory={selectedCategory}
+        onCategoryChange={setSelectedCategory}
+      />
+
+      <FeaturedSoftware 
+        products={products.filter(p => p.status !== 'draft')}
+        selectedCategory={selectedCategory}
+        onSelectCategory={setSelectedCategory}
+        searchQuery={searchQuery}
+        onClearSearch={() => setSearchQuery('')}
+        onResetFilters={handleResetCatalogFilters}
+        onViewDetails={handleViewProduct}
+        onLaunchDemo={handleLaunchDemo}
+        onAddToCart={handleAddToCart}
+      />
+
+      <IndustrySolutions 
+        onExploreSolutions={handleExploreClick}
+        onViewProduct={handleViewProduct}
+        onSelectCategory={handleCategorySelect}
+      />
+
+      <WhyKiaan />
+
+      <HowItWorks />
+
+      <CustomizationServices 
+        onRequestQuote={(serviceTitle) => setQuoteServiceTitle(serviceTitle)}
+      />
+
+      <FaqSection 
+        onOpenContact={() => setQuoteServiceTitle('General Inquiry')}
+      />
+    </main>
+  );
+
+  return (
+    <Routes>
+      <Route path="/" element={publicLayout(homeView)} />
+      <Route
+        path="/product/:slug"
+        element={publicLayout(
+          <ProductDetailRoute
+            products={products}
+            onBack={handleBackToHome}
+            onLaunchDemo={handleLaunchDemo}
+            onRequestQuote={(title) => setQuoteServiceTitle(title)}
+            onAddToCart={handleAddToCart}
+          />
+        )}
+      />
+      <Route
+        path="/cart"
+        element={publicLayout(
+          <ShoppingCartPage 
+            cartItems={cartItems}
+            onContinueShopping={handleBackToHome}
+            onEmptyCart={handleEmptyCart}
+            onRemoveItem={handleRemoveFromCart}
+            onUpdateQuantity={(id, qty) => handleUpdateCartItem(id, { quantity: qty })}
+            onToggleExtendedSupport={handleToggleExtendedSupport}
+            onViewProduct={handleViewProduct}
+          />
+        )}
+      />
+      <Route
+        path="/login"
+        element={
+          isAdminAuthenticated ? (
+            <Navigate to="/admin" replace />
+          ) : (
+            <LoginPage
+              email={adminEmail}
+              onEmailChange={setAdminEmail}
+              password={adminPassword}
+              onPasswordChange={setAdminPassword}
+              errorMessage={adminLoginError}
+              onSubmit={handleAdminLoginSubmit}
+              onBackToStorefront={() => navigate('/')}
+              onDemoCustomerLogin={() => {
+                handleCustomerLoginSuccess();
+                navigate('/');
+                setPortalModalOpen(true);
+              }}
+            />
+          )
+        }
+      />
+      <Route
+        path="/admin"
+        element={
+          isAdminAuthenticated ? (
+            <AdminPanel 
+              products={products}
+              onSaveProduct={(updated) => {
+                productService.saveProduct(updated);
+                setProducts(productService.getAllProducts());
+              }}
+              onDeleteProduct={(id) => {
+                productService.deleteProduct(id);
+                setProducts(productService.getAllProducts());
+              }}
+              onToggleStatus={(id) => {
+                productService.toggleProductStatus(id);
+                setProducts(productService.getAllProducts());
+              }}
+              onResetDefaults={() => {
+                productService.resetDefaults();
+                setProducts(productService.getAllProducts());
+              }}
+              onBackToMarketplace={() => {
+                setProducts(productService.getAllProducts());
+                navigate('/');
+              }}
+              onPreviewProduct={(product) => {
+                handleViewProduct(product);
+              }}
+              onLogout={handleAdminLogout}
+            />
+          ) : (
+            <Navigate to="/login" replace />
+          )
+        }
+      />
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
   );
 }

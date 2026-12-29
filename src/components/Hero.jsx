@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { CATEGORIES } from '../data/products';
 import { productService } from '../services/productService';
+import KiaanSuitesCard from './KiaanSuitesCard';
 
 export default function Hero({
   searchQuery: externalQuery = '',
@@ -134,12 +135,12 @@ export default function Hero({
             <span className="hero-eyebrow-pill">Enterprise Software Marketplace</span>
 
             <h1 className="hero-banner-title">
-              <span>{heroConfig.titlePrefix || 'Production-Ready Business Software, '}</span>
-              <span className="hero-title-accent">{heroConfig.titleHighlight || 'Built to Deploy & Scale'}</span>
+              <span>{heroConfig.titlePrefix || 'Own Your Software. Control Your Business. '}</span>
+              <span className="hero-title-accent">{heroConfig.titleHighlight || 'Scale Without Limits.'}</span>
             </h1>
 
             <p className="hero-banner-desc">
-              Get complete, self-hosted business software with full source code, one-time commercial licensing, and direct engineering support.
+              Production-ready business software with full source code, self-hosted deployment and lifetime ownership options.
             </p>
 
             <div className="hero-trust-pills">
@@ -233,17 +234,18 @@ export default function Hero({
               </div>
             </div>
 
-            {/* Companion Mobile Suite Card */}
-            <div className="hero-mobile-preview">
-              <div className="hero-mobile-notch" />
-              <div className="hero-mobile-head">Kiaan Suites</div>
-              <div className="hero-mobile-grid">
-                <div className="hero-mobile-tile"><Layers size={13} /><span>ERP</span></div>
-                <div className="hero-mobile-tile"><Users size={13} /><span>CRM</span></div>
-                <div className="hero-mobile-tile"><Briefcase size={13} /><span>HRMS</span></div>
-                <div className="hero-mobile-tile"><CreditCard size={13} /><span>POS</span></div>
-              </div>
-            </div>
+            {/* Floating Kiaan Suites Application Card */}
+            <KiaanSuitesCard
+              onSelectSuite={(catId) => {
+                if (onCategoryChange) {
+                  onCategoryChange(catId);
+                }
+                const el = document.getElementById('featured-software');
+                if (el) {
+                  el.scrollIntoView({ behavior: 'smooth' });
+                }
+              }}
+            />
           </div>
 
         </div>
