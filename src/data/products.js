@@ -876,6 +876,1275 @@ export const PRODUCTS = [
     status: 'published',
     isFlagship: false,
     isFeatured: true
+  },
+  {
+    id: 'kiaan-cloth-rental',
+    slug: 'kiaan-cloth-rental',
+    name: 'Kiaan Cloth Rental & Boutique Suite',
+    category: 'Retail & Rental Management',
+    categoryId: 'industry',
+    shortDesc: 'End-to-end garment rental, boutique inventory, fitting calendar, and security deposit billing platform.',
+    fullDesc: 'Kiaan Cloth Rental & Boutique Suite is a complete self-hosted management platform built for ethnic wear studios, bridal boutiques, tuxedo rentals, and costume houses. Track every outfit by SKU, size, and alteration status, prevent double bookings with a visual rental calendar, and automate security deposits, late fees, and laundry turnarounds.',
+    whoShouldUse: 'Bridal & ethnic wear rental studios, tuxedo & suit hire shops, fashion boutiques, and costume rental agencies.',
+    coverImage: '/posters/cloth-rental.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/clothrental',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/cloth-rental',
+    screenshots: [
+      {
+        url: '/posters/cloth-rental.jpg',
+        caption: 'Boutique Rental Calendar & Garment Availability Matrix'
+      }
+    ],
+    demoAccounts: [
+      {
+        role: 'Boutique Admin',
+        url: 'https://kiaansoftwaredemo.shop/clothrental',
+        email: 'admin@demo.com',
+        password: 'password',
+        note: 'Explore garment catalog, rental bookings, deposit ledger, and alteration schedules.'
+      }
+    ],
+    techSpecs: {
+      framework: 'Laravel 11 / React',
+      language: 'PHP 8.2+ / JavaScript',
+      database: 'MySQL 8.0+',
+      frontend: 'Responsive SaaS UI (Tailwind CSS)',
+      architecture: 'Modular MVC & REST API',
+      filesIncluded: 'Full Source Code, SQL Schema, Setup Guide',
+      softwareVersion: 'v2.1.0',
+      firstRelease: 'May 2026',
+      lastUpdate: 'October 2026'
+    },
+    requirements: [
+      'PHP 8.2+ & Composer',
+      'MySQL 8.0+ / MariaDB',
+      'Nginx or Apache Web Server with SSL'
+    ],
+    installInstructions: [
+      'Upload source code to your web server and configure .env.',
+      'Run database migrations and seed demo boutique catalog.',
+      'Point web root to /public and launch the portal.'
+    ],
+    featureGroups: [
+      {
+        title: 'Rental & Inventory Control',
+        icon: 'Package',
+        items: [
+          'Garment Inventory & Size Matrix',
+          'Rental Booking & Return Calendar',
+          'Laundry & Dry-Clean Turnaround Tracking'
+        ]
+      },
+      {
+        title: 'Billing & Customer Care',
+        icon: 'CreditCard',
+        items: [
+          'Deposit, Alteration & Damage Billing',
+          'Customer Measurement Profiles',
+          'WhatsApp & SMS Return Reminders'
+        ]
+      }
+    ],
+    features: [
+      'Conflict-free rental booking calendar with buffer days for dry-cleaning',
+      'Refundable security deposit tracking and automated damage/late-fee calculation',
+      'Customer fitting measurements, alteration notes, and pickup/return receipts',
+      'Barcode/QR garment tagging for fast counter check-in and check-out'
+    ],
+    modules: [
+      'Garment Inventory & Size Matrix',
+      'Rental Booking & Return Calendar',
+      'Deposit, Alteration & Damage Billing',
+      'Customer Measurement Profiles',
+      'Laundry & Dry-Clean Tracking'
+    ],
+    techStack: 'Laravel, React, MySQL, Tailwind CSS.',
+    pricing: {
+      isApproved: true,
+      priceDisplay: '₹1,599',
+      pricingNote: 'One-time commercial license with full source code.'
+    },
+    pricingTiers: {
+      regular: '₹1,599',
+      extended: '₹4,999',
+      installationService: '₹1,499'
+    },
+    tags: ['cloth rental', 'boutique', 'garment', 'booking', 'pos', 'inventory'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-umrah-travel',
+    slug: 'kiaan-umrah-travel',
+    name: 'Kiaan Umrah & Travel Agency CRM',
+    category: 'Travel & Pilgrimage Booking',
+    categoryId: 'industry',
+    shortDesc: 'Complete Umrah, Hajj, and tour operator platform for package builders, visa tracking, and pilgrim rooming.',
+    fullDesc: 'Kiaan Umrah & Travel Agency CRM streamlines operations for Umrah/Hajj operators and travel agencies. Build tiered Makkah & Madinah packages, track visa processing and flight PNRs, manage group rooming lists, and collect installment payments with automated receipts.',
+    whoShouldUse: 'Umrah & Hajj tour operators, religious travel agencies, B2B travel consolidators, and group tour planners.',
+    coverImage: '/posters/umrah-travel.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/umrahtravel',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/umrah-travel',
+    screenshots: [
+      {
+        url: '/posters/umrah-travel.jpg',
+        caption: 'Umrah Package Builder & Pilgrim Booking Console'
+      }
+    ],
+    demoAccounts: [
+      {
+        role: 'Agency Admin',
+        url: 'https://kiaansoftwaredemo.shop/umrahtravel',
+        email: 'admin@demo.com',
+        password: 'password',
+        note: 'Manage Umrah packages, pilgrim visas, hotel allotments, and installment ledgers.'
+      }
+    ],
+    techSpecs: {
+      framework: 'Laravel / React',
+      language: 'PHP 8.2+ / JavaScript',
+      database: 'MySQL 8.0+',
+      frontend: 'Modern Responsive Travel Portal',
+      architecture: 'MVC + Multi-Agent Role Architecture',
+      filesIncluded: 'Full Source Code, SQL Dump, Deployment Docs',
+      softwareVersion: 'v2.0.0',
+      firstRelease: 'June 2026',
+      lastUpdate: 'October 2026'
+    },
+    requirements: [
+      'PHP 8.2+ / Node.js',
+      'MySQL 8.0+ / MariaDB',
+      'Apache or Nginx with HTTPS'
+    ],
+    installInstructions: [
+      'Deploy application files and configure database credentials in .env.',
+      'Import SQL schema and configure agency branding.',
+      'Access admin dashboard to publish Umrah & tour packages.'
+    ],
+    featureGroups: [
+      {
+        title: 'Packages & Pilgrim Logistics',
+        icon: 'Layers',
+        items: [
+          'Umrah & Hajj Package Builder',
+          'Visa, Flight & Hotel Allocation',
+          'Pilgrim Group & Rooming Lists'
+        ]
+      },
+      {
+        title: 'Finance & Sub-Agents',
+        icon: 'CreditCard',
+        items: [
+          'Installment & Multi-Currency Billing',
+          'Agent Commission & Inquiry Portal',
+          'Passport & Document Vault'
+        ]
+      }
+    ],
+    features: [
+      'Dynamic Umrah & Hajj package builder with hotel star ratings and Makkah/Madinah distance',
+      'End-to-end pilgrim visa status tracking, passport vault, and flight PNR management',
+      'Automated hotel rooming lists and group bus manifest generation',
+      'Installment payment schedules, multi-currency invoicing, and B2B sub-agent commissions'
+    ],
+    modules: [
+      'Umrah & Hajj Package Builder',
+      'Visa, Flight & Hotel Allocation',
+      'Pilgrim Group & Rooming Lists',
+      'Installment & Multi-Currency Billing',
+      'Agent Commission & Inquiry Portal'
+    ],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: {
+      isApproved: true,
+      priceDisplay: '₹1,899',
+      pricingNote: 'One-time commercial license with full source code.'
+    },
+    pricingTiers: {
+      regular: '₹1,899',
+      extended: '₹5,499',
+      installationService: '₹1,499'
+    },
+    tags: ['umrah', 'hajj', 'travel', 'booking', 'visa', 'crm', 'pilgrimage'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-truck-logistics',
+    slug: 'kiaan-truck-logistics',
+    name: 'Kiaan Fleet & Trucking Portal',
+    category: 'Logistics & Fleet Transport',
+    categoryId: 'industry',
+    shortDesc: 'Modern trucking company website, freight quote calculator, load booking, and fleet dispatch portal.',
+    fullDesc: 'Kiaan Fleet & Trucking Portal combines a conversion-focused logistics website with a practical fleet & load management backend. Shippers can request instant freight quotes, book trucks online, and track consignments, while dispatchers manage drivers, vehicles, and compliance documents.',
+    whoShouldUse: 'Trucking companies, freight brokers, goods transport agencies, and commercial fleet operators.',
+    coverImage: '/posters/truck-website.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/truckwebsite',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/truck-logistics',
+    screenshots: [
+      {
+        url: '/posters/truck-website.jpg',
+        caption: 'Freight Quote Portal & Fleet Dispatch Dashboard'
+      }
+    ],
+    demoAccounts: [
+      {
+        role: 'Fleet Dispatcher',
+        url: 'https://kiaansoftwaredemo.shop/truckwebsite',
+        email: 'admin@demo.com',
+        password: 'password',
+        note: 'View load inquiries, assign trucks & drivers, and manage freight quotes.'
+      }
+    ],
+    techSpecs: {
+      framework: 'React + Node.js / Laravel',
+      language: 'JavaScript / PHP',
+      database: 'MySQL 8.0+',
+      frontend: 'Responsive Logistics Web App',
+      architecture: 'REST API + Admin Console',
+      filesIncluded: 'Source Code, Database Schema, Documentation',
+      softwareVersion: 'v1.8.0',
+      firstRelease: 'July 2026',
+      lastUpdate: 'October 2026'
+    },
+    requirements: [
+      'Node.js 18+ or PHP 8.2+',
+      'MySQL 8.0+',
+      'Linux VPS or Cloud Hosting'
+    ],
+    installInstructions: [
+      'Upload project files and configure .env settings.',
+      'Import database schema and run initial seed.',
+      'Customize company fleet details and start accepting load quotes.'
+    ],
+    featureGroups: [
+      {
+        title: 'Freight & Dispatch',
+        icon: 'Package',
+        items: [
+          'Fleet Showcase & Load Quote Engine',
+          'Shipment Booking & Dispatch Board',
+          'Freight Rate & Route Calculator'
+        ]
+      },
+      {
+        title: 'Fleet & Tracking',
+        icon: 'Layers',
+        items: [
+          'Driver & Vehicle Compliance Logs',
+          'Client Consignment Tracking Portal',
+          'Service & Maintenance Reminders'
+        ]
+      }
+    ],
+    features: [
+      'Interactive freight quote calculator by weight, distance, and truck type',
+      'Online load booking portal with instant dispatcher notifications',
+      'Truck & driver registry with license, insurance, and permit expiry alerts',
+      'Live consignment status portal for B2B shipping clients'
+    ],
+    modules: [
+      'Fleet Showcase & Load Quote Engine',
+      'Shipment Booking & Dispatch Board',
+      'Driver & Vehicle Compliance Logs',
+      'Freight Rate & Route Calculator',
+      'Client Consignment Tracking Portal'
+    ],
+    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
+    pricing: {
+      isApproved: true,
+      priceDisplay: '₹1,499',
+      pricingNote: 'One-time commercial license with full source code.'
+    },
+    pricingTiers: {
+      regular: '₹1,499',
+      extended: '₹4,499',
+      installationService: '₹1,499'
+    },
+    tags: ['trucking', 'logistics', 'fleet', 'freight', 'transport', 'dispatch'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-gym-fitness',
+    slug: 'kiaan-gym-fitness',
+    name: 'Kiaan Gym & Fitness Studio Pro',
+    category: 'Fitness & Membership SaaS',
+    categoryId: 'industry',
+    shortDesc: 'All-in-one gym management software for member check-ins, memberships, trainer schedules, and POS billing.',
+    fullDesc: 'Kiaan Gym & Fitness Studio Pro automates daily operations for gyms, CrossFit boxes, yoga studios, and fitness chains. Manage member subscriptions, renewal reminders, trainer class schedules, personalized workout/diet plans, and supplement POS billing from one clean dashboard.',
+    whoShouldUse: 'Gyms, fitness clubs, personal training studios, yoga & pilates centers, and multi-branch wellness franchises.',
+    coverImage: '/posters/gym-fitness.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/gym',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/gym-pro',
+    screenshots: [
+      {
+        url: '/posters/gym-fitness.jpg',
+        caption: 'Gym Membership & Attendance Analytics Dashboard'
+      }
+    ],
+    demoAccounts: [
+      {
+        role: 'Gym Manager',
+        url: 'https://kiaansoftwaredemo.shop/gym',
+        email: 'admin@demo.com',
+        password: 'password',
+        note: 'Explore member check-ins, membership renewals, trainer slots, and billing.'
+      }
+    ],
+    techSpecs: {
+      framework: 'Laravel / React',
+      language: 'PHP 8.2+ / JavaScript',
+      database: 'MySQL 8.0+',
+      frontend: 'Responsive SaaS Dashboard',
+      architecture: 'Multi-Branch MVC Architecture',
+      filesIncluded: 'Full Source Code, SQL Schema, Setup Docs',
+      softwareVersion: 'v2.3.0',
+      firstRelease: 'May 2026',
+      lastUpdate: 'October 2026'
+    },
+    requirements: [
+      'PHP 8.2+ & MySQL 8.0+',
+      'Apache or Nginx Web Server',
+      'Optional QR/Biometric scanner for front-desk check-in'
+    ],
+    installInstructions: [
+      'Upload application package and configure .env database settings.',
+      'Run migrations and seed default membership plans.',
+      'Log in as Admin to onboard members and trainers.'
+    ],
+    featureGroups: [
+      {
+        title: 'Memberships & Access',
+        icon: 'Users',
+        items: [
+          'Member Check-in & Biometric Sync',
+          'Subscription Plans & Auto-Renewals',
+          'Trainer Scheduling & Workout Plans'
+        ]
+      },
+      {
+        title: 'Wellness & POS',
+        icon: 'CreditCard',
+        items: [
+          'Diet Chart & Body Metrics Tracker',
+          'POS Supplements & Locker Billing',
+          'Automated Expiry & Fee Alerts'
+        ]
+      }
+    ],
+    features: [
+      'QR & biometric member check-in with instant active/expired membership alerts',
+      'Flexible monthly, quarterly, and personal training subscription plans',
+      'Trainer booking calendar, workout templates, and body progress tracking',
+      'Integrated POS for gym merchandise, protein supplements, and locker rentals'
+    ],
+    modules: [
+      'Member Check-in & Biometric Sync',
+      'Subscription Plans & Auto-Renewals',
+      'Trainer Scheduling & Workout Plans',
+      'Diet Chart & Body Metrics Tracker',
+      'POS Supplements & Locker Billing'
+    ],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: {
+      isApproved: true,
+      priceDisplay: '₹1,399',
+      pricingNote: 'One-time commercial license with full source code.'
+    },
+    pricingTiers: {
+      regular: '₹1,399',
+      extended: '₹3,999',
+      installationService: '₹1,499'
+    },
+    tags: ['gym', 'fitness', 'membership', 'trainer', 'workout', 'pos'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-primeroute-dispatch',
+    slug: 'kiaan-primeroute-dispatch',
+    name: 'PrimeRoute Delivery & Route Optimizer',
+    category: 'Supply Chain & Dispatch',
+    categoryId: 'inventory',
+    shortDesc: 'Smart last-mile delivery dispatch, multi-stop route optimization, live GPS tracking, and proof-of-delivery.',
+    fullDesc: 'PrimeRoute Delivery & Route Optimizer empowers courier networks, e-commerce fleets, and distribution teams to plan optimal multi-stop routes, monitor drivers in real time, capture digital Proof of Delivery (POD), and send automated customer ETA updates.',
+    whoShouldUse: 'Last-mile delivery fleets, courier & parcel companies, distribution warehouses, and field service teams.',
+    coverImage: '/posters/prime-route.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/primeroute',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/primeroute',
+    screenshots: [
+      {
+        url: '/posters/prime-route.jpg',
+        caption: 'Live Route Optimization & Driver Dispatch Map'
+      }
+    ],
+    demoAccounts: [
+      {
+        role: 'Dispatch Controller',
+        url: 'https://kiaansoftwaredemo.shop/primeroute',
+        email: 'admin@demo.com',
+        password: 'password',
+        note: 'Test route optimization, driver assignment, and live delivery status tracking.'
+      }
+    ],
+    techSpecs: {
+      framework: 'React + Node.js',
+      language: 'TypeScript / JavaScript',
+      database: 'MySQL 8.0+ / Redis',
+      frontend: 'React Dispatch Console',
+      architecture: 'Event-Driven Dispatch & Tracking API',
+      filesIncluded: 'Web Console, API Server, SQL Schema, Docs',
+      softwareVersion: 'v2.2.0',
+      firstRelease: 'June 2026',
+      lastUpdate: 'October 2026'
+    },
+    requirements: [
+      'Node.js 20+ & MySQL 8.0+',
+      'Linux VPS with SSL',
+      'Optional Google Maps / Mapbox API Key'
+    ],
+    installInstructions: [
+      'Clone package, configure .env and map provider keys.',
+      'Run database migrations and start backend API.',
+      'Launch dispatcher console to create manifests and routes.'
+    ],
+    featureGroups: [
+      {
+        title: 'Routing & Tracking',
+        icon: 'Layers',
+        items: [
+          'Live Route Optimization & GPS Tracking',
+          'Multi-Stop Manifest & Driver App',
+          'Automated Customer ETA Alerts'
+        ]
+      },
+      {
+        title: 'Delivery & Accounting',
+        icon: 'CheckCircle2',
+        items: [
+          'Proof of Delivery (POD) & e-Sign',
+          'Fuel, Toll & Trip Expense Ledger',
+          'COD Collection Reconciliation'
+        ]
+      }
+    ],
+    features: [
+      'Automated multi-stop route sequencing to cut fuel costs and delivery time',
+      'Real-time driver GPS tracking with live shareable customer ETA links',
+      'Digital Proof of Delivery (e-signature, photo capture, and timestamp)',
+      'Trip expense ledger, COD reconciliation, and driver performance analytics'
+    ],
+    modules: [
+      'Live Route Optimization & GPS Tracking',
+      'Proof of Delivery (POD) & e-Sign',
+      'Multi-Stop Manifest & Driver App',
+      'Fuel, Toll & Trip Expense Ledger',
+      'Automated Customer ETA Alerts'
+    ],
+    techStack: 'React, Node.js, MySQL, Maps API.',
+    pricing: {
+      isApproved: true,
+      priceDisplay: '₹1,799',
+      pricingNote: 'One-time commercial license with full source code.'
+    },
+    pricingTiers: {
+      regular: '₹1,799',
+      extended: '₹5,499',
+      installationService: '₹1,499'
+    },
+    tags: ['route optimization', 'delivery', 'dispatch', 'gps', 'logistics', 'pod'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: true,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-emp-monitoring',
+    slug: 'kiaan-emp-monitoring',
+    name: 'Kiaan Employee Monitoring & TimeTrack',
+    category: 'Workforce Productivity & HRMS',
+    categoryId: 'hrms',
+    shortDesc: 'Remote & hybrid workforce monitoring with automated timesheets, app/URL analytics, and activity tracking.',
+    fullDesc: 'Kiaan Employee Monitoring & TimeTrack gives operations and HR leaders transparent visibility into remote and hybrid teams. Track active work hours, idle time, app and website usage, optional periodic screenshots, and project-wise timesheets in one privacy-aware dashboard.',
+    whoShouldUse: 'Remote software agencies, BPOs, IT teams, operations managers, and distributed enterprises.',
+    coverImage: '/posters/emp-monitoring.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/empmonitoring',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/emp-monitoring',
+    screenshots: [
+      {
+        url: '/posters/emp-monitoring.jpg',
+        caption: 'Team Productivity Timeline & App Usage Analytics'
+      }
+    ],
+    demoAccounts: [
+      {
+        role: 'Operations Admin',
+        url: 'https://kiaansoftwaredemo.shop/empmonitoring',
+        email: 'admin@demo.com',
+        password: 'password',
+        note: 'Inspect employee timelines, app/URL reports, and automated timesheets.'
+      }
+    ],
+    techSpecs: {
+      framework: 'React + Node.js / Laravel',
+      language: 'JavaScript / PHP 8.2+',
+      database: 'MySQL 8.0+',
+      frontend: 'Real-Time Workforce Dashboard',
+      architecture: 'REST API + Lightweight Agent Sync',
+      filesIncluded: 'Admin Web App, API Backend, SQL Schema, Docs',
+      softwareVersion: 'v2.0.1',
+      firstRelease: 'July 2026',
+      lastUpdate: 'October 2026'
+    },
+    requirements: [
+      'Node.js 20+ or PHP 8.2+',
+      'MySQL 8.0+ / MariaDB',
+      'SSL-enabled Linux VPS'
+    ],
+    installInstructions: [
+      'Deploy backend and web dashboard onto your server.',
+      'Configure .env and run database migrations.',
+      'Create team departments and invite employees to start tracking.'
+    ],
+    featureGroups: [
+      {
+        title: 'Activity & Productivity',
+        icon: 'BarChart3',
+        items: [
+          'Live Activity & Screenshot Capture',
+          'App, URL & Idle Time Analytics',
+          'Project Task & Productivity Scoring'
+        ]
+      },
+      {
+        title: 'Attendance & Timesheets',
+        icon: 'Users',
+        items: [
+          'Automated Timesheets & Shift Logs',
+          'Remote Team Attendance Dashboard',
+          'Exportable Payroll-Ready Hours'
+        ]
+      }
+    ],
+    features: [
+      'Real-time employee online/idle status with configurable screenshot intervals',
+      'Detailed application and website categorization (productive vs. unproductive)',
+      'Automated daily & weekly timesheets linked to client projects and tasks',
+      'Shift attendance compliance and downloadable productivity reports'
+    ],
+    modules: [
+      'Live Activity & Screenshot Capture',
+      'App, URL & Idle Time Analytics',
+      'Automated Timesheets & Shift Logs',
+      'Project Task & Productivity Scoring',
+      'Remote Team Attendance Dashboard'
+    ],
+    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
+    pricing: {
+      isApproved: true,
+      priceDisplay: '₹1,699',
+      pricingNote: 'One-time commercial license with full source code.'
+    },
+    pricingTiers: {
+      regular: '₹1,699',
+      extended: '₹4,999',
+      installationService: '₹1,499'
+    },
+    tags: ['employee monitoring', 'time tracking', 'productivity', 'remote team', 'hrms'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-ai-media-studio',
+    slug: 'kiaan-ai-media-studio',
+    name: 'Kiaan AI Image & Video Generator',
+    category: 'AI & Creative Automation',
+    categoryId: 'automation',
+    shortDesc: 'Self-hosted SaaS platform for AI text-to-image generation, AI video synthesis, credit wallets, and subscriptions.',
+    fullDesc: 'Kiaan AI Image & Video Generator is a turnkey generative AI SaaS platform. Launch your own branded creative studio where users generate high-resolution images and short AI videos from text prompts, purchase credit packs or monthly plans, and manage their asset library.',
+    whoShouldUse: 'AI SaaS founders, marketing agencies, content studios, and entrepreneurs launching generative media platforms.',
+    coverImage: '/posters/ai-media-studio.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/imagevideogenerator',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/ai-media-studio',
+    screenshots: [
+      {
+        url: '/posters/ai-media-studio.jpg',
+        caption: 'AI Prompt Studio & Generated Media Gallery'
+      }
+    ],
+    demoAccounts: [
+      {
+        role: 'Studio Creator / Admin',
+        url: 'https://kiaansoftwaredemo.shop/imagevideogenerator',
+        email: 'admin@demo.com',
+        password: 'password',
+        note: 'Test prompt-to-image/video workflows, style presets, and credit wallet.'
+      }
+    ],
+    techSpecs: {
+      framework: 'React + Node.js / Python Bridge',
+      language: 'TypeScript / Python',
+      database: 'MySQL / PostgreSQL',
+      frontend: 'Dark-Mode AI Studio UI',
+      architecture: 'Async Job Queue + Model API Gateway',
+      filesIncluded: 'Frontend Studio, Backend API, SQL Schema, Docs',
+      softwareVersion: 'v1.5.0',
+      firstRelease: 'August 2026',
+      lastUpdate: 'October 2026'
+    },
+    requirements: [
+      'Node.js 20+ & MySQL/PostgreSQL',
+      'API keys for preferred image/video inference provider',
+      'S3-compatible object storage for generated media'
+    ],
+    installInstructions: [
+      'Configure .env with database, storage, and AI model API keys.',
+      'Run schema migrations and seed credit packages.',
+      'Launch studio and start generating AI images and videos.'
+    ],
+    featureGroups: [
+      {
+        title: 'Generative AI Studio',
+        icon: 'Sparkles',
+        items: [
+          'Text-to-Image & Style Transfer Engine',
+          'AI Video Synthesis & Motion Studio',
+          'Prompt Library & Asset Gallery'
+        ]
+      },
+      {
+        title: 'SaaS Monetization',
+        icon: 'CreditCard',
+        items: [
+          'Credit Wallet & SaaS Subscription Plans',
+          'API Keys & Webhook Export Pipeline',
+          'Usage Analytics & Admin Controls'
+        ]
+      }
+    ],
+    features: [
+      'Prompt-based AI image and video generation with aspect ratio and style presets',
+      'Built-in SaaS credit wallet, tiered subscriptions, and payment gateway hooks',
+      'Personal asset gallery with one-click HD download and prompt history',
+      'Developer API keys and webhook notifications for automated media pipelines'
+    ],
+    modules: [
+      'Text-to-Image & Style Transfer Engine',
+      'AI Video Synthesis & Motion Studio',
+      'Credit Wallet & SaaS Subscription Plans',
+      'Prompt Library & Asset Gallery',
+      'API Keys & Webhook Export Pipeline'
+    ],
+    techStack: 'React, Node.js, AI Inference APIs, MySQL.',
+    pricing: {
+      isApproved: true,
+      priceDisplay: '₹1,999',
+      pricingNote: 'One-time commercial license with full source code.'
+    },
+    pricingTiers: {
+      regular: '₹1,999',
+      extended: '₹5,999',
+      installationService: '₹1,999'
+    },
+    tags: ['ai', 'image generator', 'video generator', 'saas', 'generative ai', 'automation'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-whatsapp-lead-crm',
+    slug: 'kiaan-whatsapp-lead-crm',
+    name: 'Kiaan WhatsApp Lead CRM',
+    category: 'WhatsApp & Sales CRM',
+    categoryId: 'crm',
+    shortDesc: 'Omnichannel WhatsApp lead capture, automated drip follow-ups, shared team inbox, and deal pipeline.',
+    fullDesc: 'Kiaan WhatsApp Lead CRM turns WhatsApp inquiries into closed deals. Capture leads from click-to-WhatsApp ads, assign chats to sales reps automatically, run broadcast campaigns, and track every conversation through a visual Kanban pipeline.',
+    whoShouldUse: 'Sales teams, marketing agencies, real estate brokers, and D2C brands closing deals over WhatsApp.',
+    coverImage: '/posters/whatsapp-lead-crm.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/whatsappleadcrm',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/whatsapp-lead-crm',
+    screenshots: [{ url: '/posters/whatsapp-lead-crm.svg', caption: 'WhatsApp Shared Inbox & Lead Pipeline' }],
+    demoAccounts: [{ role: 'Sales Admin', url: 'https://kiaansoftwaredemo.shop/whatsappleadcrm', email: 'admin@demo.com', password: 'password', note: 'Test WhatsApp lead routing, broadcast templates, and deal stages.' }],
+    techSpecs: { framework: 'React + Node.js', language: 'JavaScript / Node.js 20', database: 'MySQL 8.0+', frontend: 'Responsive CRM Inbox UI', architecture: 'Webhook + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.1.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
+    requirements: ['Node.js 20+', 'MySQL 8.0+', 'WhatsApp Cloud API / Gateway'],
+    installInstructions: ['Configure .env and WhatsApp webhook token.', 'Run database migrations and start server.', 'Connect sales agents to the shared inbox.'],
+    featureGroups: [
+      { title: 'WhatsApp Lead Capture', icon: 'Users', items: ['WhatsApp Lead Inbox & Auto-Routing', 'Drip Campaigns & Broadcast Templates', 'Deal Pipeline & Follow-Up Reminders'] }
+    ],
+    features: ['Shared multi-agent WhatsApp inbox with instant lead assignment', 'Automated drip follow-ups and template broadcasts', 'Visual sales pipeline with conversion analytics'],
+    modules: ['WhatsApp Lead Inbox & Auto-Routing', 'Drip Campaigns & Broadcast Templates', 'Deal Pipeline & Follow-Up Reminders', 'Agent Performance & SLA Tracking'],
+    techStack: 'React, Node.js, MySQL, WhatsApp API.',
+    pricing: { isApproved: true, priceDisplay: '₹1,699', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,699', extended: '₹4,999', installationService: '₹1,499' },
+    tags: ['whatsapp', 'crm', 'leads', 'sales', 'automation'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-laundry-hub',
+    slug: 'kiaan-laundry-hub',
+    name: 'LaundryHub Dry-Clean & Wash POS',
+    category: 'Laundry & Dry-Clean SaaS',
+    categoryId: 'pos',
+    shortDesc: 'Complete laundry & dry-cleaning POS with garment tagging, pickup/delivery scheduling, and SMS alerts.',
+    fullDesc: 'LaundryHub Dry-Clean & Wash POS streamlines store and pickup-delivery operations for laundromats and dry-cleaning chains. Print garment tags, track wash/press/ready stages, manage route pickups, and notify customers automatically when orders are ready.',
+    whoShouldUse: 'Laundromats, dry-cleaning franchises, steam-press outlets, and on-demand laundry startups.',
+    coverImage: '/posters/laundry-hub.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/laundryhub',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/laundryhub',
+    screenshots: [{ url: '/posters/laundry-hub.svg', caption: 'Laundry POS Counter & Order Stage Tracker' }],
+    demoAccounts: [{ role: 'Store Manager', url: 'https://kiaansoftwaredemo.shop/laundryhub', email: 'admin@demo.com', password: 'password', note: 'Create laundry orders, print tags, and manage pickup/delivery slots.' }],
+    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Touch-Friendly POS UI', architecture: 'MVC + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.0.0', firstRelease: 'May 2026', lastUpdate: 'October 2026' },
+    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Thermal Receipt Printer (optional)'],
+    installInstructions: ['Upload files and configure .env.', 'Import SQL schema and set store pricing.', 'Start billing and tagging garments.'],
+    featureGroups: [
+      { title: 'Order & Garment Workflow', icon: 'Package', items: ['Garment Tagging & Wash Stage Tracking', 'Pickup & Delivery Slot Scheduler', 'Thermal POS Billing & Ready Alerts'] }
+    ],
+    features: ['Per-piece and per-kg pricing with stain/fabric notes', 'Barcode garment tags and wash-press-ready status board', 'Doorstep pickup & delivery driver assignment'],
+    modules: ['Garment Tagging & Wash Stage Tracking', 'Pickup & Delivery Slot Scheduler', 'Thermal POS Billing & Ready Alerts', 'Customer Wallet & Prepaid Packages'],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,499', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,499', extended: '₹4,499', installationService: '₹1,499' },
+    tags: ['laundry', 'dry clean', 'pos', 'billing', 'pickup'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-construction-build',
+    slug: 'kiaan-construction-build',
+    name: 'ConstructionBuild Project & Site ERP',
+    category: 'Construction & Contracting ERP',
+    categoryId: 'erp',
+    shortDesc: 'Site progress tracking, BOQ & material procurement, contractor billing, and labor attendance ERP.',
+    fullDesc: 'ConstructionBuild Project & Site ERP gives builders, civil contractors, and real estate developers real-time control over every construction site. Manage BOQs, material indents, subcontractor RA bills, daily site logs, and project budgets in one platform.',
+    whoShouldUse: 'Civil contractors, real estate builders, infrastructure firms, and project management consultancies.',
+    coverImage: '/posters/construction-build.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/constructionbuild',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/constructionbuild',
+    screenshots: [{ url: '/posters/construction-build.jpg', caption: 'Site Costing, BOQ & Material Indent Console' }],
+    demoAccounts: [{ role: 'Project Director', url: 'https://kiaansoftwaredemo.shop/constructionbuild', email: 'admin@demo.com', password: 'password', note: 'Inspect site budgets, BOQ progress, and contractor bills.' }],
+    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Enterprise Construction ERP UI', architecture: 'Multi-Site Modular ERP', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.4.0', firstRelease: 'April 2026', lastUpdate: 'October 2026' },
+    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Nginx / Apache with SSL'],
+    installInstructions: ['Deploy source bundle and configure .env.', 'Run migrations and seed sample BOQ templates.', 'Create sites and assign site engineers.'],
+    featureGroups: [
+      { title: 'Site & BOQ Control', icon: 'Layers', items: ['BOQ & Site Material Indents', 'Subcontractor RA Billing & Ledger', 'Daily Site Progress & Labor Logs'] }
+    ],
+    features: ['Bill of Quantities (BOQ) vs. actual material consumption tracking', 'Subcontractor work orders, RA bills, and retention money ledger', 'Daily site progress photos, labor muster roll, and equipment logs'],
+    modules: ['BOQ & Site Material Indents', 'Subcontractor RA Billing & Ledger', 'Daily Site Progress & Labor Logs', 'Vendor PO & Site Stock Transfers'],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,899', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,899', extended: '₹5,999', installationService: '₹1,999' },
+    tags: ['construction', 'erp', 'boq', 'contractor', 'real estate'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: true,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-b2b-portal',
+    slug: 'kiaan-b2b-portal',
+    name: 'Kiaan B2B Wholesale & Trade Portal',
+    category: 'B2B Commerce & Wholesale',
+    categoryId: 'industry',
+    shortDesc: 'Multi-tier B2B wholesale ordering portal with dealer pricing, MOQ rules, RFQ quotes, and credit limits.',
+    fullDesc: 'Kiaan B2B Wholesale & Trade Portal empowers manufacturers, distributors, and wholesalers to accept bulk orders online. Set customer-specific price tiers, minimum order quantities, credit limits, and RFQ negotiations with GST-compliant invoicing.',
+    whoShouldUse: 'Wholesalers, distributors, manufacturers, and B2B trading companies.',
+    coverImage: '/posters/b2b-portal.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/businesstobusiness',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/b2b-portal',
+    screenshots: [{ url: '/posters/b2b-portal.jpg', caption: 'B2B Dealer Catalog & Bulk Order Matrix' }],
+    demoAccounts: [{ role: 'Wholesale Admin', url: 'https://kiaansoftwaredemo.shop/businesstobusiness', email: 'admin@demo.com', password: 'password', note: 'Manage dealer tiers, bulk RFQs, and credit terms.' }],
+    techSpecs: { framework: 'React + Node.js', language: 'JavaScript / Node.js 20', database: 'MySQL 8.0+', frontend: 'B2B Trade Portal UI', architecture: 'Multi-Tier Pricing Engine', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.1.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
+    requirements: ['Node.js 20+', 'MySQL 8.0+', 'SSL-enabled VPS'],
+    installInstructions: ['Configure .env and database connection.', 'Run schema migrations and seed dealer catalog.', 'Onboard wholesale buyers and price tiers.'],
+    featureGroups: [
+      { title: 'Wholesale & Dealers', icon: 'Package', items: ['Tiered Dealer Pricing & MOQ Rules', 'Bulk Quick-Order & RFQ Quotes', 'Credit Limits & Net-30 Invoicing'] }
+    ],
+    features: ['Custom price lists and volume discounts per dealer group', 'Request-for-Quote (RFQ) workflow and one-click reorder matrix', 'Credit limit enforcement and Net-15/30/60 statement tracking'],
+    modules: ['Tiered Dealer Pricing & MOQ Rules', 'Bulk Quick-Order & RFQ Quotes', 'Credit Limits & Net-30 Invoicing', 'GST Invoice & Dispatch Tracking'],
+    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,799', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,799', extended: '₹5,499', installationService: '₹1,499' },
+    tags: ['b2b', 'wholesale', 'distributor', 'rfq', 'trade'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-flight-booking-crm',
+    slug: 'kiaan-flight-booking-crm',
+    name: 'Kiaan Flight Booking & Travel CRM',
+    category: 'Aviation & Travel CRM',
+    categoryId: 'crm',
+    shortDesc: 'Flight itinerary builder, PNR & fare quote tracking, passenger CRM, and agency commission billing.',
+    fullDesc: 'Kiaan Flight Booking & Travel CRM is built for air ticketing agencies and corporate travel desks. Manage flight inquiries, compare fare quotes, track PNR ticketing & cancellations, store frequent flyer profiles, and automate agency service fee invoicing.',
+    whoShouldUse: 'Air ticketing agencies, corporate travel desks, OTA startups, and travel consolidators.',
+    coverImage: '/posters/flight-booking-crm.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/flightbookingcrm',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/flight-booking-crm',
+    screenshots: [{ url: '/posters/flight-booking-crm.svg', caption: 'Flight PNR Desk & Passenger Itinerary CRM' }],
+    demoAccounts: [{ role: 'Ticketing Manager', url: 'https://kiaansoftwaredemo.shop/flightbookingcrm', email: 'admin@demo.com', password: 'password', note: 'Manage flight PNRs, fare quotes, and corporate client billing.' }],
+    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Travel Desk CRM UI', architecture: 'MVC + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.9.0', firstRelease: 'July 2026', lastUpdate: 'October 2026' },
+    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Apache / Nginx'],
+    installInstructions: ['Upload code and configure .env.', 'Import SQL schema and configure agency details.', 'Start managing flight quotes and PNRs.'],
+    featureGroups: [
+      { title: 'Ticketing & CRM', icon: 'Users', items: ['PNR & Flight Itinerary Manager', 'Multi-Option Fare Quote Builder', 'Corporate Travel & Markup Billing'] }
+    ],
+    features: ['Structured PNR, airline, and departure alert tracking', 'Shareable multi-option flight quote PDFs for clients', 'Passport expiry alerts, GST invoices, and airline commission ledger'],
+    modules: ['PNR & Flight Itinerary Manager', 'Multi-Option Fare Quote Builder', 'Corporate Travel & Markup Billing', 'Passenger Passport & Visa Vault'],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,699', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,699', extended: '₹4,999', installationService: '₹1,499' },
+    tags: ['flight', 'travel', 'crm', 'pnr', 'ticketing'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-easybill-pos',
+    slug: 'kiaan-easybill-pos',
+    name: 'EasyBill GST Invoicing & POS Suite',
+    category: 'Billing & Point of Sale',
+    categoryId: 'pos',
+    shortDesc: 'Lightning-fast GST billing, barcode POS checkout, e-way bill ready exports, and expense ledger.',
+    fullDesc: 'EasyBill GST Invoicing & POS Suite simplifies retail and wholesale billing. Generate GST-compliant invoices in seconds, scan barcodes at the counter, track customer udhar/credit balances, and export GSTR-1/GSTR-3B ready tax reports.',
+    whoShouldUse: 'Retail stores, supermarkets, electronics shops, wholesalers, and small-to-medium businesses.',
+    coverImage: '/posters/easy-bill.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/easybill',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/easybill',
+    screenshots: [{ url: '/posters/easy-bill.svg', caption: 'Fast GST Billing Terminal & Tax Summary' }],
+    demoAccounts: [{ role: 'Billing Cashier', url: 'https://kiaansoftwaredemo.shop/easybill', email: 'admin@demo.com', password: 'password', note: 'Create GST invoices, scan items, and review tax reports.' }],
+    techSpecs: { framework: 'React + Node.js', language: 'JavaScript', database: 'MySQL 8.0+', frontend: 'Keyboard-First POS UI', architecture: 'REST API + Offline Cache', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.5.0', firstRelease: 'March 2026', lastUpdate: 'October 2026' },
+    requirements: ['Node.js 18+', 'MySQL 8.0+', 'Thermal or A4 Printer'],
+    installInstructions: ['Configure .env and MySQL credentials.', 'Run migrations and set GSTIN & HSN defaults.', 'Launch POS billing counter.'],
+    featureGroups: [
+      { title: 'Billing & GST', icon: 'CreditCard', items: ['Sub-Second Barcode GST Billing', 'GSTR-1 / HSN Summary Exports', 'Party Udhar & Payment Reminders'] }
+    ],
+    features: ['A4, A5, and 80mm thermal invoice printing with UPI QR', 'Automated CGST/SGST/IGST calculation by state code', 'Customer credit ledger, supplier bills, and profit-loss summary'],
+    modules: ['Sub-Second Barcode GST Billing', 'GSTR-1 / HSN Summary Exports', 'Party Udhar & Payment Reminders', 'Stock Alerts & Expense Tracker'],
+    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,299', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,299', extended: '₹3,999', installationService: '₹1,499' },
+    tags: ['billing', 'gst', 'pos', 'invoicing', 'retail'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-ai-shop-manager',
+    slug: 'kiaan-ai-shop-manager',
+    name: 'AI ShopManager Smart Retail Suite',
+    category: 'AI & Retail Automation',
+    categoryId: 'automation',
+    shortDesc: 'AI-powered retail store manager with smart demand forecasting, auto-reorder alerts, and sales copilot.',
+    fullDesc: 'AI ShopManager Smart Retail Suite brings predictive intelligence to retail and e-commerce stores. Forecast SKU demand, prevent stockouts with AI reorder suggestions, analyze basket trends, and chat with your store data using an integrated AI copilot.',
+    whoShouldUse: 'Multi-store retailers, D2C brands, pharmacy/grocery chains, and modern shop owners.',
+    coverImage: '/posters/ai-shop-manager.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/aishopmanager',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/ai-shop-manager',
+    screenshots: [{ url: '/posters/ai-shop-manager.svg', caption: 'AI Demand Forecast & Smart Store Dashboard' }],
+    demoAccounts: [{ role: 'Store Owner', url: 'https://kiaansoftwaredemo.shop/aishopmanager', email: 'admin@demo.com', password: 'password', note: 'Explore AI restock alerts, margin insights, and smart store analytics.' }],
+    techSpecs: { framework: 'React + Node.js / Python', language: 'TypeScript / Python', database: 'MySQL / PostgreSQL', frontend: 'AI Retail Analytics UI', architecture: 'REST API + Forecast Engine', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.6.0', firstRelease: 'August 2026', lastUpdate: 'October 2026' },
+    requirements: ['Node.js 20+', 'MySQL 8.0+', 'AI API Key (optional)'],
+    installInstructions: ['Set .env variables and database URL.', 'Run migrations and import sample catalog.', 'Launch AI ShopManager dashboard.'],
+    featureGroups: [
+      { title: 'AI Store Intelligence', icon: 'Cpu', items: ['AI Demand & Restock Forecasting', 'Smart Margin & Dead-Stock Alerts', 'Natural-Language Store Copilot'] }
+    ],
+    features: ['Automated reorder point predictions based on sales velocity', 'Dead-stock detection and bundle discount recommendations', 'Daily store health digest with profit and category insights'],
+    modules: ['AI Demand & Restock Forecasting', 'Smart Margin & Dead-Stock Alerts', 'Natural-Language Store Copilot', 'POS & Catalog Inventory Sync'],
+    techStack: 'React, Node.js, Python AI, MySQL.',
+    pricing: { isApproved: true, priceDisplay: '₹1,799', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,799', extended: '₹5,499', installationService: '₹1,499' },
+    tags: ['ai', 'retail', 'shop', 'forecasting', 'automation'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-sales-analytics',
+    slug: 'kiaan-sales-analytics',
+    name: 'Kiaan Sales Analytics & Revenue BI',
+    category: 'Sales Intelligence & BI',
+    categoryId: 'crm',
+    shortDesc: 'Executive revenue intelligence, rep quota leaderboards, funnel velocity metrics, and cohort forecasting.',
+    fullDesc: 'Kiaan Sales Analytics & Revenue BI gives CROs and sales managers crystal-clear visibility into pipeline health, rep quotas, win/loss reasons, and MRR/ARR growth. Turn raw CRM and billing data into actionable boardroom dashboards.',
+    whoShouldUse: 'B2B sales teams, SaaS founders, revenue operations (RevOps) teams, and regional sales managers.',
+    coverImage: '/posters/sales-analytics.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/salesanalytics',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/sales-analytics',
+    screenshots: [{ url: '/posters/sales-analytics.svg', caption: 'Revenue Forecasting & Sales Quota BI' }],
+    demoAccounts: [{ role: 'VP of Sales', url: 'https://kiaansoftwaredemo.shop/salesanalytics', email: 'admin@demo.com', password: 'password', note: 'Inspect revenue cohorts, rep leaderboards, and funnel conversion rates.' }],
+    techSpecs: { framework: 'React + Node.js', language: 'TypeScript / JavaScript', database: 'MySQL / PostgreSQL', frontend: 'Interactive BI Charts UI', architecture: 'Aggregation API + Scheduled ETL', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.0.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
+    requirements: ['Node.js 20+', 'MySQL 8.0+', 'Modern Browser'],
+    installInstructions: ['Configure .env and connect data sources.', 'Run migrations and seed demo sales cohorts.', 'Open executive BI dashboard.'],
+    featureGroups: [
+      { title: 'Revenue & Pipeline BI', icon: 'BarChart3', items: ['Pipeline Velocity & Win-Rate BI', 'Rep Quota & Commission Leaderboards', 'MRR, Churn & Cohort Forecasting'] }
+    ],
+    features: ['Real-time quota attainment tracking across teams and territories', 'Stage-by-stage funnel drop-off and deal velocity heatmaps', 'Exportable boardroom PDF/CSV reports and scheduled email digests'],
+    modules: ['Pipeline Velocity & Win-Rate BI', 'Rep Quota & Commission Leaderboards', 'MRR, Churn & Cohort Forecasting', 'Territory & Channel Attribution'],
+    techStack: 'React, Node.js, MySQL, Recharts.',
+    pricing: { isApproved: true, priceDisplay: '₹1,599', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,599', extended: '₹4,999', installationService: '₹1,499' },
+    tags: ['sales', 'analytics', 'bi', 'revenue', 'forecasting'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-care-nurture',
+    slug: 'kiaan-care-nurture',
+    name: 'CareNurture Patient & Eldercare CRM',
+    category: 'Homecare & Wellness CRM',
+    categoryId: 'industry',
+    shortDesc: 'Caregiver shift scheduling, patient care plans, vitals logging, and family update portal.',
+    fullDesc: 'CareNurture Patient & Eldercare CRM is designed for home healthcare agencies, senior care centers, and nursing services. Match caregivers to patients, log daily vitals and medication checklists, track shift visits, and keep families updated in real time.',
+    whoShouldUse: 'Home healthcare agencies, eldercare & assisted living centers, and nursing service providers.',
+    coverImage: '/posters/care-nurture.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/carenurture',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/carenurture',
+    screenshots: [{ url: '/posters/care-nurture.svg', caption: 'Caregiver Roster & Patient Care Plan Console' }],
+    demoAccounts: [{ role: 'Care Coordinator', url: 'https://kiaansoftwaredemo.shop/carenurture', email: 'admin@demo.com', password: 'password', note: 'Manage caregiver shifts, patient vitals, and family care logs.' }],
+    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Clean Healthcare CRM UI', architecture: 'Role-Based MVC', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.9.0', firstRelease: 'July 2026', lastUpdate: 'October 2026' },
+    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'SSL-enabled Hosting'],
+    installInstructions: ['Upload files and configure .env.', 'Run database migrations.', 'Add patients, care plans, and caregivers.'],
+    featureGroups: [
+      { title: 'Caregiving & Vitals', icon: 'Users', items: ['Caregiver Shift & Visit Roster', 'Medication & Vitals Checklists', 'Family Portal & Incident Alerts'] }
+    ],
+    features: ['Drag-and-drop caregiver shift scheduling with visit check-ins', 'Daily medication administration and vitals trend logs', 'Secure family portal for visit summaries and billing'],
+    modules: ['Caregiver Shift & Visit Roster', 'Medication & Vitals Checklists', 'Family Portal & Incident Alerts', 'Care Plan & Subscription Billing'],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,699', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,699', extended: '₹4,999', installationService: '₹1,499' },
+    tags: ['care', 'eldercare', 'homecare', 'nursing', 'patient'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-healthcare-hms',
+    slug: 'kiaan-healthcare-hms',
+    name: 'Kiaan Healthcare Hospital & HMS',
+    category: 'Hospital & Healthcare HMS',
+    categoryId: 'industry',
+    shortDesc: 'Full hospital management system with OPD/IPD beds, e-prescriptions, lab diagnostics, and pharmacy.',
+    fullDesc: 'Kiaan Healthcare Hospital & HMS unifies hospital operations across reception, doctors, wards, laboratory, pharmacy, and billing. Manage patient EMRs, IPD bed occupancy, diagnostic lab reports, and insurance/TPA claims in one integrated suite.',
+    whoShouldUse: 'Multi-specialty hospitals, nursing homes, diagnostic centers, and medical groups.',
+    coverImage: '/posters/healthcare-hms.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/healthcare',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/healthcare-hms',
+    screenshots: [{ url: '/posters/healthcare-hms.svg', caption: 'Hospital OPD/IPD & Pharmacy Command Center' }],
+    demoAccounts: [{ role: 'Hospital Admin', url: 'https://kiaansoftwaredemo.shop/healthcare', email: 'admin@demo.com', password: 'password', note: 'Explore OPD queue, IPD ward beds, lab orders, and pharmacy billing.' }],
+    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Medical-Grade HMS UI', architecture: 'Modular Multi-Department HMS', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v3.0.0', firstRelease: 'April 2026', lastUpdate: 'October 2026' },
+    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Nginx / Apache with SSL'],
+    installInstructions: ['Deploy bundle and configure .env.', 'Run migrations and seed hospital departments.', 'Onboard doctors, nurses, and lab staff.'],
+    featureGroups: [
+      { title: 'Clinical & Hospital Ops', icon: 'ShieldCheck', items: ['OPD Queue & IPD Bed Management', 'EMR, Lab Reports & Pharmacy POS', 'TPA Insurance & Discharge Billing'] }
+    ],
+    features: ['Complete OPD token queue, doctor scheduling, and digital Rx', 'IPD ward & bed allocation with nursing chart and discharge summary', 'Integrated pathology lab test orders and pharmacy batch inventory'],
+    modules: ['OPD Queue & IPD Bed Management', 'EMR, Lab Reports & Pharmacy POS', 'TPA Insurance & Discharge Billing', 'Doctor Payouts & Diagnostic Logs'],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,999', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,999', extended: '₹6,499', installationService: '₹1,999' },
+    tags: ['healthcare', 'hospital', 'hms', 'emr', 'pharmacy', 'lab'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: true,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-elora-interiors',
+    slug: 'kiaan-elora-interiors',
+    name: 'Elora Interiors & Studio Project Hub',
+    category: 'Interior Design & Architecture',
+    categoryId: 'industry',
+    shortDesc: 'Interior design studio portal for moodboards, 3D/BOQ client approvals, vendor POs, and milestone billing.',
+    fullDesc: 'Elora Interiors & Studio Project Hub is crafted for interior designers, architects, and turnkey decor studios. Present moodboards and room-wise BOQs to clients, capture design sign-offs, track carpenter/vendor milestones, and manage stage payments.',
+    whoShouldUse: 'Interior design studios, architecture firms, modular kitchen brands, and turnkey decor contractors.',
+    coverImage: '/posters/elora-interiors.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/elorainteriors',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/elora-interiors',
+    screenshots: [{ url: '/posters/elora-interiors.svg', caption: 'Design Studio Portfolio & Room BOQ Tracker' }],
+    demoAccounts: [{ role: 'Design Principal', url: 'https://kiaansoftwaredemo.shop/elorainteriors', email: 'admin@demo.com', password: 'password', note: 'View client moodboards, room-wise estimates, and site milestones.' }],
+    techSpecs: { framework: 'React + Node.js', language: 'JavaScript', database: 'MySQL 8.0+', frontend: 'Luxury Studio Portal UI', architecture: 'REST API + Client Portal', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.8.0', firstRelease: 'July 2026', lastUpdate: 'October 2026' },
+    requirements: ['Node.js 18+', 'MySQL 8.0+', 'SSL Hosting'],
+    installInstructions: ['Configure .env and media storage.', 'Run migrations and seed studio portfolio.', 'Invite clients to review proposals.'],
+    featureGroups: [
+      { title: 'Design & Execution', icon: 'Layers', items: ['Moodboards & Client Sign-Offs', 'Room-Wise BOQ & Material Specs', 'Milestone Billing & Vendor Tracking'] }
+    ],
+    features: ['Interactive client portal for 3D renders, moodboards, and approvals', 'Room-by-room material & furniture BOQ estimator', 'Execution milestone tracker with contractor & vendor payment logs'],
+    modules: ['Moodboards & Client Sign-Offs', 'Room-Wise BOQ & Material Specs', 'Milestone Billing & Vendor Tracking', 'Studio Portfolio & Lead Capture'],
+    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,599', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,599', extended: '₹4,999', installationService: '₹1,499' },
+    tags: ['interior design', 'architecture', 'boq', 'studio', 'decor'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-electronics-repairs',
+    slug: 'kiaan-electronics-repairs',
+    name: 'Kiaan Electronics Repair & JobCard POS',
+    category: 'Repair Shop & Service POS',
+    categoryId: 'pos',
+    shortDesc: 'Mobile, laptop & electronics repair ticketing with IMEI/serial logs, spare parts stock, and warranty POS.',
+    fullDesc: 'Kiaan Electronics Repair & JobCard POS helps mobile, laptop, and appliance service centers run smoothly. Create repair job cards with device photos and IMEI/serial numbers, track technician diagnosis, deduct spare parts from inventory, and send SMS repair status links.',
+    whoShouldUse: 'Mobile & laptop repair shops, electronics service centers, and authorized warranty workshops.',
+    coverImage: '/posters/electronics-repairs.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/electronicsrepairs',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/electronics-repairs',
+    screenshots: [{ url: '/posters/electronics-repairs.svg', caption: 'Repair JobCard Queue & Spare Parts POS' }],
+    demoAccounts: [{ role: 'Service Manager', url: 'https://kiaansoftwaredemo.shop/electronicsrepairs', email: 'admin@demo.com', password: 'password', note: 'Create repair tickets, assign technicians, and bill spare parts.' }],
+    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Service Workshop POS UI', architecture: 'MVC + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.2.0', firstRelease: 'May 2026', lastUpdate: 'October 2026' },
+    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Barcode / Ticket Printer'],
+    installInstructions: ['Upload source and configure .env.', 'Run migrations and set repair checklists.', 'Start logging device job cards.'],
+    featureGroups: [
+      { title: 'JobCards & Spares', icon: 'Package', items: ['IMEI / Serial JobCard Intake', 'Technician Diagnosis & Status SMS', 'Spare Parts Stock & Warranty POS'] }
+    ],
+    features: ['Pre-repair device condition checklist, pattern/PIN notes, and intake photos', 'Live repair stage board (Diagnosing, Waiting Parts, Ready for Pickup)', 'Spare parts inventory deduction and service warranty tracking'],
+    modules: ['IMEI / Serial JobCard Intake', 'Technician Diagnosis & Status SMS', 'Spare Parts Stock & Warranty POS', 'Customer Live Ticket Lookup'],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,499', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,499', extended: '₹4,499', installationService: '₹1,499' },
+    tags: ['repair', 'electronics', 'mobile repair', 'jobcard', 'pos'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-casesphere-legal',
+    slug: 'kiaan-casesphere-legal',
+    name: 'CaseSphere Legal & Case Management',
+    category: 'LegalTech & Law Practice',
+    categoryId: 'industry',
+    shortDesc: 'Law firm case docket, court hearing calendar, legal document vault, and retainer time-billing.',
+    fullDesc: 'CaseSphere Legal & Case Management organizes case files, court hearing dates, client retainers, and legal briefs for law firms and independent advocates. Never miss a hearing deadline with automated court calendar alerts and searchable evidence folders.',
+    whoShouldUse: 'Law firms, independent advocates, corporate legal departments, and compliance consultancies.',
+    coverImage: '/posters/case-sphere.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/casesphere',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/casesphere',
+    screenshots: [{ url: '/posters/case-sphere.svg', caption: 'Legal Case Docket & Court Hearing Calendar' }],
+    demoAccounts: [{ role: 'Managing Partner', url: 'https://kiaansoftwaredemo.shop/casesphere', email: 'admin@demo.com', password: 'password', note: 'Manage active court cases, hearing dates, and client retainers.' }],
+    techSpecs: { framework: 'React + Node.js', language: 'TypeScript / JavaScript', database: 'MySQL 8.0+', frontend: 'Legal Practice Workspace UI', architecture: 'Role-Based REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.0.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
+    requirements: ['Node.js 20+', 'MySQL 8.0+', 'SSL Hosting'],
+    installInstructions: ['Configure .env and document storage.', 'Run migrations and create practice areas.', 'Add cases, clients, and hearing schedules.'],
+    featureGroups: [
+      { title: 'Cases & Billing', icon: 'Briefcase', items: ['Case Docket & Court Hearing Calendar', 'Encrypted Legal Document Vault', 'Retainer, Billable Hours & Invoicing'] }
+    ],
+    features: ['Centralized case timeline with opposing counsel, judge, and next hearing date', 'Encrypted evidence & pleading vault with version history', 'Billable hours timer, retainer balance tracking, and client invoicing'],
+    modules: ['Case Docket & Court Hearing Calendar', 'Encrypted Legal Document Vault', 'Retainer, Billable Hours & Invoicing', 'Client Portal & Task Deadlines'],
+    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,799', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,799', extended: '₹5,499', installationService: '₹1,499' },
+    tags: ['legal', 'law firm', 'case management', 'court', 'retainer'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-wellness-spa',
+    slug: 'kiaan-wellness-spa',
+    name: 'Kiaan Wellness & Spa Booking Suite',
+    category: 'Salon, Spa & Wellness SaaS',
+    categoryId: 'industry',
+    shortDesc: 'Online appointment booking, therapist roster, membership packages, and spa POS checkout.',
+    fullDesc: 'Kiaan Wellness & Spa Booking Suite delivers a serene booking and management experience for spas, salons, and wellness retreats. Clients book slots online, managers assign treatment rooms and therapists, and front desks handle packages, tips, and retail POS.',
+    whoShouldUse: 'Day spas, luxury salons, ayurveda & wellness centers, and aesthetic clinics.',
+    coverImage: '/posters/wellness-spa.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/wellnessspa',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/wellness-spa',
+    screenshots: [{ url: '/posters/wellness-spa.svg', caption: 'Spa Appointment Calendar & Therapist Roster' }],
+    demoAccounts: [{ role: 'Spa Director', url: 'https://kiaansoftwaredemo.shop/wellnessspa', email: 'admin@demo.com', password: 'password', note: 'View room bookings, therapist commissions, and wellness packages.' }],
+    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Modern Wellness Booking UI', architecture: 'MVC + Booking Engine', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.1.0', firstRelease: 'May 2026', lastUpdate: 'October 2026' },
+    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'SSL Hosting'],
+    installInstructions: ['Upload code and configure .env.', 'Run migrations and seed spa services.', 'Enable online booking widget for clients.'],
+    featureGroups: [
+      { title: 'Bookings & Wellness', icon: 'Users', items: ['Online Slot & Room Booking Engine', 'Therapist Roster & Commissions', 'Gift Cards, Packages & Spa POS'] }
+    ],
+    features: ['24/7 online appointment booking with room & therapist conflict checks', 'Automated WhatsApp/SMS appointment reminders to reduce no-shows', 'Prepaid session packages, gift vouchers, and therapist commission reports'],
+    modules: ['Online Slot & Room Booking Engine', 'Therapist Roster & Commissions', 'Gift Cards, Packages & Spa POS', 'Client Preferences & Loyalty'],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,499', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,499', extended: '₹4,499', installationService: '₹1,499' },
+    tags: ['spa', 'salon', 'wellness', 'booking', 'appointments'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-clinic-management',
+    slug: 'kiaan-clinic-management',
+    name: 'Kiaan Clinic & OPD Management Pro',
+    category: 'Clinic & Doctor Practice',
+    categoryId: 'industry',
+    shortDesc: 'Doctor appointment tokens, digital e-prescriptions, patient vitals history, and clinic billing.',
+    fullDesc: 'Kiaan Clinic & OPD Management Pro is tailored for busy doctors, dental clinics, and polyclinics. Manage walk-in & online appointment tokens, write digital prescriptions in seconds, review past visits, and generate clean consultation receipts.',
+    whoShouldUse: 'Private clinics, dental & eye clinics, polyclinics, and independent medical practitioners.',
+    coverImage: '/posters/clinic-management.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/clinicmanagement',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/clinic-management',
+    screenshots: [{ url: '/posters/clinic-management.svg', caption: 'Clinic OPD Queue & Digital Prescription Pad' }],
+    demoAccounts: [{ role: 'Clinic Doctor / Admin', url: 'https://kiaansoftwaredemo.shop/clinicmanagement', email: 'admin@demo.com', password: 'password', note: 'Manage OPD tokens, write e-prescriptions, and bill consultations.' }],
+    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Clean Clinical OPD UI', architecture: 'MVC + REST API', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.3.0', firstRelease: 'April 2026', lastUpdate: 'October 2026' },
+    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'Apache / Nginx'],
+    installInstructions: ['Configure .env and MySQL database.', 'Run migrations and add doctor profiles.', 'Start managing clinic appointments and Rx.'],
+    featureGroups: [
+      { title: 'OPD & Prescriptions', icon: 'ShieldCheck', items: ['OPD Token Queue & Slot Booking', 'One-Click Digital e-Prescription', 'Patient Vitals & Visit History'] }
+    ],
+    features: ['Live waiting-room token display and doctor slot scheduling', 'Fast medicine & dosage templates for printable/WhatsApp e-prescriptions', 'Complete patient visit history, allergies, and consultation billing'],
+    modules: ['OPD Token Queue & Slot Booking', 'One-Click Digital e-Prescription', 'Patient Vitals & Visit History', 'Consultation & Procedure Billing'],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,599', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,599', extended: '₹4,999', installationService: '₹1,499' },
+    tags: ['clinic', 'opd', 'doctor', 'prescription', 'healthcare'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-kidworld-preschool',
+    slug: 'kiaan-kidworld-preschool',
+    name: 'KidWorld Preschool & Daycare Portal',
+    category: 'Preschool & Childcare SaaS',
+    categoryId: 'industry',
+    shortDesc: 'Child check-in/out security, daily activity & meal logs, parent photo feed, and tuition fee billing.',
+    fullDesc: 'KidWorld Preschool & Daycare Portal connects preschools and daycare centers with parents. Staff record attendance, naps, meals, and classroom photo moments, while parents receive real-time updates and pay monthly tuition fees online.',
+    whoShouldUse: 'Preschools, kindergartens, daycare nurseries, and after-school activity centers.',
+    coverImage: '/posters/kidworld.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/kidworld',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/kidworld',
+    screenshots: [{ url: '/posters/kidworld.svg', caption: 'Daycare Daily Activity & Parent Feed Console' }],
+    demoAccounts: [{ role: 'Preschool Director', url: 'https://kiaansoftwaredemo.shop/kidworld', email: 'admin@demo.com', password: 'password', note: 'Explore child attendance, daily meal/nap logs, and fee invoices.' }],
+    techSpecs: { framework: 'React + Node.js', language: 'JavaScript', database: 'MySQL 8.0+', frontend: 'Playful & Clean Childcare UI', architecture: 'REST API + Parent Portal', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.9.0', firstRelease: 'June 2026', lastUpdate: 'October 2026' },
+    requirements: ['Node.js 18+', 'MySQL 8.0+', 'SSL Hosting'],
+    installInstructions: ['Configure .env and storage settings.', 'Run migrations and create classrooms.', 'Onboard teachers, children, and parents.'],
+    featureGroups: [
+      { title: 'Childcare & Parents', icon: 'Users', items: ['QR Child Check-In & Pickup Security', 'Daily Meal, Nap & Activity Logs', 'Parent Photo Feed & Fee Billing'] }
+    ],
+    features: ['Verified guardian pickup PIN/QR check-in and attendance logs', 'Teacher-friendly daily reports for meals, naps, and learning milestones', 'Automated monthly daycare fee invoicing and payment receipts'],
+    modules: ['QR Child Check-In & Pickup Security', 'Daily Meal, Nap & Activity Logs', 'Parent Photo Feed & Fee Billing', 'Staff Ratio & Classroom Roster'],
+    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,499', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,499', extended: '₹4,499', installationService: '₹1,499' },
+    tags: ['preschool', 'daycare', 'childcare', 'school', 'parents'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-property-tracker',
+    slug: 'kiaan-property-tracker',
+    name: 'PropertyTracker Real Estate & Rent OS',
+    category: 'Real Estate & Property Mgmt',
+    categoryId: 'industry',
+    shortDesc: 'Unit & tenant registry, automated rent invoicing, lease renewals, and maintenance ticket tracking.',
+    fullDesc: 'PropertyTracker Real Estate & Rent OS simplifies portfolio management for landlords, co-living operators, and commercial property managers. Track vacant/occupied units, automate monthly rent & utility bills, monitor lease expiries, and resolve tenant maintenance tickets.',
+    whoShouldUse: 'Property managers, real estate landlords, co-living/PG operators, and commercial mall/office owners.',
+    coverImage: '/posters/property-tracker.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/propertytracker',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/property-tracker',
+    screenshots: [{ url: '/posters/property-tracker.svg', caption: 'Unit Occupancy & Rent Collection Dashboard' }],
+    demoAccounts: [{ role: 'Property Manager', url: 'https://kiaansoftwaredemo.shop/propertytracker', email: 'admin@demo.com', password: 'password', note: 'Manage buildings, tenant leases, rent dues, and repair tickets.' }],
+    techSpecs: { framework: 'Laravel / React', language: 'PHP 8.2+ / JavaScript', database: 'MySQL 8.0+', frontend: 'Modern PropTech UI', architecture: 'Multi-Property MVC', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v2.4.0', firstRelease: 'May 2026', lastUpdate: 'October 2026' },
+    requirements: ['PHP 8.2+', 'MySQL 8.0+', 'SSL Hosting'],
+    installInstructions: ['Upload code and configure .env.', 'Run migrations and add properties/units.', 'Assign tenants and enable auto rent billing.'],
+    featureGroups: [
+      { title: 'Units & Leases', icon: 'Building2', items: ['Building, Unit & Tenant Registry', 'Automated Monthly Rent & Utilities', 'Maintenance Tickets & Lease Alerts'] }
+    ],
+    features: ['Portfolio occupancy overview across residential & commercial units', 'Automated monthly rent invoices, late fees, and security deposit ledger', 'Tenant portal for rent receipts and maintenance photo tickets'],
+    modules: ['Building, Unit & Tenant Registry', 'Automated Monthly Rent & Utilities', 'Maintenance Tickets & Lease Alerts', 'Owner Payout & Expense Statements'],
+    techStack: 'React, Laravel, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,699', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,699', extended: '₹4,999', installationService: '₹1,499' },
+    tags: ['property', 'real estate', 'rent', 'tenant', 'lease'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
+  },
+  {
+    id: 'kiaan-woodcraft-portal',
+    slug: 'kiaan-woodcraft-portal',
+    name: 'WoodCraft Furniture & Millwork Portal',
+    category: 'Custom Furniture & Manufacturing',
+    categoryId: 'inventory',
+    shortDesc: 'Custom furniture order configurator, timber & BOM costing, workshop job tracking, and dealer portal.',
+    fullDesc: 'WoodCraft Furniture & Millwork Portal is purpose-built for custom furniture makers, modular woodwork factories, and timber studios. Capture custom dimensions and finish specs, calculate timber & hardware BOM costs, and track workshop stages from cutting to polish and delivery.',
+    whoShouldUse: 'Custom furniture workshops, modular joinery factories, carpentry studios, and B2B furniture brands.',
+    coverImage: '/posters/woodcraft-portal.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/woodcraftportal',
+    demoVideoUrl: '',
+    docUrl: 'https://docs.kiaantechnology.com/woodcraft-portal',
+    screenshots: [{ url: '/posters/woodcraft-portal.svg', caption: 'Custom Woodwork Order & Workshop Stage Tracker' }],
+    demoAccounts: [{ role: 'Workshop Admin', url: 'https://kiaansoftwaredemo.shop/woodcraftportal', email: 'admin@demo.com', password: 'password', note: 'Configure custom furniture orders, timber BOMs, and production stages.' }],
+    techSpecs: { framework: 'React + Node.js', language: 'JavaScript', database: 'MySQL 8.0+', frontend: 'Craft & Manufacturing Portal UI', architecture: 'REST API + Workshop Tracker', filesIncluded: 'Full Source Code, SQL Schema, Docs', softwareVersion: 'v1.7.0', firstRelease: 'July 2026', lastUpdate: 'October 2026' },
+    requirements: ['Node.js 18+', 'MySQL 8.0+', 'SSL Hosting'],
+    installInstructions: ['Configure .env and MySQL database.', 'Run migrations and seed wood/finish catalog.', 'Start tracking custom furniture jobs.'],
+    featureGroups: [
+      { title: 'Millwork & Production', icon: 'Package', items: ['Custom Dimension & Finish Quotes', 'Timber & Hardware BOM Costing', 'Workshop Stage & Delivery Tracker'] }
+    ],
+    features: ['Custom furniture configurator for dimensions, wood species, and finishes', 'Automated Bill of Materials (timber, ply, laminate, hardware) estimation', 'Floor-level job tracking across cutting, joinery, polishing, and dispatch'],
+    modules: ['Custom Dimension & Finish Quotes', 'Timber & Hardware BOM Costing', 'Workshop Stage & Delivery Tracker', 'Dealer & Showrooms Order Portal'],
+    techStack: 'React, Node.js, MySQL, Tailwind CSS.',
+    pricing: { isApproved: true, priceDisplay: '₹1,599', pricingNote: 'One-time commercial license with full source code.' },
+    pricingTiers: { regular: '₹1,599', extended: '₹4,999', installationService: '₹1,499' },
+    tags: ['woodcraft', 'furniture', 'millwork', 'carpentry', 'manufacturing'],
+    customizationAvailable: true,
+    status: 'published',
+    isFlagship: false,
+    isFeatured: true
   }
 ];
 

@@ -51,6 +51,231 @@ const FEATURED_LANDING_SLOTS = [
     priceDisplay: '₹1,699',
     badge: { label: 'New Arrival', variant: 'new' },
     previewMetrics: { rating: 4.7, reviewsCount: 16, sales: 84 }
+  },
+  {
+    id: 'kiaan-cloth-rental',
+    thumbnail: '/posters/cloth-rental.jpg',
+    coverImage: '/posters/cloth-rental.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/clothrental',
+    priceDisplay: '₹1,599',
+    badge: { label: 'Popular', variant: 'popular' },
+    previewMetrics: { rating: 4.8, reviewsCount: 22, sales: 112 }
+  },
+  {
+    id: 'kiaan-umrah-travel',
+    thumbnail: '/posters/umrah-travel.jpg',
+    coverImage: '/posters/umrah-travel.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/umrahtravel',
+    priceDisplay: '₹1,899',
+    badge: { label: 'Featured', variant: 'featured' },
+    previewMetrics: { rating: 4.9, reviewsCount: 27, sales: 134 }
+  },
+  {
+    id: 'kiaan-truck-logistics',
+    thumbnail: '/posters/truck-website.jpg',
+    coverImage: '/posters/truck-website.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/truckwebsite',
+    priceDisplay: '₹1,499',
+    badge: { label: 'New Arrival', variant: 'new' },
+    previewMetrics: { rating: 4.7, reviewsCount: 14, sales: 76 }
+  },
+  {
+    id: 'kiaan-gym-fitness',
+    thumbnail: '/posters/gym-fitness.jpg',
+    coverImage: '/posters/gym-fitness.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/gym',
+    priceDisplay: '₹1,399',
+    badge: { label: 'Popular', variant: 'popular' },
+    previewMetrics: { rating: 4.8, reviewsCount: 29, sales: 158 }
+  },
+  {
+    id: 'kiaan-primeroute-dispatch',
+    thumbnail: '/posters/prime-route.jpg',
+    coverImage: '/posters/prime-route.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/primeroute',
+    priceDisplay: '₹1,799',
+    badge: { label: 'Flagship', variant: 'flagship' },
+    previewMetrics: { rating: 4.9, reviewsCount: 21, sales: 109 }
+  },
+  {
+    id: 'kiaan-emp-monitoring',
+    thumbnail: '/posters/emp-monitoring.jpg',
+    coverImage: '/posters/emp-monitoring.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/empmonitoring',
+    priceDisplay: '₹1,699',
+    badge: { label: 'Featured', variant: 'featured' },
+    previewMetrics: { rating: 4.8, reviewsCount: 18, sales: 93 }
+  },
+  {
+    id: 'kiaan-ai-media-studio',
+    thumbnail: '/posters/ai-media-studio.jpg',
+    coverImage: '/posters/ai-media-studio.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/imagevideogenerator',
+    priceDisplay: '₹1,999',
+    badge: { label: 'New Arrival', variant: 'new' },
+    previewMetrics: { rating: 4.9, reviewsCount: 35, sales: 162 }
+  },
+  {
+    id: 'kiaan-whatsapp-lead-crm',
+    thumbnail: '/posters/whatsapp-lead-crm.svg',
+    coverImage: '/posters/whatsapp-lead-crm.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/whatsappleadcrm',
+    priceDisplay: '₹1,699',
+    badge: { label: 'Popular', variant: 'popular' },
+    previewMetrics: { rating: 4.8, reviewsCount: 28, sales: 141 }
+  },
+  {
+    id: 'kiaan-laundry-hub',
+    thumbnail: '/posters/laundry-hub.svg',
+    coverImage: '/posters/laundry-hub.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/laundryhub',
+    priceDisplay: '₹1,499',
+    badge: { label: 'Featured', variant: 'featured' },
+    previewMetrics: { rating: 4.7, reviewsCount: 19, sales: 95 }
+  },
+  {
+    id: 'kiaan-construction-build',
+    thumbnail: '/posters/construction-build.jpg',
+    coverImage: '/posters/construction-build.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/constructionbuild',
+    priceDisplay: '₹1,899',
+    badge: { label: 'Flagship', variant: 'flagship' },
+    previewMetrics: { rating: 4.9, reviewsCount: 33, sales: 152 }
+  },
+  {
+    id: 'kiaan-b2b-portal',
+    thumbnail: '/posters/b2b-portal.jpg',
+    coverImage: '/posters/b2b-portal.jpg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/businesstobusiness',
+    priceDisplay: '₹1,799',
+    badge: { label: 'Popular', variant: 'popular' },
+    previewMetrics: { rating: 4.8, reviewsCount: 24, sales: 118 }
+  },
+  {
+    id: 'kiaan-flight-booking-crm',
+    thumbnail: '/posters/flight-booking-crm.svg',
+    coverImage: '/posters/flight-booking-crm.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/flightbookingcrm',
+    priceDisplay: '₹1,699',
+    badge: { label: 'Featured', variant: 'featured' },
+    previewMetrics: { rating: 4.8, reviewsCount: 20, sales: 104 }
+  },
+  {
+    id: 'kiaan-easybill-pos',
+    thumbnail: '/posters/easy-bill.svg',
+    coverImage: '/posters/easy-bill.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/easybill',
+    priceDisplay: '₹1,299',
+    badge: { label: 'Popular', variant: 'popular' },
+    previewMetrics: { rating: 4.9, reviewsCount: 42, sales: 210 }
+  },
+  {
+    id: 'kiaan-ai-shop-manager',
+    thumbnail: '/posters/ai-shop-manager.svg',
+    coverImage: '/posters/ai-shop-manager.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/aishopmanager',
+    priceDisplay: '₹1,799',
+    badge: { label: 'New Arrival', variant: 'new' },
+    previewMetrics: { rating: 4.8, reviewsCount: 21, sales: 108 }
+  },
+  {
+    id: 'kiaan-sales-analytics',
+    thumbnail: '/posters/sales-analytics.svg',
+    coverImage: '/posters/sales-analytics.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/salesanalytics',
+    priceDisplay: '₹1,599',
+    badge: { label: 'Featured', variant: 'featured' },
+    previewMetrics: { rating: 4.8, reviewsCount: 25, sales: 127 }
+  },
+  {
+    id: 'kiaan-care-nurture',
+    thumbnail: '/posters/care-nurture.svg',
+    coverImage: '/posters/care-nurture.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/carenurture',
+    priceDisplay: '₹1,699',
+    badge: { label: 'New Arrival', variant: 'new' },
+    previewMetrics: { rating: 4.7, reviewsCount: 15, sales: 79 }
+  },
+  {
+    id: 'kiaan-healthcare-hms',
+    thumbnail: '/posters/healthcare-hms.svg',
+    coverImage: '/posters/healthcare-hms.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/healthcare',
+    priceDisplay: '₹1,999',
+    badge: { label: 'Flagship', variant: 'flagship' },
+    previewMetrics: { rating: 4.9, reviewsCount: 38, sales: 174 }
+  },
+  {
+    id: 'kiaan-elora-interiors',
+    thumbnail: '/posters/elora-interiors.svg',
+    coverImage: '/posters/elora-interiors.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/elorainteriors',
+    priceDisplay: '₹1,599',
+    badge: { label: 'Featured', variant: 'featured' },
+    previewMetrics: { rating: 4.8, reviewsCount: 17, sales: 89 }
+  },
+  {
+    id: 'kiaan-electronics-repairs',
+    thumbnail: '/posters/electronics-repairs.svg',
+    coverImage: '/posters/electronics-repairs.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/electronicsrepairs',
+    priceDisplay: '₹1,499',
+    badge: { label: 'Popular', variant: 'popular' },
+    previewMetrics: { rating: 4.8, reviewsCount: 26, sales: 132 }
+  },
+  {
+    id: 'kiaan-casesphere-legal',
+    thumbnail: '/posters/case-sphere.svg',
+    coverImage: '/posters/case-sphere.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/casesphere',
+    priceDisplay: '₹1,799',
+    badge: { label: 'Featured', variant: 'featured' },
+    previewMetrics: { rating: 4.8, reviewsCount: 19, sales: 96 }
+  },
+  {
+    id: 'kiaan-wellness-spa',
+    thumbnail: '/posters/wellness-spa.svg',
+    coverImage: '/posters/wellness-spa.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/wellnessspa',
+    priceDisplay: '₹1,499',
+    badge: { label: 'Popular', variant: 'popular' },
+    previewMetrics: { rating: 4.7, reviewsCount: 23, sales: 115 }
+  },
+  {
+    id: 'kiaan-clinic-management',
+    thumbnail: '/posters/clinic-management.svg',
+    coverImage: '/posters/clinic-management.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/clinicmanagement',
+    priceDisplay: '₹1,599',
+    badge: { label: 'Popular', variant: 'popular' },
+    previewMetrics: { rating: 4.9, reviewsCount: 30, sales: 148 }
+  },
+  {
+    id: 'kiaan-kidworld-preschool',
+    thumbnail: '/posters/kidworld.svg',
+    coverImage: '/posters/kidworld.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/kidworld',
+    priceDisplay: '₹1,499',
+    badge: { label: 'New Arrival', variant: 'new' },
+    previewMetrics: { rating: 4.8, reviewsCount: 18, sales: 91 }
+  },
+  {
+    id: 'kiaan-property-tracker',
+    thumbnail: '/posters/property-tracker.svg',
+    coverImage: '/posters/property-tracker.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/propertytracker',
+    priceDisplay: '₹1,699',
+    badge: { label: 'Featured', variant: 'featured' },
+    previewMetrics: { rating: 4.8, reviewsCount: 27, sales: 136 }
+  },
+  {
+    id: 'kiaan-woodcraft-portal',
+    thumbnail: '/posters/woodcraft-portal.svg',
+    coverImage: '/posters/woodcraft-portal.svg',
+    demoUrl: 'https://kiaansoftwaredemo.shop/woodcraftportal',
+    priceDisplay: '₹1,599',
+    badge: { label: 'New Arrival', variant: 'new' },
+    previewMetrics: { rating: 4.7, reviewsCount: 14, sales: 74 }
   }
 ];
 

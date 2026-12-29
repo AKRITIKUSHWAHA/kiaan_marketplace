@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { 
   Layers, 
   Users, 
@@ -18,6 +18,9 @@ export default function ProductScreenshot({ product, className = '' }) {
   const name = product?.name || 'Software Suite';
 
   const imgSrc = product?.thumbnail || product?.coverImage;
+  useEffect(() => {
+    setImgFailed(false);
+  }, [imgSrc]);
   const isGenericUnsplash = imgSrc && imgSrc.includes('unsplash.com');
   const hasRealImage = Boolean(imgSrc) && !isGenericUnsplash && !imgFailed;
 
@@ -155,6 +158,26 @@ export default function ProductScreenshot({ product, className = '' }) {
               <div className="flow-node highlight">OCR Engine</div>
               <span className="flow-arrow">→</span>
               <div className="flow-node">MySQL Sync</div>
+            </div>
+          </div>
+        )}
+
+        {cat === 'industry' && (
+          <div className="ui-mock-erp">
+            <div className="ui-kpi-row">
+              <div className="ui-kpi-card">
+                <span className="kpi-label">OPERATIONS</span>
+                <span className="kpi-number">Live Portal</span>
+              </div>
+              <div className="ui-kpi-card highlight">
+                <span className="kpi-label">BILLING</span>
+                <span className="kpi-number">Automated</span>
+              </div>
+            </div>
+            <div className="ui-table-preview">
+              <div className="ui-table-head"><span>MODULE</span><span>STATUS</span></div>
+              <div className="ui-table-row"><span>Client &amp; Booking Console</span><span className="text-green">Active</span></div>
+              <div className="ui-table-row"><span>Self-Hosted Suite</span><span>Ready</span></div>
             </div>
           </div>
         )}
