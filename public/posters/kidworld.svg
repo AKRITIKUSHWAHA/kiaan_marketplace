@@ -4,61 +4,47 @@
       <stop offset="0%" stop-color="#b45309"/>
       <stop offset="100%" stop-color="#1e1b4b"/>
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.05"/>
-    </linearGradient>
   </defs>
   <rect width="800" height="500" fill="url(#bg)"/>
-  <circle cx="710" cy="80" r="140" fill="#fbbf24" fill-opacity="0.12"/>
-  <circle cx="90" cy="440" r="120" fill="#fbbf24" fill-opacity="0.08"/>
+  <circle cx="720" cy="70" r="150" fill="#fbbf24" fill-opacity="0.14"/>
+  <circle cx="70" cy="450" r="130" fill="#fbbf24" fill-opacity="0.10"/>
+  <rect x="36" y="30" width="728" height="440" rx="18" fill="#0f172a" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <rect x="36" y="30" width="728" height="40" rx="18" fill="#1e293b"/>
+  <rect x="36" y="54" width="728" height="16" fill="#1e293b"/>
+  <circle cx="62" cy="50" r="5" fill="#ef4444"/>
+  <circle cx="80" cy="50" r="5" fill="#f59e0b"/>
+  <circle cx="98" cy="50" r="5" fill="#22c55e"/>
+  <rect x="200" y="39" width="400" height="22" rx="11" fill="#0f172a"/>
+  <text x="400" y="54" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">kiaansoftwaredemo.shop/kidworld</text>
+  <text x="64" y="106" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#f8fafc">KidWorld Preschool &amp; Daycare</text>
+  <rect x="612" y="85" width="124" height="26" rx="13" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24"/>
+  <text x="674" y="102" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" fill="#fbbf24" text-anchor="middle">PARENT FEED</text>
+  
+    <rect x="64" y="130" width="212" height="146" rx="14" fill="#1e293b" stroke="#fbbf24"/>
+    <text x="84" y="162" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fde68a">QR CHECK-IN</text>
+    <text x="84" y="206" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="800" fill="#fff">118 / 120</text>
+    <text x="84" y="242" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#34d399">Verified Guardian Pickup PIN</text>
 
-  <!-- Browser Window -->
-  <rect x="44" y="38" width="712" height="424" rx="16" fill="#0f172a" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
-  <!-- Topbar -->
-  <rect x="44" y="38" width="712" height="42" rx="16" fill="#1e293b"/>
-  <rect x="44" y="64" width="712" height="16" fill="#1e293b"/>
-  <circle cx="70" cy="59" r="5" fill="#ef4444"/>
-  <circle cx="88" cy="59" r="5" fill="#f59e0b"/>
-  <circle cx="106" cy="59" r="5" fill="#22c55e"/>
-  <rect x="210" y="48" width="380" height="22" rx="11" fill="#0f172a" stroke="rgba(255,255,255,0.08)"/>
-  <text x="400" y="63" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">kiaansoftwaredemo.shop/kidworld</text>
+    <rect x="294" y="130" width="212" height="146" rx="14" fill="#1e293b" stroke="#38bdf8"/>
+    <text x="314" y="162" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">MEALS &amp; NAP LOG</text>
+    <text x="314" y="200" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">Lunch: Finished 100%</text>
+    <text x="314" y="226" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">Nap: 1:15 PM - 2:45 PM</text>
+    <text x="314" y="252" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#7dd3fc">Synced to Parent App</text>
 
-  <!-- Header -->
-  <text x="72" y="118" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">KidWorld Preschool &amp; Daycare</text>
-  <rect x="610" y="96" width="120" height="28" rx="14" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24" stroke-width="1"/>
-  <text x="670" y="114" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#fbbf24" text-anchor="middle">LIVE SAAS UI</text>
+    <rect x="524" y="130" width="212" height="146" rx="14" fill="#1e293b" stroke="#f472b6"/>
+    <text x="544" y="162" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fbcfe8">TUITION BILLING</text>
+    <text x="544" y="206" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#fff">96% Paid</text>
+    <text x="544" y="242" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#fbcfe8">Auto Monthly Fee Invoices</text>
 
-  <!-- 3 KPI Cards -->
-  <rect x="72" y="140" width="208" height="82" rx="12" fill="url(#accentGrad)" stroke="rgba(255,255,255,0.12)"/>
-    <text x="88" y="168" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#94a3b8">CHECKED IN</text>
-    <text x="88" y="202" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#ffffff">118</text>
-  <rect x="296" y="140" width="208" height="82" rx="12" fill="url(#accentGrad)" stroke="rgba(255,255,255,0.12)"/>
-    <text x="312" y="168" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#94a3b8">MEALS LOGGED</text>
-    <text x="312" y="202" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#ffffff">118</text>
-  <rect x="520" y="140" width="208" height="82" rx="12" fill="url(#accentGrad)" stroke="rgba(255,255,255,0.12)"/>
-    <text x="536" y="168" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#94a3b8">PARENT FEED</text>
-    <text x="536" y="202" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#ffffff">42 Pics</text>
-
-  <!-- Activity / Table Panel -->
-  <rect x="72" y="242" width="430" height="192" rx="12" fill="#1e293b" stroke="rgba(255,255,255,0.08)"/>
-  <text x="92" y="270" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">LIVE OPERATIONS STREAM</text>
-  <rect x="90" y="290" width="394" height="34" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.06)"/>
-    <circle cx="108" cy="307" r="4" fill="#fbbf24"/>
-    <text x="122" y="311" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#e2e8f0">Nursery A • QR Pickup Verified • 4:00 PM</text>
-  <rect x="90" y="334" width="394" height="34" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.06)"/>
-    <circle cx="108" cy="351" r="4" fill="#fbbf24"/>
-    <text x="122" y="355" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#e2e8f0">Afternoon Nap &amp; Snack • Logged</text>
-  <rect x="90" y="378" width="394" height="34" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.06)"/>
-    <circle cx="108" cy="395" r="4" fill="#fbbf24"/>
-    <text x="122" y="399" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#e2e8f0">Monthly Tuition • Auto-Receipt Sent</text>
-
-  <!-- Mini Chart Panel -->
-  <rect x="520" y="242" width="208" height="192" rx="12" fill="#1e293b" stroke="rgba(255,255,255,0.08)"/>
-  <text x="538" y="270" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">GROWTH METRICS</text>
-  <rect x="542" y="362" width="24" height="52" rx="4" fill="#fbbf24" fill-opacity="0.45"/>
-  <rect x="576" y="338" width="24" height="76" rx="4" fill="#fbbf24" fill-opacity="0.65"/>
-  <rect x="610" y="348" width="24" height="66" rx="4" fill="#fbbf24" fill-opacity="0.55"/>
-  <rect x="644" y="312" width="24" height="102" rx="4" fill="#fbbf24" fill-opacity="0.85"/>
-  <rect x="678" y="294" width="24" height="120" rx="4" fill="#fbbf24"/>
+    <rect x="64" y="294" width="672" height="150" rx="14" fill="#1e293b"/>
+    <text x="84" y="324" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fde68a">CLASSROOM PHOTO MOMENTS &amp; MILESTONES</text>
+    <rect x="84" y="342" width="144" height="84" rx="10" fill="#78350f"/>
+    <text x="156" y="388" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#fde68a" text-anchor="middle">Art &amp; Craft</text>
+    <rect x="244" y="342" width="144" height="84" rx="10" fill="#065f46"/>
+    <text x="316" y="388" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#a7f3d0" text-anchor="middle">Garden Play</text>
+    <rect x="404" y="342" width="144" height="84" rx="10" fill="#1e3a8a"/>
+    <text x="476" y="388" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#bfdbfe" text-anchor="middle">Story Circle</text>
+    <rect x="564" y="342" width="152" height="84" rx="10" fill="#4c1d95"/>
+    <text x="640" y="388" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#ddd6fe" text-anchor="middle">Music Time</text>
+  
 </svg>

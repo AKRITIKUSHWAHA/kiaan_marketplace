@@ -2,63 +2,46 @@
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#4c1d95"/>
-      <stop offset="100%" stop-color="#0f172a"/>
-    </linearGradient>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#090d16"/>
     </linearGradient>
   </defs>
   <rect width="800" height="500" fill="url(#bg)"/>
-  <circle cx="710" cy="80" r="140" fill="#a78bfa" fill-opacity="0.12"/>
-  <circle cx="90" cy="440" r="120" fill="#a78bfa" fill-opacity="0.08"/>
+  <circle cx="720" cy="70" r="150" fill="#a78bfa" fill-opacity="0.14"/>
+  <circle cx="70" cy="450" r="130" fill="#a78bfa" fill-opacity="0.10"/>
+  <rect x="36" y="30" width="728" height="440" rx="18" fill="#0f172a" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <rect x="36" y="30" width="728" height="40" rx="18" fill="#1e293b"/>
+  <rect x="36" y="54" width="728" height="16" fill="#1e293b"/>
+  <circle cx="62" cy="50" r="5" fill="#ef4444"/>
+  <circle cx="80" cy="50" r="5" fill="#f59e0b"/>
+  <circle cx="98" cy="50" r="5" fill="#22c55e"/>
+  <rect x="200" y="39" width="400" height="22" rx="11" fill="#0f172a"/>
+  <text x="400" y="54" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">kiaansoftwaredemo.shop/salesanalytics</text>
+  <text x="64" y="106" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#f8fafc">Kiaan Sales Analytics &amp; Revenue BI</text>
+  <rect x="612" y="85" width="124" height="26" rx="13" fill="#a78bfa" fill-opacity="0.2" stroke="#a78bfa"/>
+  <text x="674" y="102" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" fill="#a78bfa" text-anchor="middle">REVENUE BI</text>
+  
+    <rect x="64" y="130" width="230" height="314" rx="14" fill="#1e293b"/>
+    <text x="84" y="162" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#ddd6fe">REVENUE MIX</text>
+    <circle cx="179" cy="256" r="64" fill="none" stroke="#312e81" stroke-width="22"/>
+    <circle cx="179" cy="256" r="64" fill="none" stroke="#a78bfa" stroke-width="22" stroke-dasharray="240 402"/>
+    <circle cx="179" cy="256" r="64" fill="none" stroke="#34d399" stroke-width="22" stroke-dasharray="110 402" stroke-dashoffset="-240"/>
+    <text x="179" y="262" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">₹48.6L</text>
+    <text x="84" y="368" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#a78bfa">● Enterprise SaaS (60%)</text>
+    <text x="84" y="392" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#34d399">● Annual Renewals (28%)</text>
+    <text x="84" y="416" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#94a3b8">● Custom Setup (12%)</text>
 
-  <!-- Browser Window -->
-  <rect x="44" y="38" width="712" height="424" rx="16" fill="#0f172a" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
-  <!-- Topbar -->
-  <rect x="44" y="38" width="712" height="42" rx="16" fill="#1e293b"/>
-  <rect x="44" y="64" width="712" height="16" fill="#1e293b"/>
-  <circle cx="70" cy="59" r="5" fill="#ef4444"/>
-  <circle cx="88" cy="59" r="5" fill="#f59e0b"/>
-  <circle cx="106" cy="59" r="5" fill="#22c55e"/>
-  <rect x="210" y="48" width="380" height="22" rx="11" fill="#0f172a" stroke="rgba(255,255,255,0.08)"/>
-  <text x="400" y="63" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">kiaansoftwaredemo.shop/salesanalytics</text>
-
-  <!-- Header -->
-  <text x="72" y="118" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Kiaan Sales Analytics &amp; BI</text>
-  <rect x="610" y="96" width="120" height="28" rx="14" fill="#a78bfa" fill-opacity="0.2" stroke="#a78bfa" stroke-width="1"/>
-  <text x="670" y="114" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#a78bfa" text-anchor="middle">LIVE SAAS UI</text>
-
-  <!-- 3 KPI Cards -->
-  <rect x="72" y="140" width="208" height="82" rx="12" fill="url(#accentGrad)" stroke="rgba(255,255,255,0.12)"/>
-    <text x="88" y="168" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#94a3b8">MRR GROWTH</text>
-    <text x="88" y="202" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#ffffff">+19.2%</text>
-  <rect x="296" y="140" width="208" height="82" rx="12" fill="url(#accentGrad)" stroke="rgba(255,255,255,0.12)"/>
-    <text x="312" y="168" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#94a3b8">WIN RATE</text>
-    <text x="312" y="202" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#ffffff">41.6%</text>
-  <rect x="520" y="140" width="208" height="82" rx="12" fill="url(#accentGrad)" stroke="rgba(255,255,255,0.12)"/>
-    <text x="536" y="168" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#94a3b8">QUOTA</text>
-    <text x="536" y="202" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#ffffff">114%</text>
-
-  <!-- Activity / Table Panel -->
-  <rect x="72" y="242" width="430" height="192" rx="12" fill="#1e293b" stroke="rgba(255,255,255,0.08)"/>
-  <text x="92" y="270" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">LIVE OPERATIONS STREAM</text>
-  <rect x="90" y="290" width="394" height="34" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.06)"/>
-    <circle cx="108" cy="307" r="4" fill="#a78bfa"/>
-    <text x="122" y="311" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#e2e8f0">Enterprise Tier • ₹12.8L Closed Won</text>
-  <rect x="90" y="334" width="394" height="34" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.06)"/>
-    <circle cx="108" cy="351" r="4" fill="#a78bfa"/>
-    <text x="122" y="355" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#e2e8f0">Top Rep: Aarav K. • 128% Attainment</text>
-  <rect x="90" y="378" width="394" height="34" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.06)"/>
-    <circle cx="108" cy="395" r="4" fill="#a78bfa"/>
-    <text x="122" y="399" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#e2e8f0">Avg Sales Cycle • 14 Days (-3d)</text>
-
-  <!-- Mini Chart Panel -->
-  <rect x="520" y="242" width="208" height="192" rx="12" fill="#1e293b" stroke="rgba(255,255,255,0.08)"/>
-  <text x="538" y="270" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">GROWTH METRICS</text>
-  <rect x="542" y="362" width="24" height="52" rx="4" fill="#a78bfa" fill-opacity="0.45"/>
-  <rect x="576" y="338" width="24" height="76" rx="4" fill="#a78bfa" fill-opacity="0.65"/>
-  <rect x="610" y="348" width="24" height="66" rx="4" fill="#a78bfa" fill-opacity="0.55"/>
-  <rect x="644" y="312" width="24" height="102" rx="4" fill="#a78bfa" fill-opacity="0.85"/>
-  <rect x="678" y="294" width="24" height="120" rx="4" fill="#a78bfa"/>
+    <rect x="314" y="130" width="422" height="314" rx="14" fill="#1e293b"/>
+    <text x="336" y="162" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#ddd6fe">REP QUOTA LEADERBOARD</text>
+    <text x="336" y="204" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#fff">Aarav K. (128%)</text>
+    <rect x="336" y="216" width="360" height="16" rx="8" fill="#0f172a"/>
+    <rect x="336" y="216" width="320" height="16" rx="8" fill="#a78bfa"/>
+    <text x="336" y="264" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#fff">Neha R. (112%)</text>
+    <rect x="336" y="276" width="360" height="16" rx="8" fill="#0f172a"/>
+    <rect x="336" y="276" width="275" height="16" rx="8" fill="#34d399"/>
+    <text x="336" y="324" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#fff">Rohan M. (96%)</text>
+    <rect x="336" y="336" width="360" height="16" rx="8" fill="#0f172a"/>
+    <rect x="336" y="336" width="230" height="16" rx="8" fill="#60a5fa"/>
+    <rect x="336" y="376" width="360" height="48" rx="10" fill="#0f172a"/>
+    <text x="354" y="405" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#34d399">Win Rate: 41.6% • Avg Cycle: 14 Days</text>
+  
 </svg>
