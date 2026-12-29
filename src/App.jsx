@@ -435,6 +435,7 @@ export default function App() {
         selectedCategory={selectedCategory}
         onSelectCategory={setSelectedCategory}
         searchQuery={searchQuery}
+        onSearchChange={setSearchQuery}
         onClearSearch={() => setSearchQuery('')}
         onResetFilters={handleResetCatalogFilters}
         onViewDetails={handleViewProduct}
