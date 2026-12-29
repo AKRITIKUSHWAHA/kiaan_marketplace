@@ -373,7 +373,7 @@ export default function FeaturedSoftware({
           </div>
         )}
 
-        {/* Category-Wise Grouped Product Cards */}
+        {/* Unified 4-Column Product Cards Grid */}
         {filteredProducts.length === 0 ? (
           <div className="catalog-empty-state">
             <h3>No software suites match your search</h3>
@@ -387,33 +387,8 @@ export default function FeaturedSoftware({
             </button>
           </div>
         ) : (
-          <div className="catalog-category-groups">
-            {groupedSections.map((group) => (
-              <div key={group.id} className="catalog-category-group">
-                <div className="catalog-category-group-header">
-                  <div className="group-title-left">
-                    <span className="group-index-badge">{group.orderIndex}</span>
-                    <h3 className="group-category-title">{group.name}</h3>
-                    <span className="group-category-count">
-                      {group.items.length} {group.items.length === 1 ? 'Live Demo' : 'Live Demos'}
-                    </span>
-                  </div>
-                  {activeCategory === 'all' && (
-                    <button
-                      type="button"
-                      className="btn-text-sm"
-                      onClick={() => onSelectCategory && onSelectCategory(group.id)}
-                    >
-                      Filter only {group.shortName} →
-                    </button>
-                  )}
-                </div>
-
-                <div className="software-cards-grid">
-                  {group.items.map(renderProductCard)}
-                </div>
-              </div>
-            ))}
+          <div className="software-cards-grid">
+            {filteredProducts.map(renderProductCard)}
           </div>
         )}
 
